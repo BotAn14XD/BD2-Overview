@@ -15,12 +15,13 @@ Whether you are starting fresh or returning after a break, navigating the game's
 
 This guide provides a structured roadmap to help you build an efficient account from Day 1 without wasting scarce resources. Below you will find breakdowns of the interface, early battle solutions, gacha and ticket priorities, core team templates, and essential daily farming routines.
 
-!!! tip "" 
-    If you are looking for quick navigation:
+!!! tip "Quick Navigation"
 
-    * Clear **Master Pack 1 (Edge of Dimensions)** to unlock the gacha and core event hubs.
-    * Target **The Curse Celia** in the Infinite Draw and save your Selective Tickets for meta supports (*mostly* **Adventurer of the Unknown Diana**, **B-Rank Idol Helena**, **Homunculus Lathel**).
+    * Unsure about [Infinite Draw](#infinite-draw)? Pick The Cursed Celia.
+    * Unsure about pulling using your {{Dia}} Dias and {{Draw_Ticket}} Tickets? Check [Tickets and Dia usage](#tickets--dia-usage).
     * Never mix Physical and Magic buffers and DPS in the same team composition.
+    * Gear System seems too complex? Check [Gear Section](#gear-system).
+    * **Already know the basics, but lost in account progression? Check [Progression To-Do List](#progression-to-do-list).**
 
 
 ## Field Menu Layout
@@ -260,11 +261,11 @@ For current Active Banners, refer to [Banner Recommendations](https://zormolo.gi
 
 As a general rule,
 
-* {{Selective_Exclusive_Draw_Ticket}} **Selective Exclusive Draw Tickets** *(Purple tickets)* — for **12-Pick Banner**.
+* {{Selective_Draw_Ticket}} **Selective Draw Tickets** *(Purple tickets)* — for **12-Pick Banner**.
 * {{Draw_Ticket}} **Draw Tickets** *(Red Tickets)* — for **regular banners**. Sometimes using in 12-Pick banner is fine, but keep it balanced.
 * {{Dia}} **Dia** — **treat them as Red Tickets**, but always have 1k {{Dia}} for purchasing a **Seasonal Pass**.<br>1 {{Draw_Ticket}} **Draw Ticket** is equal to 200 {{Dia}} **Dia**, with 10x Draw costing 2000 {{Dia}} **Dia**, respectively.
 
-{{ redirect_btn('FAQ/#12pick', 'View 12-Pick Recommendations', '#4caf50') }}
+{{ redirect_btn('mechanics/gacha/#12pick', 'View 12-Pick Recommendations', '#4caf50') }}
 {{ redirect_btn('https://zormolo.github.io/BD2-Banner-Recommendation/', 'Active Banners Recommendations', '#4caf50') }}
 
 ---
@@ -430,8 +431,9 @@ If you are searching for a **daily**, **weekly** or **seasonal** routine, follow
 ### Content Shops
 
 ??? abstract "{{Medal_of_the_Fighting_Spirit}} Mirror Wars Shop"
-    1. **Featured Costume**{.yellow} (18000 {{Medal_of_the_Fighting_Spirit}}) — Unless the Costume is already at +5
-    2. {{Refining_Crystal}} **Refining Crystal**{.yellow} **x150** (10500 {{Medal_of_the_Fighting_Spirit}}) 
+    1. {{Spark_of_Rampage}} **Spark of Rampage**{.yellow} **x65** (1625 {{Medal_of_the_Fighting_Spirit}})
+    2. **Featured Costume**{.yellow} (18000 {{Medal_of_the_Fighting_Spirit}}) — Unless the Costume is already at +5
+    3. {{Refining_Crystal}} **Refining Crystal**{.yellow} **x150** (10500 {{Medal_of_the_Fighting_Spirit}}) 
 
 ??? abstract "{{Devil_Coin}} Evil Castle Shop"
     1. {{Engraving_Scroll}} **Engraving Scroll**{.yellow} **x2000** (10000 {{Devil_Coin}})

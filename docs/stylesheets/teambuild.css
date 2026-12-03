@@ -1,3 +1,4 @@
+
 #bd2-checker .slots {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -83,7 +84,7 @@
 
 #bd2-checker .cells {
   display: grid;
-  grid-template-columns: repeat(var(--slot-count, 5), 1fr);
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
   gap: 0.75rem;
   margin-bottom: 1.25rem;
 }
@@ -97,6 +98,14 @@
   flex-direction: column;
   height: 100%;
   padding-bottom: 0.5rem;
+  position: relative;
+}
+
+#bd2-checker .cell::before {
+  content: attr(data-slot);
+  position: absolute; top: 5px; left: 5px; z-index: 2;
+  font-size: 0.7rem; font-weight: 700; opacity: 0.8;
+  color: white;
 }
 
 #bd2-checker .cell:hover,
@@ -385,8 +394,8 @@
 #bd2-checker .cell-dupe-wrap {
   position: absolute;
   top: 5px;
-  left: 5px;
-  z-index: 10;
+  right: 5px;
+  z-index: 2;
 }
 
 #bd2-checker .cell-dupe-trigger {

@@ -22,10 +22,9 @@
 \geometry{a4paper, margin=0.75in}
 
 \title{\textbf{An Analytical Framework for Multi-Variable Non-Linear Damage Superposition in Bounded Discrete Tactical Environments} \\
-\large Technical Report \& Combat Specification --- Version 1.1\thanks{First published: September 5, 2026. Version~1.1 published: October 2026. Major changes in v1.1: Decoupled source-side combo enhancements from target-side chain debuffs in Section~\ref{sec:chains} and Eq.~\ref{eq:master_monolithic}.}}
-
+\large Technical Report \& Combat Specification --- Version 1.2\thanks{First published: September 5, 2026 (v1.0). Revision history: \textbf{v1.1 (Oct.~2026)} decoupled source-side chain buffs from target-side chain vulnerabilities in Section~\ref{sec:chains}; \textbf{v1.2 (Dec.~2026)} introduced the standalone Fiend Hunter Guard-Down multiplier ($M_{\text{guard}}$) in Section~\ref{sec:aux_modifiers} and formalized source-side DOT augmentation ($b_j^{(\text{aug\_dot})}$) in Section~\ref{sec:vuln_aug}.}}
 \author{\textbf{BotAn} \\ \small Brown Dust II Tactical Compendium}
-\date{September 5, 2026 \quad $\vert$ \quad \small Last Revised: October 2026}
+\date{September 5, 2026 \quad $\vert$ \quad \small Last Revised: December 2026}
 
 \begin{document}
 \raggedbottom
@@ -57,7 +56,7 @@ The structural composition of the remainder of this document is organized as fol
 % =========================================================================
 % SECTION II: SYSTEM MODELING AND CORE VECTOR MECHANICS
 % =========================================================================
-\clearpage
+
 \section{System Modeling and Core Vector Mechanics}
 
 \label{sec:derivation}
@@ -583,15 +582,15 @@ N_{\text{chain}} \longrightarrow N_{\text{chain}} + \Delta N_k
 with $\Delta N_k = 1$ under default combat rules, augmented dynamically by active Chain Reinforcement skills.
 
 \subsection{Structural Vulnerability and Damage Amplification Pools}
-
-The damage reception state of a targeted node is modulated by active vulnerability debuffs and outgoing kinetic augmentations. Rather than evaluating disparate status effects multiplicatively, the execution model consolidates all target susceptibility channels and offensive amplification pools additively into a unified Vulnerability Multiplier $M_{\text{vuln}}$.
+\label{sec:vuln_aug}
+The damage reception state of a targeted node is modulated by active target vulnerability debuffs and outgoing source-side damage amplifications. Rather than evaluating disparate status effects multiplicatively, the execution model consolidates both target susceptibility channels and offensive augmentation pools additively into a unified Vulnerability Multiplier $M_{\text{vuln}}$.
 
 Recall the Source-Target Stat Vector $\vec{v} \in \mathbb{R}^8$ defined in Section~\ref{sec:vector_space}, where coordinates $v_1 = \text{ATK}_{\text{src}}$ and $v_2 = \text{MATK}_{\text{src}}$ satisfy the archetype boundary condition $v_1 \cdot v_2 = 0$ (Equation~\ref{eq:exclusivity_src}). The discrete signum operator $\sgn(v_k)$ directly projects the target's vulnerability pool onto the source's native kinetic domain without auxiliary branching.
 
-The composite pool decomposes into four orthogonal scalar channels:
+Target-side incoming susceptibility decomposes into four orthogonal scalar channels:
 
 \begin{enumerate}
-    \item \textbf{Universal Augmentations ($V_{\text{gen}}$):} Aggregates universal incoming damage vulnerabilities:
+    \item \textbf{Universal Vulnerability ($V_{\text{gen}}$):} Aggregates universal incoming damage vulnerabilities:
     \begin{equation}
     \label{eq:vuln_gen}
       V_{\text{gen}} = \sum_{j} b_j^{(\text{vuln\_gen})}
@@ -619,23 +618,29 @@ The composite pool decomposes into four orthogonal scalar channels:
     \end{equation}
 \end{enumerate}
 
-To capture the mechanic wherein non-penetrating amplification channels are restricted by payload design, we define the operational vulnerability coupling factor $\gamma_{\text{vuln}}$. While \textit{Pure} damage retains full coupling to incoming vulnerability amplification and stochastic critical scaling, non-scaling archetypes (\textit{Fixed} and \textit{Consumed}) are completely invariant to both channels. Consequently, we establish the operational identity:
+Symmetrically, outgoing offensive damage buffs hosted on the attacking entity aggregate into the Source-Side Augmentation Pool $A_{\text{src}}$, partitioning universal damage-dealt bonuses from DoT-restricted enhancements:
+\begin{equation}
+\label{eq:aug_src}
+  A_{\text{src}} = \sum_{j} b_j^{(\text{aug})} + \gamma_{\text{dot}} \sum_{j} b_j^{(\text{aug\_dot})}
+\end{equation}
+where $b_j^{(\text{aug})}$ denotes un-gated offensive augmentation scalars and $b_j^{(\text{aug\_dot})}$ represents buffs that selectively amplify continuous DoT payloads via the archetype gate $\gamma_{\text{dot}} \in \{0, 1\}$.
+
+To capture the mechanic wherein non-penetrating target debuff channels are restricted by payload design, we define the operational vulnerability coupling factor $\gamma_{\text{vuln}}$. While \textit{Pure} damage retains full coupling to incoming vulnerability amplification and stochastic critical scaling, non-scaling archetypes (\textit{Fixed} and \textit{Consumed}) are invariant to target vulnerability pools. Consequently, we establish the operational identity:
 \begin{equation}
 \label{eq:gamma_vuln_identity}
 \gamma_{\text{vuln}} \equiv \gamma_{\text{crit}}
 \end{equation}
 where $\gamma_{\text{crit}}$ is the binary archetype gate defined in Equation~\ref{eq:gamma_crit}.
 
-Synthesizing these orthogonal channels alongside non-specific offensive damage bonuses yields the composite Vulnerability Multiplier:
+Synthesizing the source-side augmentation pool alongside the gated target vulnerability channels yields the composite Vulnerability Multiplier:
 
 \begin{equation}
 \label{eq:vuln_multiplier}
 \begin{split}
-  M_{\text{vuln}} = {} & 1 + \sum_{j} b_j^{(\text{aug})} \\
+  M_{\text{vuln}} = {} & 1 + A_{\text{src}} \\
   &+ \gamma_{\text{vuln}} \left(V_{\text{gen}} + V_{\text{type}} + V_{\text{elem}} + V_{\text{arch}}\right)
 \end{split}
 \end{equation}
-
 
 \subsection{Reductive Mitigation and Barrier Mechanics}
 \label{sec:barriers}
@@ -662,7 +667,7 @@ M_{\text{red}} = \prod_{k \in \mathcal{B}_{\text{active}}} \left( 1 - \gamma_{\t
 
 For penetrating payloads ($\gamma_{\text{barrier}} = 0$), each product term collapses to $(1 - 0) = 1.0$, rendering $M_{\text{red}} \equiv 1.0$.
 \subsection{Auxiliary Environmental Modifiers}
-
+\label{sec:aux_modifiers}
 The terminal multiplier pipeline concludes with domain-specific environmental factors.
 
   \subsubsection{Raid Weak-Point Multiplier}
@@ -681,11 +686,26 @@ The terminal multiplier pipeline concludes with domain-specific environmental fa
     \end{equation}
     where $\gamma_{\text{ln}} \in \{0, 1\}$ isolates the Last Night environment (Section~\ref{sec:chains}).
 
-Synthesizing these terms yields the consolidated Auxiliary Multiplier:
+    \subsubsection{Fiend Hunter Guard-Down Multiplier}
+In \textit{Fiend Hunter} encounters, depleting the boss entity's Poise gauge ($N_{\text{poise}} \in \mathbb{N}_0$) to zero triggers a standalone Guard-Down amplification state. Let $\gamma_{\text{fh}} \in \{0, 1\}$ isolate the Fiend Hunter domain:
+\begin{equation}
+\label{eq:gamma_fh}
+  \gamma_{\text{fh}} = 
+  \begin{cases} 
+    1 & \text{if mode} \in \{\text{Fiend Hunter}\} \\ 
+    0 & \text{otherwise} 
+  \end{cases}
+\end{equation}
+and let $\gamma_{\text{guard}} = 1 - \sgn(N_{\text{poise}}) \in \{0, 1\}$ denote the zero-Poise activation indicator (evaluating to $1$ strictly when $N_{\text{poise}} = 0$, and $0$ for $N_{\text{poise}} > 0$). Applying the Guard-Down amplification scalar $b_{\text{guard}} \ge 0$ yields an independent multiplicative bracket:
+\begin{equation}
+\label{eq:guard_multiplier}
+  M_{\text{guard}} = 1 + \gamma_{\text{fh}} \cdot \gamma_{\text{guard}} \cdot b_{\text{guard}}
+\end{equation}
 
+Synthesizing these orthogonal environmental terms yields the consolidated Auxiliary Multiplier:
 \begin{equation}
 \label{eq:aux_multiplier}
-  M_{\text{aux}} = M_{\text{weak}} \cdot M_{\text{supp}}
+  M_{\text{aux}} = M_{\text{weak}} \cdot M_{\text{supp}} \cdot M_{\text{guard}}
 \end{equation}
 
 \subsection{Terminal Damage Synthesis}
@@ -699,7 +719,7 @@ Combining all operational operators, projection vectors, and modular multiplier 
 
 where $\mathcal{K} = \{\text{base}, \text{res}, \text{crit}, \text{prop}, \text{chain}, \text{vuln}, \text{red}, \text{aux}\}$ represents the index set of modular execution channels.
 
-\newpage
+\clearpage
 
 \section{Master Operational Formulation}
 \label{sec:master_formula}
@@ -732,20 +752,20 @@ where $\mathcal{K} = \{\text{base}, \text{res}, \text{crit}, \text{prop}, \text{
   % -----------------------------------------------------------------------
   % 5. TEMPORAL COMBO STACKING (M_chain)
   % -----------------------------------------------------------------------
-  & \cdot \bigg( 1 + \gamma_{\text{chain}} \left( 0.10 + \sum_j b_{j,\text{src}}^{(\text{chain})} + \sum_k d_{k,\text{tgt}}^{(\text{chain})} \right) \left[ (1 - \gamma_{\text{ln}})\min(100, N_{\text{chain}}) + \gamma_{\text{ln}} N_{\text{chain}} \right] \bigg)
+  & \cdot \bigg( 1 + \gamma_{\text{chain}} \left( 0.10 + \sum_j b_{j,\text{src}}^{(\text{chain})} + \sum_k d_{k,\text{tgt}}^{(\text{chain})} \right) \left[ (1 - \gamma_{\text{ln}})\min(100, N_{\text{chain}}) + \gamma_{\text{ln}} N_{\text{chain}} \right] \bigg) \\
   % -----------------------------------------------------------------------
   % 6. VULNERABILITY POOL (M_vuln)
   % -----------------------------------------------------------------------
-  & \cdot \bigg( 1 + \sum_j b_j^{(\text{aug})} + \gamma_{\text{vuln}} \Big[ \sum_j b_j^{(\text{vuln\_gen})} + \sgn(v_1)\sum_j b_j^{(\text{vuln\_phys})} + \sgn(v_2)\sum_j b_j^{(\text{vuln\_mag})} \\
-  & \qquad\qquad\qquad\qquad\qquad\quad + \big( \sum_j \vec{\mathbf{b}}_j^{(\text{vuln\_elem})} \big)^\top \mathbf{e}_{\text{src}} + \gamma_{\text{dot}} \sum_j b_j^{(\text{vuln\_dot})} + \gamma_{\text{sum}} \sum_j b_j^{(\text{vuln\_sum})} \Big] \bigg) \\
+  & \cdot \bigg(1 + \sum_j b_j^{(\text{aug})} + \gamma_{\text{dot}} \sum_j b_j^{(\text{aug\_dot})} + \gamma_{\text{vuln}} \Big[ \sum_j b_j^{(\text{vuln\_gen})} + \sgn(v_1)\sum_j b_j^{(\text{vuln\_phys})} \\
+  & + \sgn(v_2)\sum_j b_j^{(\text{vuln\_mag})} + \big( \sum_j \vec{\mathbf{b}}_j^{(\text{vuln\_elem})} \big)^\top \mathbf{e}_{\text{src}} + \gamma_{\text{dot}} \sum_j b_j^{(\text{vuln\_dot})} + \gamma_{\text{sum}} \sum_j b_j^{(\text{vuln\_sum})} \Big] \bigg) \\
   % -----------------------------------------------------------------------
   % 7. REDUCTIVE BARRIERS (M_red)
   % -----------------------------------------------------------------------
   & \cdot \prod_k \bigg( 1 - \gamma_{\text{barrier}} \Big[ r_k^{(\text{gen})} + \sgn(v_1) r_k^{(\text{phys})} + \sgn(v_2) r_k^{(\text{mag})} \Big] \bigg) \\
   % -----------------------------------------------------------------------
-  % 8. AUXILIARY RAID & SUPPORTER MODIFIERS (M_aux)
+  % 8. AUXILIARY RAID, SUPPORTER & GUARD-DOWN MODIFIERS (M_aux)
   % -----------------------------------------------------------------------
-  & \cdot \Big( 1 + \gamma_{\text{raid}} \gamma_{\text{weak}} b_{\text{weak}} \Big) \Big( 1 + \gamma_{\text{ln}} b_{\text{supp}} \Big)
+  & \cdot \Big( 1 + \gamma_{\text{raid}} \gamma_{\text{weak}} b_{\text{weak}} \Big) \Big( 1 + \gamma_{\text{ln}} b_{\text{supp}} \Big) \Big( 1 + \gamma_{\text{fh}} \big[ 1 - \sgn(N_{\text{poise}}) \big] b_{\text{guard}} \Big)
   \Biggr\rfloor \Biggr)
 \end{aligned}
 \end{equation}
@@ -920,7 +940,8 @@ Table~\ref{tab:prehit_resolution} catalogs all concurrent combat enhancements ac
   & Standard Payload vs. Zero Target Barriers ($r_j = 0$) & & \textbf{$M_{\text{red}} = 1.0000$} \\
 \midrule
 \textbf{Raid Weak-Point} 
-  & Direct Weak-Tile Impact ($\gamma_{\text{raid}} = 1, \gamma_{\text{weak}} = 1, b_{\text{weak}} = 1.00$) & & \textbf{$M_{\text{aux}} = 2.0000$} \\
+  & Direct Weak-Tile Impact ($\gamma_{\text{raid}} = 1, \gamma_{\text{weak}} = 1, b_{\text{weak}} = 1.00$) & & \\
+  & Guard Down Impact ($M_{\text{guard}} = 1.0000$), Poise active / pre-v1.2 & &  \textbf{$M_{\text{aux}} = 2.0000$}\\
 \midrule\midrule
 \textbf{Continuous Product} 
   & $\prod_{j \in \mathcal{K}} M_j$ & \multicolumn{2}{r}{$249,421,270.842$} \\
@@ -1082,7 +1103,7 @@ As detailed in Table~\ref{tab:archetype_fixed_verification}, the live execution 
 \textbf{Archetype Gate}         & Defensive Coupling Factor ($\gamma_{\text{def}}$) & $0.0$ \\
 \textbf{Mitigation Multiplier}  & $M_{\text{res}} = 1.0 - \gamma_{\text{def}} \cdot \text{DEF}$ & $\mathbf{1.0000}$ \\
 \midrule
-\textbf{Target Barrier Status}  & Barrier Value ($r_{\text{j}}$)       & 50\% \\
+\textbf{Target Barrier Status}  & Barrier Value ($r_{\text{k}}$)       & 50\% \\
 \textbf{Archetype Gate}         & Barrier Coupling Factor ($\gamma_{\text{barrier}}$) & $0.0$ \\
 \textbf{Barrier Multiplier}           & $M_{\text{barrier}} = 1.0 - \gamma_{\text{barrier}}\cdot r_j$ & $\mathbf{1.0000}$ \\
 \midrule

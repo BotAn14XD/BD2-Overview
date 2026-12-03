@@ -22,6 +22,28 @@ const SITE_OUT = path.resolve(ROOT, 'site/share-assets');
 const CACHE_DIR = path.resolve(ROOT, '.cache/share-assets');
 const MANIFEST = path.join(CACHE_DIR, 'manifest.json');
 
+const FORCE = process.argv.includes('--force');   // ignore the cache and re-shoot everything
+
+// The cache key covers each term's HTML *and* the slang stylesheet(s), so a CSS change that
+// alters how a card looks invalidates the cache. Only stylesheets with "slang" in their name
+// are hashed - hashing the whole theme would re-shoot all terms on any unrelated CSS tweak.
+// After a theme change that does affect the cards, run with --force.
+function slangStyleSalt() {
+    const html = fs.readFileSync(SLANG_INDEX, 'utf-8');
+    const hash = crypto.createHash('sha256');
+    const used = [];
+    for (const m of html.matchAll(/<link[^>]+href="([^"]+\.css[^"]*)"/g)) {
+        const href = m[1];
+        if (/^(https?:)?\/\//.test(href) || !/slang/i.test(href)) continue;
+        const file = path.resolve(path.dirname(SLANG_INDEX), href.split(/[?#]/)[0]);
+        if (fs.existsSync(file)) { hash.update(fs.readFileSync(file)); used.push(path.relative(ROOT, file)); }
+    }
+    console.log(used.length
+        ? `Style salt from: ${used.join(', ')}`
+        : 'Note: no slang-specific stylesheet found on the page - CSS changes will NOT invalidate the cache (use --force).');
+    return hash.digest('hex');
+}
+
 function slugify(title) {
     return title.toLowerCase().replace(/ /g, '-').replace(/[^a-z0-9\-]/g, '');
 }
@@ -43,7 +65,8 @@ function loadManifest() {
     fs.mkdirSync(CACHE_DIR, { recursive: true });
     fs.mkdirSync(SITE_OUT, { recursive: true });
 
-    const manifest = loadManifest();
+    const manifest = FORCE ? {} : loadManifest();
+    const styleSalt = slangStyleSalt();
     const nextManifest = {};
 
     let browser;
@@ -66,6 +89,8 @@ function loadManifest() {
         page = await browser.newPage();
         await page.setViewport({ width: 1200, height: 1080, deviceScaleFactor: 2 });
         await page.goto(`file://${SLANG_INDEX}`, { waitUntil: 'networkidle2' });
+        // The "Copy Share Link" button must not appear in the shared images.
+        await page.addStyleTag({ content: '.slang-share { display: none !important; }' });
 
         items = await page.$$('.slang-item');
         console.log(`Found ${items.length} slang items.`);
@@ -74,11 +99,20 @@ function loadManifest() {
 
         for (const item of items) {
             const titleText = await item.$eval('h3', el => el.innerText).catch(() => '');
-            const slug = slugify(titleText);
+            // The id comes from slang.json (stable permalink); fall back to the title for old markup.
+            const slug = (await item.evaluate(el => el.id)) || slugify(titleText);
             if (!slug) { skipped++; continue; }
 
-            const html = await item.evaluate(el => el.outerHTML);
-            const hash = crypto.createHash('sha256').update(html).digest('hex');
+            // Hash only what affects the picture: drop state the page's own JS adds at runtime
+            // (inline display style, exact-match highlight) and the hidden share button.
+            const html = await item.evaluate(el => {
+                const c = el.cloneNode(true);
+                c.removeAttribute('style');
+                c.classList.remove('exact-match');
+                c.querySelectorAll('.slang-share').forEach(n => n.remove());
+                return c.outerHTML;
+            });
+            const hash = crypto.createHash('sha256').update(styleSalt).update(html).digest('hex');
             nextManifest[slug] = hash;
 
             const cachePng = path.join(CACHE_DIR, `${slug}.png`);

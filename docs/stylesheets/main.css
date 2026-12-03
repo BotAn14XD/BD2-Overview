@@ -150,6 +150,18 @@ html {
   line-height: 1.55;
 }
 
+.md-typeset .admonition-title::before,
+.md-typeset summary::before {
+    top: 50%; transform: translateY(-50%);
+}
+
+.md-typeset summary::after {
+    top: 50%; transform: translateY(-50%) rotate(0deg);
+}
+.md-typeset details[open] > summary::after {
+    transform: translateY(-50%) rotate(90deg);
+}
+
 .icon-header {
   width: 1.2em;
   height: 1.2em;
@@ -946,11 +958,17 @@ li.md-nav__item:has(a[href$="#"]) {
 }
 
 .share-btn {
-  all: unset;
-  display: inline-block;
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   white-space: nowrap;
+  font-family: inherit;
   font-size: 0.9em;
   font-weight: bold;
+  line-height: 1.4;
   cursor: pointer;
   padding: 4px 12px;
   border-radius: 4px;
@@ -959,10 +977,22 @@ li.md-nav__item:has(a[href$="#"]) {
   box-sizing: border-box;
   vertical-align: middle;
   transition: background-color 0.2s, border-color 0.2s ease-in-out;
-  
   color: var(--bd-emphasis);
   background-color: var(--bd-btn-bg);
-  border: 1px solid var(--bd-btn-border);
+}
+
+select.share-btn {
+  padding-right: 28px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23888888' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 8px center;
+  background-size: 12px;
+}
+
+select.share-btn option {
+  background-color: var(--bd-btn-bg);
+  color: var(--bd-emphasis);
+  font-weight: normal;
 }
 
 .share-btn:not(.copied):hover {
@@ -1277,3 +1307,11 @@ img.nsfw-click-reveal.revealed {
   filter: blur(0) brightness(1);
   cursor: zoom-in;
 }
+
+.md-content__inner > .md-source-file { margin: .5rem 0 0; }
+
+a[data-badge]::after { content: attr(data-badge); margin-left: .5em; padding: 1px 7px; border-radius: 9px;
+  font-size: .6rem; font-weight: 700; letter-spacing: .4px; background: var(--bd-button); color: #000; align-self: center; }
+
+.md-typeset hr + h2 { margin-top: .64em; }
+.md-typeset hr + h3 { margin-top: .8em; }

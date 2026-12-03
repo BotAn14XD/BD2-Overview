@@ -258,6 +258,66 @@
     color: rgba(255, 255, 255, 1);
 }
 
-[data-md-color-scheme="slate"] .md-typeset .miscellaneous-tag {
-    color: rgba(255, 255, 255, 1);
+/* ---------- Per-term share button ---------- */
+
+.md-typeset .slang-item {
+    position: relative;
+    scroll-margin-top: 4.5rem; /* keeps the item clear of the sticky header when jumping to #id */
+}
+
+.md-typeset .slang-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.md-typeset .slang-share {
+    flex: none;
+}
+
+.md-typeset .slang-share-btn {
+    background-color: var(--bd-fill-5);
+    color: var(--bd-muted);
+    border: 1px solid var(--bd-fill-10);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75em;
+    cursor: pointer;
+    opacity: 0;
+    transition: opacity 0.15s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.md-typeset .slang-share-btn:hover {
+    background-color: var(--bd-fill-15);
+    color: var(--bd-emphasis);
+}
+
+.md-typeset .slang-item:hover .slang-share-btn,
+.md-typeset .slang-share-btn:focus-visible {
+    opacity: 1;
+}
+
+@media (hover: none) {
+    .md-typeset .slang-share-btn {
+        opacity: 0.8;
+    }
+}
+
+[data-md-color-scheme="slate"] .md-typeset .slang-share-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.7);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .slang-share-btn:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+}
+
+/* Item opened via a #id share link */
+.md-typeset .slang-item:target {
+    background-color: rgba(229, 181, 103, 0.08);
+    border-left-color: var(--bd-button);
+    padding-left: 15px;
 }

@@ -155,6 +155,43 @@ Additionally, any [Burst](../progression/burst.md) will be unlocked automaticall
 
 ---
 
+## Replicate Battle
+
+If you accidentally cleared the Stage but do not want to repeat everything manually for the next one or if you just want to change something in your clear, but don't want to run multiple team skillset once again, you can **Save Battle Data** and use **Replicate Battle Feature**.
+
+??? image "Image Guide"
+    ![Replicate Battle Guide](../assets/images/guild-raid/replicate-battle.avif)
+
+**Replicate Battle** will enable Auto-Play, copying your **skills**, **bursts** and **positioning** on **each Turn**.
+
+You can cancel replicating at any moment. Once the Turn count exceeds saved data, Auto Play stops automatically.
+
+### Code System
+
+If you want to share your team and rotation or use someone else's, you have the ability to use the **code**.
+
+To generate the code, press the **Replicate Battle** and then **Create Code**.
+
+??? image "Image Guide"
+    ![Creating Code](../assets/images/guild-raid/code-create.avif)
+
+You can create the code only from the latest saved battle data, although you can keep up to 10 **codes**.
+
+Codes are viable only for a given season and are reset at the end of the season.
+
+To use the code, enter it in the box below.
+
+??? image "Image Guide"
+    ![Using Code](../assets/images/guild-raid/code-use.avif)
+
+Note that the code **ignores Gear**, therefore you must equip units yourself.
+
+**Code cannot be used if you miss any Costume from used ones.** Additionally, Replicate Battle will stop if any unit dies, you lack SP compared to the recorded run, or your units cooldowns mismatch the recorded ones in the run.
+
+Additionally, **codes do not work with borrowed characters.**
+
+---
+
 ## Lancelot
 
 Lancelot is an ally unique to the Guild Raid. It does not occupy a space or a slot in your active party.

@@ -5,20 +5,33 @@ const SEVERITY_ORDER = {
   advice: 3
 };
 
-function generateTeamSummary(hasAdvices) {
-  if (hasAdvices) {
-    return "Team composition looks solid! Review the tactical advice below for specific encounter nuances.";
-  }
-  return "Team composition looks solid! All Turn 1 requirements are fully met with no warnings.";
+function generateTeamSummary(hasAdvices, ctx) {
+  const t = ctx.mode.terms.turn1;
+  return hasAdvices
+    ? "Team composition looks solid! Review the tactical advice below for specific encounter nuances."
+    : `Team composition looks solid! All requirements for ${t} are fully met with no warnings.`;
 }
 
-export function evaluateTeam(team, context, rules) {
+// A mode turns rules off ONLY through `mode.disable`. Warn (once) about ids that
+// match no rule, so a typo or a renamed rule doesn't silently re-enable it.
+const warnedDisabled = new Set();
+function warnUnknownDisabled(mode, rules) {
+  for (const id of mode.disable || []) {
+    const key = `${mode.id}:${id}`;
+    if (warnedDisabled.has(key) || rules.some((r) => r.id === id)) continue;
+    warnedDisabled.add(key);
+    console.warn(`[team-evaluator] mode "${mode.id}" disables unknown rule "${id}"`);
+  }
+}
+
+export function evaluateTeam(team, ctx, rules) {
   const results = [];
+  warnUnknownDisabled(ctx.mode, rules);
   for (const rule of rules) {
-    if (rule.appliesWhen && !rule.appliesWhen(context)) continue;
-    const value = rule.check(team, context);
-    if (rule.fire(value)) {
-      const raw = rule.message(value);
+    if ((ctx.mode.disable || []).includes(rule.id)) continue;
+    const value = rule.check(team, ctx);
+    if (rule.fire(value, ctx)) {
+      const raw = rule.message(value, ctx);
       const messages = Array.isArray(raw) ? raw : [raw];
       for (const message of messages) {
         results.push({ id: rule.id, severity: rule.severity || "warning", message });
@@ -35,7 +48,7 @@ export function evaluateTeam(team, context, rules) {
     results.push({
       id: "team-all-clear",
       severity: "success",
-      message: generateTeamSummary(hasAdvices)
+      message: generateTeamSummary(hasAdvices, ctx)
     });
   }
 

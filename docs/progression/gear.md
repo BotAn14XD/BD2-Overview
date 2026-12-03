@@ -56,7 +56,7 @@ You can see the grade in the top right corner of each gear piece or to the right
 
 !!! example "Grade difference"
     * The main difference is the **amount of stats each Grade gives**. N gives the least, UR gives the most.
-    * The second difference is the **amount of Basic Attributes (main stats)** and/or their specifics. It is explained in more detail in [this chapter](#basic-attributes), although it is recommended to just follow the natural explanation without skipping other sections.
+    * The second difference is the **amount of Basic Attributes (main stats)** and/or their specifics. It is explained in more detail in [this chapter](#basic-attributes), although it is recommended to follow the natural explanation without skipping other sections.
 
 ---
 
@@ -103,7 +103,7 @@ Each upgrade costs {{Gold}} **Gold** (price depends on the Grade and Upgrade Lev
     
     Alternatively, use [**Official Gitbook**](https://browndust2.gitbook.io/probabilitydetails_en/other-probabilities/gear-crafting-and-refining#upgrade-success-probability).
 
-On **+3**, **+6** and **+9 Levels**, Option (Substats) slots are opened.<br>Aside from unlocking the Option slot itself, they enhance **Basic Attribute values** via Upgrade Scores, similar to Levels, although the +9 slot has way more impact compared to the +3 one. <!--Each slot also receives the letter {{C}},{{B}},{{A}} or {{S}}, the functionality of which will be covered in the [next chapter](#gear-refinement).-->
+On **+3**, **+6**, and **+9 Levels**, Option (Substats) slots are opened.<br>Aside from unlocking the Option slot itself, they enhance **Basic Attribute values** via Upgrade Scores, similar to Levels, although the +9 slot has way more impact compared to the +3 one. <!--Each slot also receives the letter {{C}},{{B}},{{A}} or {{S}}, the functionality of which will be covered in the [next chapter](#gear-refinement).-->
 
 
 !!! note ""
@@ -114,7 +114,7 @@ On **+3**, **+6** and **+9 Levels**, Option (Substats) slots are opened.<br>Asid
     !!! warning "Level representation"
         As you can see from the picture, some gear pieces have their level in the preview, while others have a star in their place. Do not worry — that star is a natural extension of the Upgrade system and replaces the level indicator when you reach +9 automatically.
 
-!!! warning "Time saving feature"
+!!! warning "Time-saving feature"
     To prevent exhaustion and to guarantee a quick upgrade, press the **Repeat** button, set the slider to the max (or use the MAX button), then hit the **Upgrade** button, and, finally, press the {{Skip}} **Skip** button.
     ??? image "Image Guide"
         ![Upgrade Guide](../assets/images/gear-system/upgrade_guide.avif)
@@ -126,7 +126,7 @@ On **+3**, **+6** and **+9 Levels**, Option (Substats) slots are opened.<br>Asid
 Gear Refinement comes right after Upgrades. When you reach +9 and all Options are unlocked, the **star with the number inside** will be unlocked as well.
 
 It is the so-called **Gear Score**, which represents the most important layer of enhancing values given by the gear.
-Each of the refinement scores is represented by a number from 6 to 24. The higher the number, the better bonus the gear gives, but it is also harder to obtain via refinement.
+Each of the refinement scores is represented by a number from 6 to 24. The higher the number, the better the bonus the gear gives, but it is also harder to obtain via refinement.
 
 <!--the letters {{C}}, {{B}}, {{A}} and {{S}}, with {{S}} being the best possible one.-->
 
@@ -161,9 +161,8 @@ You can change the Gear Score you have by a process called Refinement. It uses {
     (From [Official Gitbook](https://browndust2.gitbook.io/probabilitydetails_en/other-probabilities/gear-crafting-and-refining#refinement-probability-by-upgrade-level))<!--, although keep in mind it uses a different way to describe the same percentages.**-->
 
 !!! warning "Time-saving feature"
-    To prevent exhaustion and to do refinement much quicker, press the **Repeat** button, set the slider to the max (or use the MAX button), then hit the **Refinement** button, and, finally, press the {{Skip}} **Skip** button.
+    To prevent exhaustion and to do refinement much quicker, press the **Repeat** button, set the slider to the max (or use the MAX button), set the desired score and then hit the **Refinement** button.
 
-    It is advised to have the **"Ends once refining succeeds"** feature ON as it prevents you from overspending the powder. However, it means that upgrading gear to Score 18 will take a few cycles. 
     ??? image "**Image Guide**"
         ![Refinement Guide](../assets/images/gear-system/refinement_guide.avif)
      
@@ -192,7 +191,7 @@ You can check possible stats for each gear piece by pressing the ? in the refine
 ### Options
 **Options**, also known as **substats**, can be rerolled regardless of the gear's **Grade** or **Tier**. As was discussed above, there are a total of **3** Options, each giving some random stat. 
 
-Similar to Basic Attributes, you can obtain mostly "relevant" stats only, although their variety is bigger compared to Basic Attributes; for example, defensive gear can roll offensive stats of the **same damage type** (DEF armor can roll ATK, MRES armor can roll MATK).
+Similar to Basic Attributes, you can obtain mostly "relevant" stats only, although their variety is wider compared to Basic Attributes; for example, defensive gear can roll offensive stats of the **same damage type** (DEF armor can roll ATK, MRES armor can roll MATK).
 
 * Option **values** depend on the **Grade** and **Tier** of the gear.
 * Option **values** DO NOT depend on the **Gear <!--(Total)--> Score**.
@@ -222,7 +221,7 @@ To do the reroll, press the **Option Refinement** button. After that, you're giv
     ![Reroll Image](../assets/images/gear-system/reroll_confirm.avif)
 
 !!! example "Locking Stats"
-    Rerolling and praying to get 3 or 4 desired stats at once can be a lot to ask. With that in mind, you can **lock** the desired stat to prevent it from being rerolled. 
+    Rerolling and praying to get 3 or 4 desired stats at once can be a lot to ask. With that in mind, you can **lock** the desired stat to prevent it from being rerolled.
     
     To do that, press the ![Lock Icon](../assets/images/gear-system/icons/icon_lock.avif){.icon} **Lock Icon** on the left of the stat. Keep in mind that **this will increase currency consumption by the base amount for each stat locked, reaching x4 the price for 3 stats locked**.
     ??? image "**Price Dependency based on the amount of locked stats**"
@@ -237,7 +236,7 @@ To do the reroll, press the **Option Refinement** button. After that, you're giv
 
     Each Gear piece can be **upgraded to 9 levels**, **enhancing values** given by the gear and **unlocking Options** (substats).
 
-    After you upgrade your gear to +9, you can **refine** it to obtain a **score** from **6** to **24**, which enhances its values further. The higher the score is, the better, but chances are slimmer. Only the best refinement is kept; you cannot downgrade the gear.
+    After you upgrade your gear to +9, you can **refine** it to obtain a **score** from **6** to **24**, which enhances its values further. The higher the score is, the better, but the chances are slimmer. Only the best refinement is kept; **you cannot downgrade the gear**.
 
     ---
     
@@ -525,11 +524,14 @@ The whole crafting guide essentially comes down to your current needs. Here's an
             Decide by the team you're running. A proper team utilizes either {{Physical}} **Physical**{.yellow} or {{Magical}} **Magical**{.magenta} Damage type.
 
             * If you utilize both damage types, it is better to ask for help in [**Discord**](https://discord.gg/pHtsuymd3c), since it's most likely not a good one. 
-            
-            <br>
+
+            ---
+
             When it comes down to the {{Weapon}} **Weapon**, it means crafting {{ gear("Evil Dragon's Blade", "III") }} for the {{Physical}} **Physical**{.yellow} DPS and {{ gear("Travel God's Friend", "III") }} for the {{Magical}} **Magical**{.magenta} one.
             
-            They are slightly better for early game but lose to {{ gear("Peerless Javelin") }} / {{ gear("Demon's Forbidden Book") }} or {{ gear("Hammer of Thunder") }} / {{ gear("Eye of the Destroyer") }} as the game goes on.
+            They are slightly better for early game but lose to {{ gear("Peerless Javelin") }} / {{ gear("Demon's Forbidden Book") }} or {{ gear("Hammer of Thunder") }} / {{ gear("Eye of the Destroyer") }} as the game goes on. Therefore, you can aim to get 1 or 2 {{IV}} {{ gear("Evil Dragon's Blade") }} / {{ gear("Travel God's Friend") }} at most and then move towards {{IV}} {{ gear("Hammer of Thunder") }} / {{ gear("Eye of the Destroyer") }}.
+
+            ---
 
             For {{Gloves}} **Gloves**, you should craft {{ gear("God-King's Silver Arm", "III") }} / {{ gear("Prime Authority", "III") }} for the {{Physical}} **Physical**{.yellow} DPS and {{ gear("Dragon Scales Protection", "III") }} / {{ gear("Shackle of Treachery", "III") }} for the **Magical**{.magenta} one.
 
@@ -592,7 +594,7 @@ For all of these types, the build you want is different.
         * Early game: 2200+ {{ATK}} **ATK**{.yellow} / {{MATK}} **MATK**{.magenta} and 550%+ {{CritDMG}} **Crit DMG**
         * Late game: 3000+ {{ATK}} **ATK**{.yellow} / {{MATK}} **MATK**{.magenta} and 450%+ {{CritDMG}} **Crit DMG**
 
-    Weapons, as was stated earlier, are roughly equal in the gains, with {{ gear("Evil Dragon's Blade") }} and {{ gear("Travel God's Friend") }} being better with **low** excess {{CritRate}} **Crit Rate** and the rest being better with a **big** excess {{CritRate}} **Crit Rate**. 
+    Weapons, as was stated earlier, are roughly equal in the gains, with {{ gear("Evil Dragon's Blade") }} and {{ gear("Travel God's Friend") }} being better with **low** excess {{CritRate}} **Crit Rate** and the rest being better with a **big** excess {{CritRate}} **Crit Rate**.
     
     When it comes down to {{Armor}} **Armor**, and {{Helmet}} **Helmet**, there are a few combinations:
 
@@ -648,7 +650,7 @@ For all of these types, the build you want is different.
 
     These supports scale their buff depending on their own stats.
 
-    Currently there are only 2 examples of this in the game:
+    Currently, there are only 2 examples of this in the game:
 
     1. **Anti-Dystopia Diana**, which generates **Energy Guard** based on own {{MATK}} **MATK**{.magenta};
     2. **Red Riding Hood Rou**, which generates **Energy Guard** based on own {{HP}} **HP**.

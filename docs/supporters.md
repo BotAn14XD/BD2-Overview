@@ -4,6 +4,7 @@ description: A page that give a tribute to the people that keep Compendium runni
 comments: false
 image: assets/images/site-assets/supporters-banner.png
 hero: assets/images/site-assets/index-pc-nav-33.avif
+robots: noindex
 
 ---
 

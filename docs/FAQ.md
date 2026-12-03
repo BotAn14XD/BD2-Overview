@@ -331,7 +331,6 @@ icon: material/frequently-asked-questions
     To find the meaning of the slang you do not understand, use the Slang Page.
     {{ redirect_btn('misc/slang/', 'Check the Slang Page', '#00b4d8') }} 
 
-
 <style>
 .md-typeset a[target="_blank"]::after,
 .md-typeset a[href^="http://"]::after,

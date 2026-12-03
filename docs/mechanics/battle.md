@@ -78,10 +78,10 @@ Brown Dust II is a turn-based strategy in which you can position your characters
     \times \; (100\% - \text{Target's DMG Reduction\% Buffs}) \\\\
     \times \; (100\% - \text{Target's \textcolor{8A9A5B}{Property Resist\%}})\\\\
     \times \; (100\% + \text{Weak Point\%}) \\\\
-    \times \; (100\% + \text{Support Bonus\%})$
+    \times \; (100\% + \text{Support Bonus\%}) \\\\
+    \times \; (100\% + \text{Guard Down Bonus\%})$
 
     {{ redirect_btn('mechanics/damage-formula', 'Detailed Formula Breakdown') }}
-
 
 !!! example "Chain Mechanic"
     **Every time the enemy or boss tile is hit, 1 chain stack is applied.** Chains increase damage by 10% for each chain stacked on the enemy (considering that base damage without any chains is 100%).<br>**Chains are very important for content such as Fiend Hunter and Guild Raid.**

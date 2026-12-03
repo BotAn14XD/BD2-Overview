@@ -1,0 +1,2 @@
+{"rule":"COMMA_PARENTHESIS_WHITESPACE","sentence":"^\\QChangelog {: .sr-only }\\E$"}
+{"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QChangelog {: .sr-only }\\E$"}

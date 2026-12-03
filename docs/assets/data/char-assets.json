@@ -565,6 +565,11 @@
     "torso": "illust_inven_char067803_199"
   },
   {
+    "id": "miracle_santa_mamonir",
+    "name": "Miracle Santa Mamonir",
+    "torso": "illust_inven_char067804_232"
+  },
+  {
     "id": "night_of_death_mamonir",
     "name": "Night of Death Mamonir",
     "torso": "illust_inven_char067801_192"
@@ -783,6 +788,11 @@
     "id": "thorn_of_the_desert_rubia",
     "name": "Thorn of the Desert Rubia",
     "torso": "illust_inven_char000801_21"
+  },
+  {
+    "id": "pure_santa_sacred_justia",
+    "name": "Pure Santa Sacred Justia",
+    "torso": "illust_inven_char003502_231"
   },
   {
     "id": "reclaimed_destiny_sacred_justia",

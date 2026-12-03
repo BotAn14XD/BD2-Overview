@@ -28,6 +28,9 @@ theme:
     - lazyload
 #    - content.tabs.link
     - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+    - content.tooltips
     - toc.follow
     - navigation.tracking
 #    - navigation.tabs
@@ -73,7 +76,8 @@ nav:
     - 'Survey': survey.md
     - 'Banner Recommendations': https://zormolo.github.io/BD2-Banner-Recommendation/
     - 'Our Discord Server': https://discord.gg/tays83ew3N
-    - 'P2W Efficiency Spreadsheet': https://docs.google.com/spreadsheets/d/19X4TjCjyrl6XV1jCh6kRoChubKjL9xBZbfyh9SB2egg/edit
+
+    - 'Package Value Calculator': misc/p2w-calc.md
     - '---': '#'
     - 'Support Compendium': https://www.patreon.com/cw/BotAn14XD
     - '---': '#'
@@ -83,6 +87,7 @@ repo_url: https://github.com/BotAn14XD/BD2-Overview
 extra_css:
   - stylesheets/fonts.css
   - stylesheets/main.css
+  - stylesheets/announce.css
   - stylesheets/survey.css
   - stylesheets/rapport.css
   - stylesheets/slang.css
@@ -91,18 +96,25 @@ extra_css:
   - stylesheets/fiend-hunter-bosses.css
   - stylesheets/teambuild.css
   - stylesheets/supporters.css
-  - stylesheets/ads.css
+  - stylesheets/interactions.css
+  - stylesheets/winter.css
+  - stylesheets/packages.css
   - assets/katex/katex.min.css
 extra_javascript:
   - javascripts/main.js
+  - javascripts/announce.js
   - javascripts/rapport.js
   - javascripts/checklist.js
   - javascripts/fiend-hunter-bosses.js
-  - javascripts/ads.js
   - assets/katex/katex.min.js
   - assets/katex/contrib/auto-render.min.js
   - javascripts/katex-config.js
+  - path: javascripts/packages.mjs
+    type: module
   - javascripts/teambuild/teambuild.mjs
+  - javascripts/winter.js
+  - path: javascripts/interactions.mjs
+    type: module
   - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js
 plugins:
   - search
@@ -186,6 +198,7 @@ copyright: >
   &copy; 2026 BotAn &middot;
   <a href="/BD2-Overview/privacy/">Privacy Policy</a> &middot;
   <a href="/BD2-Overview/sitemap/">Sitemap</a> &middot;
+  <a href="/BD2-Overview/changelog/">Changelog</a> &middot;
   <a href="/BD2-Overview/supporters/">Compendium Supporters</a><br>
   <div style="margin-top: 0.35rem;">
   <span style="font-size: 0.8em; color: var(--md-default-fg-color--lighter);">
