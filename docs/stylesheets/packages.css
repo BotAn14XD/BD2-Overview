@@ -23,8 +23,6 @@
 .md-typeset details.pk{--pk-c:#6b7280;--pk-s:rgba(107,114,128,.12);margin:.35rem 0;border-color:var(--pk-c)}
 .md-typeset details.pk>summary{padding:.4rem 1.8rem .4rem 2.2rem;background-color:var(--pk-s)}
 .md-typeset details.pk>summary::before{background-color:var(--pk-c);-webkit-mask-image:var(--pk-icon);mask-image:var(--pk-icon)}
-.md-typeset .pk-new details.pk{--pk-c:var(--pk-new);--pk-s:rgba(157,101,201,.14)}
-.pk-new{margin:0 0 1rem;padding:.1rem 0 .5rem;border-top:3px solid var(--pk-new);border-radius:.3rem;background:rgba(157,101,201,.07)}
 .pk-new h3{margin:.6rem 0 .2rem;padding:0 .5rem}
 
 .pk-eff{position:relative;justify-self:start;min-width:4rem;padding:.15rem .7rem .3rem;border-radius:.9rem;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
@@ -97,3 +95,29 @@
 .pk-mine-ctl select{width:auto;min-width:14rem}
 .pk-custom{font-size:.8rem;margin:0 0 .6rem;padding:.35rem .7rem;border-left:3px solid var(--pk-accent);background:var(--md-default-fg-color--lightest,#8882);border-radius:.2rem}
 .pk-custom button{margin-left:.5rem;padding:.1rem .6rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:.4rem;background:none;color:inherit;font:inherit;cursor:pointer}
+
+/* New-account offer: contrast RGB border + clean inner gradient */
+.md-typeset details.pk.pk-new-row {
+  --pk-rgb: linear-gradient(90deg, #ff3b5c, #ff9f1c, #ffe600, #00e676, #00b0ff, #d500f9);
+  --pk-new-bg: linear-gradient(
+    90deg,
+    rgba(255, 59, 92, 0.14) 0%,
+    rgba(0, 176, 255, 0.10) 55%,
+    rgba(213, 0, 249, 0.14) 100%
+  );
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(var(--md-default-bg-color, #fff), var(--md-default-bg-color, #fff)) padding-box,
+    var(--pk-rgb) border-box;
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.md-typeset details.pk.pk-new-row > summary {
+  background: var(--pk-new-bg);
+}
+
+/* Keep the diamond icon high-contrast instead of inheriting dark efficiency shades */
+.md-typeset details.pk.pk-new-row > summary::before {
+  background: var(--pk-rgb);
+}

@@ -531,22 +531,21 @@ async function init(root) {
   // --- Evaluation --------------------------------------------------------
 
   function runEvaluation() {
-    history.replaceState(null, "", encodeState());
     const team = teamState
-    .map(slot => {
-      if (!slot?.id) return null;
-      const unit = units.find(u => u.id === slot.id);
-      if (!unit) return null;
-      const pots = currentMode.usesPotentials ? slot.potentials : new Set();   // NEW
-      return {
-        ...unit,
-        dupe: slot.dupe,
-        activePotentials: pots,
-        currentSP: calculateUnitSP(unit, slot.dupe, pots),
-        effects: resolveUnitEffects(unit, pots)
-      };
-    })
-  .filter(Boolean);
+      .map(slot => {
+        if (!slot?.id) return null;
+        const unit = units.find(u => u.id === slot.id);
+        if (!unit) return null;
+        const pots = currentMode.usesPotentials ? slot.potentials : new Set();
+        return {
+          ...unit,
+          dupe: slot.dupe,
+          activePotentials: pots,
+          currentSP: calculateUnitSP(unit, slot.dupe, pots),
+          effects: resolveUnitEffects(unit, pots)
+        };
+      })
+      .filter(Boolean);
 
     const resultsDiv = root.querySelector("#bd2-results");
     resultsDiv.innerHTML = "";
@@ -555,6 +554,8 @@ async function init(root) {
       resultsDiv.innerHTML = `<p class="empty-msg">Select all ${currentMode.teamSize} costumes to evaluate the team.</p>`;
       return;
     }
+
+    history.replaceState(null, "", encodeState());
 
     const results = evaluateTeam(team, { mode: currentMode }, rules);
 

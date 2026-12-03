@@ -934,7 +934,7 @@ The damage scales every 3 seconds upward according to the following logic:
 
 Current Season revolves mainly around Poison and Frost stacking. 
 
-DPS that show themselves the best are **Nebris — Labyrinth Gatekeeper**, **Blade — Apostle** and .
+DPS that show themselves the best are **Nebris — Labyrinth Gatekeeper** and **Blade — Apostle**.
 
 When in comes to Supports / Curse units, there are a lot of options, such as **Refithea — Poolside Fairy**, **Celia — The Curse**, **Cynthia — Warmth within the Severe Cold** and others.
 
