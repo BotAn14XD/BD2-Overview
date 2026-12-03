@@ -6,7 +6,7 @@ icon: material/clock
 
 ---
 
-![Changelog](assets/images/site-assets/index-pc-nav-39.avif){: .card-header-img fetchpriority=high loading=eager }\
+![Changelog](assets/images/site-assets/index-pc-nav-39.avif){: .card-header-img fetchpriority=high loading=eager }
 
 # Changelog {: .sr-only }
 
