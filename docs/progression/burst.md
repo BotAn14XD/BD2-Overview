@@ -189,7 +189,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Descendant of the Great Witch Celia** **Burst 2**{.yellow}
     * **Bittersweet Bunny Darian** **Burst 3**{.yellow}
     * **Prophetic Dream Darian** **Burst 1**{.yellow}
-    * **Beach Vacation Eclipse** **Bursts 1**{.yellow}
+    * **Beach Vacation Eclipse** **Burst 1**{.yellow}
     * **Piercing Magic Bow Eleaneer** **Bursts 1-2**{.yellow}
     * **Code Name O Elise** **Burst 1**{.yellow}
     * **Naive Lady Elise** **Burst 3**{.yellow}
@@ -197,7 +197,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Night of Jealousy Levia** **Burst 1**{.yellow}
     * **Maid Name R Liatris** **Burst 1**{.yellow}
     * **Last Hope Loen** **Burst 1**{.yellow}
-    * **Ocean Vanguard Luvencia** **Bursts 1**{.yellow}
+    * **Ocean Vanguard Luvencia** **Burst 1**{.yellow}
     * **Beachside Justice Michaela** **Bursts 1**{.yellow}
     * **New Hire Nebris** **Bursts 1-2**{.yellow}
     * **Deadeye Nekyndalia** **Bursts 1-2**{.yellow}

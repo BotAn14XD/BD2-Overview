@@ -1,5 +1,5 @@
 ---
-description: A utility tool that evaluates Brown Dust II teams for general content, pinpoints teambuild mistakes and gives advices to improve the team.
+description: A utility tool that evaluates Brown Dust II teams for general content, pinpoints team-building mistakes, and gives advice to improve the team.
 comments: true
 image: assets/images/site-assets/team-evaluator-banner.png
 hero: assets/images/site-assets/index-pc-nav-30_2.avif

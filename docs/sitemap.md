@@ -10,7 +10,7 @@
         * [Battle System](mechanics/battle.md)
         * [Damage Formula](mechanics/damage-formula.md)
         * [Gacha System](mechanics/gacha.md)
-    * Characters Progression
+    * Character Progression
         * [Burst System](progression/burst.md)
         * [Gear System](progression/gear.md)
         * [Potential Liberation](progression/potentials.md)

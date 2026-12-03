@@ -55,7 +55,7 @@ Brown Dust II relies on a simple draw system.
     In a vacuum, a lack of hard guarantee on featured units seems unforgiving. However, given the generous 3% base 5★ rate, steady {{Draw_Ticket}} Draw Ticket income, and manageable dupe scaling, the overall economy is **F2P-friendly**.
 
 !!! warning "To players from other gachas"
-    As was stated, in Brown Dust II, <u>**rates do not gradually ramp up**</u>. **"Soft pity" refers to the flat guaranteed 5★ at 100 pulls, while "Hard pity" refers to the 200-point spark exchange.**
+   As stated previously, in Brown Dust II, <u>**rates do not gradually ramp up**</u>. **"Soft pity" refers to the flat guaranteed 5★ at 100 pulls, while "Hard pity" refers to the 200-point spark exchange.**
 
     For more explanation, read the sections below.
 
@@ -254,7 +254,7 @@ This banner is available when you open the Gacha tab for the first time. This ba
 
     ---
 
-    **Do not worry if you selected someone else**. Your choice here will not make or break account progression. You will naturally acquire off-rate copies over time, and a single {{pl1}} copy has minimal impact on long-term viability.
+    **Do not worry if you selected someone else.** Your choice here will not make or break account progression. You will naturally acquire off-rate copies over time, and a single {{pl1}} copy has minimal impact on long-term viability.
 
 ---
 
@@ -392,7 +392,7 @@ These banners allow you to obtain a ★5 Costume from each Draw.
 
 !!! tip "Pulling Guide {{ share_btn('anni-banner') }}"
 
-    Since {{Third_Anniversary_S5_Costume_Draw_Ticket}} **★5 Costume Draw Tickets** are given on special occasions in **limited** quantities, and each new Banner uses different **Costume Tickets** (for example, 2nd Anniversary / 3rd Anniversary ones), **there is no point in saving these tickets**. Using them immediately is **strongly recommended**.
+    Since {{Third_Anniversary_S5_Costume_Draw_Ticket}} **★5 Costume Draw Tickets** are given on special occasions in **limited** quantities, and each new banner uses different **Costume Tickets** (for example, 2nd Anniversary or 3rd Anniversary ones), **saving these tickets serves no purpose**. Using them immediately is **strongly recommended**.
     
     Moreover, the more you hoard these tickets, the bigger the chance of them awarding you {{Golden_Thread}} **Golden Thread** instead of a Costume, which is worse for the account progression.
 
@@ -431,7 +431,7 @@ This banner allows you to select a Costume to draw, essentially creating a custo
 
     **Reasons why 12Pick is better than 1Pick:**
     
-    * 1Pick has **offrates**, which reduces the overall efficiency of the banner, while 12Pick only rolls off-rates when triggering the soft pity safety net.
+    * 1Pick has **off-rates**, which reduces the overall efficiency of the banner, whereas 12Pick only rolls off-rates when triggering the soft pity safety net.
     * 1Pick prioritizes fewer Costumes to pull, but in larger quantities (dupes). While it's not bad per se, Brown Dust II is still a **roster** game, and having multiple supports in a minimal "working" state is better compared to one overinvested support.
     * New players have worse game understanding even with guidance from different sources. That means it is easier to opt for questionable decisions. 
     * 12Pick, despite having no hard pity, still gives {{Powder_of_Hope}} **Powder of Hope**, which, in the long run, equals Costumes the same way 1Pick does.   
@@ -497,19 +497,19 @@ It is NOT [12Pick Golden Hand Selective Draw](#12pick-golden-hand-selective-draw
     Once you have upgraded any primary targets to their recommended breakpoints, you can swap those with the following instead:
 
     * **Water Park Queen Wilhelmina ({{Water}} Water)** (until {{pl4}})
-    * **Robin Hood Zenith ({{Wind}} Wind)** (until {{pl3}} or {{pl5}})
-    * **Unraveling Mummy Nekyndalia ({{Wind}})** (until {{pl1}})
     * **Iron Monarch Wilhelmina ({{Water}} Water)** (until {{pl4}})
+    * **Robin Hood Zenith ({{Wind}} Wind)** (until {{pl3}} or {{pl5}})
     * **Poolside Guardian Zenith ({{Wind}} Wind)** (until {{pl5}})
+    * **Unraveling Mummy Nekyndalia ({{Wind}} Wind)** (until {{pl1}})
+    * **Deadeye Nekyndalia ({{Wind}} Wind)** (until {{pl1}})
     * **Magical Innovator Diana ({{Wind}} Wind)** (until {{pl5}})    
     * **Miracle Marine Mamonir ({{Water}} Water)** (until {{pl5}})
     * **Shadowed Bunny Eleaneer ({{Darkness}} Darkness)** (until {{pl4}})
     * **Red Riding Hood Rou ({{Darkness}} Darkness)** (until {{pl5}})
     * **Medical Club Teresse ({{Water}} Water)** (until {{pl5}})
     * **Young Lady Blade ({{Darkness}} Darkness)** (until {{pl5}})
-    * **Deadeye Nekyndalia ({{Wind}})** (until {{pl1}})
-    * **The Gluttonous Refithea ({{Light}})** (until {{pl4}} or {{pl5}})
-    * **Retired Legend Olivier ({{Light}})** (until {{pl4}})
+    * **The Gluttonous Refithea ({{Light}} Light)** (until {{pl4}} or {{pl5}})
+    * **Retired Legend Olivier ({{Light}} Light)** (until {{pl4}})
     * **Shadowed Dream Sonya ({{Darkness}} Darkness)** (until {{pl4}})
     * **New Hire Seir ({{Darkness}} Darkness)** (until {{pl5}})
 
@@ -537,7 +537,7 @@ This banner allows you to select a specific **Property (Element)** and guarantee
 
     At the beginning you can focus on getting decent upgrade level for [Refithea](https://browndust2.miraheze.org/wiki/Refithea)'s and [Helena](https://browndust2.miraheze.org/wiki/Helena)'s Costumes ({{Light}} **Light**), but, generally speaking, any Property is decent to pick. 
 
-    Later on, focus on the Property that you have weaker supports in. 
+    Later on, focus on the Property that you have weaker supports in.
 
     Even later on, when you have most of the units at {{pl5}}, focus on the Property that minimizes your chances of rolling excess {{pl5}} duplicates (converting into {{Golden_Thread}} **Golden Thread**), even if it means picking up units with barely any usage.
 
