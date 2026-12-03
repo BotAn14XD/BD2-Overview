@@ -172,16 +172,20 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Eternal Chains Kyouka Uzen** **Burst 1**{.magenta}
     * **Homunculus Lathel** **Burst 2-3**{.yellow}
     * **Miracle Marine Mamonir** **Bursts 1-3**{.yellow}
+    * **Miracle Santa Mamonir** **Burst 1**{.yellow}
     * **Apostle Morpeah** **Burst 1**{.yellow}
     * **Unraveling Mummy Nekyndalia** **Burst 1**{.yellow}
+    * **The Gluttonous Refithea** **Bursts 1-3**{.yellow}
     * **New Hire Seir** **Bursts 1-2**{.yellow}
     * **Medical Club Teresse** **Bursts 1-2**{.yellow}
+    * **Robin Hood Zenith** **Bursts 1-3**{.yellow}
 
 === "Medium Priority"
     * **Fire Graffiti Anastasia** **Burst 3**{.yellow}
     * **The Fallen Angelica** **Burst 1**{.yellow}
     * **Sealed Desires Aquila** **Bursts 1-2**{.yellow}
     * **Young Lady Blade** **Burst 1**{.yellow}
+    * **B-Rank Manager Gray** **Burst 1**{.yellow}
     * **Descendant of the Great Witch Celia** **Burst 2**{.yellow}
     * **Bittersweet Bunny Darian** **Burst 3**{.yellow}
     * **Prophetic Dream Darian** **Burst 1**{.yellow}
@@ -191,6 +195,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Naive Lady Elise** **Burst 3**{.yellow}
     * **Sunny Inn Hand Helena** **Burst 3**{.yellow}
     * **Night of Jealousy Levia** **Burst 1**{.yellow}
+    * **Maid Name R Liatris** **Burst 1**{.yellow}
     * **Last Hope Loen** **Burst 1**{.yellow}
     * **Ocean Vanguard Luvencia** **Bursts 1**{.yellow}
     * **Beachside Justice Michaela** **Bursts 1**{.yellow}
@@ -201,6 +206,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Thorn of the Desert Rubia** **Bursts 1,3**{.yellow}
     * **Reclaimed Destiny Sacred Justia** **Burst 1**{.yellow}
     * **Magical Violet Palette** **Burst 1**{.yellow}
+    * **Pure Santa Sacred Justia** **Bursts 1-2**{.yellow}
     * **Pool Party Scheherazade** **Bursts 1,3**{.yellow}
     * **Bikini Agent Sylvia** **Bursts 1,3**{.yellow}
     * **Ame-no-Mitori Tenka Izumo** **Burst 1**{.magenta}
@@ -208,10 +214,12 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Night of Betrayal Valze** **Bursts 1-2**{.yellow}
     * **Cheers to Victory Venaka** **Bursts 1-3**{.yellow}
     * **DJ Venaka** **Burst 1**{.yellow}
+    * **Snow White Ventana** **Bursts 1,3**{.yellow}
     * **Frozen Queen Wilhelmina** **Burst 1**{.yellow}
     * **Comeback Idol Yuri** **Bursts 1,3**{.yellow}
 
 === "Low Priority"
+    * **Sword Breaker Alec** **Burst 1**{.yellow}
     * **Fire Graffiti Anastasia** **Bursts 1-2**{.yellow}
     * **The Fallen Angelica** **Bursts 2-3**{.yellow}
     * **Savage Warrior Aquila** **Bursts 1-3**{.yellow}
@@ -223,11 +231,14 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Beach Vacation Eclipse** **Bursts 2-3**{.yellow}
     * **Code Name O Elise** **Bursts 2-3**{.yellow}
     * **Naive Lady Elise** **Bursts 1,2**{.yellow}
+    * **B-Rank Manager Gray** **Bursts 2-3**{.yellow}
     * **Eternal Chains Kyouka Uzen** **Bursts 2-3**{.magenta}
     * **Night of Jealousy Levia** **Bursts 2-3**{.yellow}
+    * **Maid Name R Liatris** **Bursts 2-3**{.yellow}
     * **Last Hope Loen** **Bursts 2-3**{.yellow}
     * **Ocean Vanguard Luvencia** **Bursts 2-3**{.yellow}
     * **Wild Dog Luvencia** **Bursts 1-3**{.yellow}
+    * **Miracle Santa Mamonir** **Bursts 2-3**{.yellow}
     * **Beachside Justice Michaela** **Bursts 2-3**{.yellow}
     * **New Hire Nebris** **Burst 3**{.yellow}
     * **Deadeye Nekyndalia** **Burst 3**{.yellow}
@@ -236,6 +247,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Steel Engine Rafina** **Burst 3**{.yellow}
     * **Lord of the Cosmos Ren Yamashiro** **Bursts 2-3**{.magenta}
     * **Thorn of the Desert Rubia** **Burst 2**{.yellow}
+    * **Pure Santa Sacred Justia** **Burst 3**{.yellow}
     * **Reclaimed Destiny Sacred Justia** **Bursts 2-3**{.yellow}
     * **Pool Party Scheherazade** **Burst 2**{.yellow}
     * **The Lapis Witch Scheherazade** **Burst 1**{.yellow}
@@ -245,10 +257,12 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Starlight Guardian Tyr** **Burst 3**{.yellow}
     * **Night of Betrayal Valze** **Burst 3**{.yellow}
     * **DJ Venaka** **Bursts 2-3**{.yellow}
+    * **Snow White Ventana** **Burst 2**{.yellow}
     * **Frozen Queen Wilhelmina** **Bursts 2-3**{.yellow}
     * **Comeback Idol Yuri** **Burst 2**{.yellow}
 
 === "Complete Skip"
+    * **Sword Breaker Alec** **Bursts 2-3**{.yellow}
     * **Descendant of the Great Witch Celia** **Burst 3**{.yellow}
     * **Piercing Magic Bow Eleaneer** **Burst 3**{.yellow}
     * **Blood Glutton Justia** **Bursts 1-3**{.yellow}

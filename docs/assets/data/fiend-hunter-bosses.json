@@ -2182,5 +2182,58 @@
         "slope": "1.5"
       }
     }
+  },
+  {
+    "season": "85",
+    "seasonEvent": "Honest Clause",
+    "name": "GNR-GH01",
+    "property": "Darkness",
+    "id": "9279",
+    "defaultCostumeID": "927900",
+    "dateStart": "2026-12-10",
+    "dateEnd": "2026-12-16",
+    "HP": {
+      "base": "10000",
+      "rate": "1",
+      "slope": "1.00"
+    },
+    "ATK": {
+      "base": "100",
+      "rate": "1",
+      "slope": "1"
+    },
+    "stages": {
+      "easy": {
+        "skipATKParamAddend": "TRUE",
+        "param": "2"
+      },
+      "normal": {
+        "param": "4"
+      },
+      "hard": {
+        "param": "7"
+      },
+      "veryHard": {
+        "param": "13"
+      },
+      "challenge": {
+        "flat": {
+          "HP": "9000000000000",
+          "ATK": "5000"
+        }
+      }
+    },
+    "paramAddend": {
+      "HP": {
+        "base": "2310",
+        "rate": "4000",
+        "slope": "2.9"
+      },
+      "ATK": {
+        "base": "100",
+        "rate": "3",
+        "slope": "1.5"
+      }
+    }
   }
 ]

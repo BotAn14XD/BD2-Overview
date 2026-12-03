@@ -50,7 +50,7 @@
     "element": "fire",
     "effects": [
         "smallAOE",
-        "critDMGSelfAmp",
+        "critDmgSelfAmp",
         "mainTargetDamage"
     ],
     "chains": 10,
@@ -236,7 +236,7 @@
       "element": "light",
       "effects": [
         "physAttackAmp",
-        "critRate"
+        "critRateAmp"
       ],
       "chains": 0,
       "orderPriority": 0,
@@ -557,7 +557,7 @@
       "element": "wind",
       "effects": [
         "propertyDmgAmp",
-        "critRate"
+        "critRateAmp"
       ],
       "chains": 0,
       "orderPriority": 0,
@@ -850,7 +850,7 @@
       "character": "emma",
       "name": "Haggard Delinquent Emma",
       "role": [
-        "DPS"
+        "support"
       ],
       "damageType": null,
       "element": "light",
@@ -1537,7 +1537,6 @@
       "character": "justia",
       "name": "Pool Party Justia",
       "role": [
-        "DPS",
         "tank",
         "support"
       ],
@@ -1888,7 +1887,7 @@
       "damageType": "physical",
       "element": "fire",
       "effects": [
-        "mediumAOE",
+        "bigAOE",
         "conditionalDamage"
       ],
       "chains": 1,
@@ -1897,7 +1896,7 @@
       "spBreak": { },
       "potentials": [
         {"id": "sp_break", "label": "SP -1", "spDelta": "-1"},
-        {"id": "range_up", "label": "Range Up", "addEffects": ["bigAOE"], "removeEffects": ["mediumAOE"],"icon": "range1_12"}
+        {"id": "range_up", "label": "Range Up", "icon":"range2_21"}
       ]
     },
     {
@@ -2201,6 +2200,29 @@
       "spBreak": { "1": 2 }
     },
     {
+      "id": "miracle_santa_mamonir",
+      "character": "mamonir",
+      "name": "Miracle Santa Mamonir",
+      "role": [
+        "tank",
+        "dps"
+      ],
+      "damageType": "magic",
+      "element": "water",
+      "effects": [
+        "revive",
+        "hpScalingDamage",
+        "bigAOE"
+      ],
+      "chains": 8,
+      "orderPriority": 5,
+      "spCost": 6,
+      "spBreak": { "1": 5 },
+      "potentials": [{
+        "id": "range_up", "label": "Range Up", "addEffects": ["bigAOE"], "removeEffects": ["mediumAOE"], "icon":"range1_29"
+      }]
+    },
+    {
       "id": "night_of_death_mamonir",
       "character": "mamonir",
       "name": "Night of Death Mamonir",
@@ -2220,7 +2242,7 @@
       "spCost": 4,
       "spBreak": { "1": 3 },
       "potentials": [{
-        "id": "range_up", "label": "Range Up", "addEffects": ["bigAOE"], "removeEffects": ["mediumAOE"], "icon":"range1_29"
+        "id": "sp_break", "label": "SP -1", "spDelta": "-1"
       }]
     },
     {
@@ -3086,6 +3108,25 @@
       "spBreak": { "3": 3 }
     },
     {
+      "id": "pure_santa_sacred_justia",
+      "character": "sacred_justia",
+      "name": "Pure Santa Sacred Justia",
+      "role": [
+        "DPS"
+      ],
+      "damageType": "physical",
+      "element": "light",
+      "effects": [
+        "bigAOE",
+        "spCostReductionSelf",
+        "physAttackSelfAmp"
+      ],
+      "chains": 1,
+      "orderPriority": 10,
+      "spCost": 6,
+      "spBreak": { "1": 5 }
+    },
+    {
       "id": "reclaimed_destiny_sacred_justia",
       "character": "sacred_justia",
       "name": "Reclaimed Destiny Sacred Justia",
@@ -3532,7 +3573,7 @@
       "damageType": "physical",
       "element": "wind",
       "effects": [
-        "mediumAOE",
+        "bigAOE",
         "conditionalDamage",
         "spCostIncreaseSelf"
       ],
@@ -3589,7 +3630,7 @@
         "DPS",
         "debuffer"
       ],
-      "damageType": "null",
+      "damageType": "magic",
       "element": "wind",
       "effects": [
         "mediumAOE",

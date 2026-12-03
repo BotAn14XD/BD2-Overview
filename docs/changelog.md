@@ -1,0 +1,51 @@
+---
+comments: false
+image: assets/images/site-assets/changelog-banner.png
+hero: assets/images/site-assets/index-pc-nav-39.avif
+icon: material/clock
+
+---
+
+![Changelog](assets/images/site-assets/index-pc-nav-39.avif){: .card-header-img fetchpriority=high loading=eager }\
+
+# Changelog {: .sr-only }
+
+## 3.5 Anniversary Update — 03.12.2026
+
+### New {: .yellow }
+
+- **Package Value Calculator**: compare P2W packages by value so you can see which are worth buying, as well as optimize your budget.
+- **Code System guide**: how codes work in Fiend Hunter and Guild Raid.
+- **Changelog**: now displays changes not only in Discord and GitHub, but also on the website directly.
+- **Badge System**: follow the new or updated content easier with badges "NEW" or "UPDATED".
+- **Announcement Pop-Up**: A notification about the newest update.
+
+### Updated {: .magenta }
+
+- **Team Evaluator v2.0.0**: new evaluation modes (previously v1.1.2), ability to copy team and addition of new Costumes.
+- **Rapport Talks**: now include **Pure Santa Sacred Justia**, **Miracle Santa Mamonir**, **Retired Legend Olivier**, and **Deal Snatcher Luvencia**.
+- **Rapport page**: added information about unique Gifts.
+- **Soul Wager Strategy**: sections rewritten for clarity, added link to the Babylath's Library.
+- **Slang page**: added new terms, a "Copy Share Link" button on every entry, and rewrote backend data to json file.
+- **Damage Formula page**: added Guard Down Multiplier, separated DoT case in Augmentation, updated Costumes data.
+- **Damage Formula publishing**: added Guard Down Multiplier (version 1.2).
+- **Gear System page** and **New Player page**: small improvements.
+- **Fiend Hunter Calculator**: added new boss, GNR-GH01.
+- **New Player Page**: updated Mirror Wars shops recommendations to include Sparks of Rampage.
+- **Index Page & Sitemap**: expanded with new side resources and changelog.
+- **Winter theme**: a bit of seasonal magic.
+- **Last Modified Date**: moved to the top of the page to easier keep track of the last date page got updated.
+
+### Fixed {: .orange }
+
+- Territory page display issue.
+- "Selective Draw Tickets" naming.
+- Admonition icon positioning.
+- Various slang entries.
+- Incorrect number in Damage Formula page example.
+- Typos in Damage Formula page.
+- Rapport Page wrong time fix and table wrapping fix.
+
+## Prior Updates
+
+Prior changes can be tracked via [GitHub commit history](https://github.com/BotAn14XD/BD2-Overview/commits/main?until=2026-12-02).

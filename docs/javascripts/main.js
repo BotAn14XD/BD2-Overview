@@ -131,7 +131,7 @@ if (typeof document$ !== "undefined") {
 
 document.addEventListener('click', function (event) {
     const button = event.target.closest('.share-btn');
-    if (!button) return;
+    if (!button || button.tagName === 'SELECT') return;
 
     event.stopPropagation();
 
@@ -193,3 +193,33 @@ document.addEventListener(
   },
   true
 );
+
+(typeof document$ !== "undefined" ? document$ : { subscribe: f => document.addEventListener("DOMContentLoaded", f) })
+  .subscribe(() => {
+    const date = document.querySelector(".md-content__inner > .md-source-file");
+    if (!date) return;
+    const hero = document.querySelector(".md-content__inner > p > .card-header-img");
+    if (hero) hero.parentElement.after(date);
+    else date.parentElement.prepend(date);
+  });
+
+(function () {
+  var NAV_BADGES = [
+    { path: "/misc/p2w-calc/", label: "NEW",     until: "2027-12-17" },
+    { path: "/misc/team-evaluator/", label: "UPDATED", until: "2027-12-17" },
+    { path: "/content/rapport/", label: "UPDATED", until: "2027-12-10" },
+    { path: "/misc/fh-calc/", label: "UPDATED", until: "2027-12-10" }
+  ];
+  function apply() {
+    var today = new Date().toISOString().slice(0, 10);
+    NAV_BADGES.forEach(function (b) {
+      if (b.until < today) return;
+      document.querySelectorAll(".md-nav__link[href], .md-tabs__link[href]").forEach(function (a) {
+        if ((a.getAttribute("href") || "").indexOf("#") !== -1) return;
+        if (a.pathname.endsWith(b.path)) a.dataset.badge = b.label;
+      });
+    });
+  }
+  if (typeof document$ !== "undefined") document$.subscribe(apply);
+  else document.addEventListener("DOMContentLoaded", apply);
+})();

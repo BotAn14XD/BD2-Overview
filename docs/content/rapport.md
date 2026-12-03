@@ -35,7 +35,7 @@ To access the Rapport Menu, either click on the Rapport button on the Home Scree
 
 ## Overview
 
-Each day you are given 3 **Talks** to interact with Costumes. You can interact with one costume only once, which essentially means **you can interact with up to 3 Costumes per day** and your attempts are reset at {{ time('15:00') }} regardless of the number of attempts you had left beforehand.
+Each day you are given 3 **Talks** to interact with Costumes. You can interact with one costume only once, which essentially means **you can interact with up to 3 Costumes per day** and your attempts are reset at {{ time('00:00') }} regardless of the number of attempts you had left beforehand.
 
 You can only interact with and gift Costumes **that you currently own**.
 
@@ -71,20 +71,22 @@ Upon obtaining the maximum level for the Costume, you can talk an infinite numbe
 
 ## Gifts
 
-There are a total of **7** Gifts. You can give them to Costumes to increase their **EXP**. 
+There are a total of **9** Gifts. You can give them to Costumes to increase their **EXP**.
 
-All Gifts are obtainable from {{Powder_of_Hope}} **Powder of Hope** and {{Golden_Thread}} **Golden Thread** Shops. 
+Most of the Gifts are obtainable from {{Powder_of_Hope}} **Powder of Hope** and {{Golden_Thread}} **Golden Thread** Shops.
 
 Each Costume prefers a specific Drink. Gifting this specific drink will grant **40 EXP**, while gifting any other will grant **20** instead.
 
 ![Special Drink](../assets/images/rapport/icons/icon_resource190007_401_2.avif "Special Drink"){.icon} **Special Drink** is preferred by **everyone** and will give you **150 EXP** upon gifting.
 
-To fully upgrade the Costume's Rapport, you need 53 Gifts.
+Some gifts like ![Stick-Shaped Treat](../assets/images/rapport/icons/icon_resource190008_446_3.avif "Stick-Shaped Treat"){.icon} **Stick-Shaped Treat** are also preferred by **everyone** and also will give **150 EXP** upon gifting, but, unlike ![Special Drink](../assets/images/rapport/icons/icon_resource190007_401_2.avif "Special Drink"){.icon} **Special Drink**, they are not purchasable in the Shop and instead **are given on special occasions in limited amounts**.
+
+To fully upgrade the Costume's Rapport, you need 53 Normal Gifts.
 
 !!! example "Better Strategy"
      Instead of gifting 53 Gifts, first **have a single Talk with the best answer**.
 
-     This way, the number of Gifts required is lowered to exactly 50, which makes it easier to progress with multiple Costumes at once (due to the purchase limit of 100 on any given Gift, except ![Special Drink](../assets/images/rapport/icons/icon_resource190007_401_2.avif "Special Drink"){.icon} Special Drink).
+     This way, the number of Gifts required is lowered to exactly 50, which makes it easier to progress with multiple Costumes at once (due to the purchase limit of 100 on any given Gift, except ![Special Drink](../assets/images/rapport/icons/icon_resource190007_401_2.avif "Special Drink"){.icon} Special Drink or other unique Gifts).
 
 ??? abstract "List of Gifts"
      <div class="no-bullets">
@@ -95,7 +97,9 @@ To fully upgrade the Costume's Rapport, you need 53 Gifts.
      * ![Fragrant Whiskey](../assets/images/rapport/icons/icon_resource190004_398_3.avif "Fragrant Whiskey"){.icon-portrait} **Fragrant Whiskey**
      * ![Warm Black Tea](../assets/images/rapport/icons/icon_resource190005_399_3.avif "Warm Black Tea"){.icon-portrait} **Warm Black Tea**
      * ![Sweet Soda](../assets/images/rapport/icons/icon_resource190006_400_2.avif "Sweet Soda"){.icon-portrait} **Sweet Soda**
-     * ![Special Drink](../assets/images/rapport/icons/icon_resource190007_401_2.avif "Special Drink"){.icon-portrait} **Special Drink**
+     * ![Special Drink](../assets/images/rapport/icons/icon_resource190007_401_2.avif "Special Drink"){.icon-portrait} **Special Drink**{.yellow}
+     * ![Stick-Shaped Treat](../assets/images/rapport/icons/icon_resource190008_446_3.avif "Stick-Shaped Treat"){.icon-portrait} **Stick-Shaped Treat**{.yellow}
+     * ![Chocolate](../assets/images/rapport/icons/icon_resource190009_447_3.avif "Chocolate"){.icon-portrait} **Chocolate**{.yellow}
 
      </div>
 
@@ -240,9 +244,9 @@ Each Costume has a separate **Level Cap** that limits the maximum level you can 
 
 Once you obtain Levels 10, 15, and 20, you obtain a special Reward. For Level 10, it is a collection item related to the Costume, while for Levels 15 and 20, the rewards are stickers instead.
 
-!!! abstract "Cost to Max a Costume's Rapport (2100 EXP)" 
+!!! abstract "Cost to Max a Costume's Rapport (2100 EXP)"
 
-     <span class="responsive-table-wrapper">
+     <div class="responsive-table-wrapper">
      <table class="data-table">
           <thead>
                <tr>
@@ -265,7 +269,7 @@ Once you obtain Levels 10, 15, and 20, you obtain a special Reward. For Level 10
                </tr>
           </tbody>
      </table>
-     </span>
+     </div>
 
 ## Story
 

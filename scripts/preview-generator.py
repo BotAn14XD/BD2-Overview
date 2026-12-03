@@ -1,109 +1,40 @@
 #!/usr/bin/env python3
 """Generate one small share/redirect page per glossary term.
 
-Runs AFTER `properdocs build`, on the built `site/misc/slang/index.html`. For
-every glossary entry it writes a tiny `misc/slang/<slug>/index.html` whose only
-job is to carry per-term Open Graph / Twitter meta (so a link to a specific
-term unfurls with that term's share-card screenshot) and then meta-refresh the
-visitor to the real anchored page.
+Runs AFTER `properdocs build`. For every entry in docs/assets/data/slang.json it
+writes a tiny `misc/slang/<id>/index.html` whose only job is to carry per-term
+Open Graph / Twitter meta (so a link to a specific term unfurls with that term's
+share-card screenshot) and then meta-refresh the visitor to the term on the real
+glossary page (`misc/slang/#<id>`).
 
 These per-term pages are REDIRECTS, so they exist purely for social-share
 unfurls - they are NOT added to the sitemap and are marked `noindex`, because a
-sitemap should only list real 200-OK pages (redirect URLs waste crawl budget
-and send mixed indexing signals). The actual glossary content lives, and gets
-indexed, on the single `misc/slang/` page.
+sitemap should only list real 200-OK pages. The actual glossary content lives,
+and gets indexed, on the single `misc/slang/` page.
 
-Parsing note: the slang markup is read with a real HTML parser
-(`html.parser.HTMLParser`), not regex, so a change to the template (attribute
-order, an extra wrapper, entities in a definition) doesn't silently break the
-extraction. The parser mirrors the old regex's semantics exactly:
-  * an item is a  <li class="slang-item">
-  * its term is the first  <h3>
-  * its definition is the first  <p>
-  * an alias is a  <span>  whose class is exactly  "alias-tag"  or
-    "alias-tag rare-tag"  (category chips like  "alias-tag resource-tag
-    ignore-exact"  are NOT aliases and are skipped, same as before).
-
-The FAQ social-meta fix that used to live here has been removed: it's now done
-declaratively in the page front matter + overrides/main.html (see FAQ.md's
-`image` / `card_type` keys), so there's no post-build HTML surgery anymore.
+Data source: slang.json (via slang_render.py), not the built HTML. The page's
+"Copy Share Link" button copies the `<id>/` URL written here, so ids, screenshot
+filenames (share-assets/<id>.png) and these routes can never drift apart.
 """
 import os
 import re
 import html
 import shutil
 import sys
-from html.parser import HTMLParser
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)  # scripts/ -> repo root (where slang_render.py lives next to main.py)
+sys.path.insert(0, HERE)
+sys.path.insert(0, ROOT)
 from site_config import SITE_URL, PATH_PREFIX
+from slang_render import load_slang, sorted_entries, summary
 
-HTML_PATH = "site/misc/slang/index.html"
-OUTPUT_BASE = "site/misc/slang"
+JSON_PATH = os.path.join(ROOT, "docs", "assets", "data", "slang.json")
+HTML_PATH = os.path.join(ROOT, "site", "misc", "slang", "index.html")
+OUTPUT_BASE = os.path.join(ROOT, "site", "misc", "slang")
+SHARE_ASSETS = os.path.join(ROOT, "site", "share-assets")
 
 MAX_DESC = 160  # OG description truncation length
-
-
-class SlangParser(HTMLParser):
-    """Collect {term, definition, aliases} for every <li class="slang-item">."""
-
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.items = []
-        self._cur = None          # the item dict currently being built
-        self._capture = None      # "term" | "def" | "alias" while inside that tag
-        self._buf = []            # text nodes accumulated for the active capture
-        self._got_def = False     # only the FIRST <p> is the definition
-
-    @staticmethod
-    def _classes(attrs):
-        d = dict(attrs)
-        return (d.get("class") or "").split()
-
-    def handle_starttag(self, tag, attrs):
-        classes = self._classes(attrs)
-
-        if tag == "li" and "slang-item" in classes:
-            # Start a fresh item (ignore any stray nesting: last one wins, as before)
-            self._cur = {"term": None, "definition": None, "aliases": []}
-            self._got_def = False
-            self._capture = None
-            return
-
-        if self._cur is None:
-            return
-
-        if tag == "h3" and self._cur["term"] is None:
-            self._capture, self._buf = "term", []
-        elif tag == "p" and not self._got_def:
-            self._capture, self._buf = "def", []
-        elif tag == "span" and "alias-tag" in classes and set(classes) <= {"alias-tag", "rare-tag"}:
-            # exactly "alias-tag" or "alias-tag rare-tag" -> a real alias chip
-            self._capture, self._buf = "alias", []
-
-    def handle_data(self, data):
-        if self._capture is not None:
-            self._buf.append(data)
-
-    def handle_endtag(self, tag):
-        if self._cur is None:
-            return
-
-        if tag == "h3" and self._capture == "term":
-            self._cur["term"] = "".join(self._buf).strip()
-            self._capture = None
-        elif tag == "p" and self._capture == "def":
-            self._cur["definition"] = "".join(self._buf).strip()
-            self._got_def = True
-            self._capture = None
-        elif tag == "span" and self._capture == "alias":
-            self._cur["aliases"].append("".join(self._buf).strip())
-            self._capture = None
-        elif tag == "li" and self._cur is not None:
-            if self._cur["term"]:            # skip empty template rows
-                self.items.append(self._cur)
-            self._cur = None
-            self._capture = None
 
 
 def slugify(text):
@@ -111,15 +42,14 @@ def slugify(text):
     return re.sub(r"[^a-z0-9\-]", "", slug)
 
 
-def make_payload(term, definition):
+def make_payload(term, definition, slug):
     """The tiny redirect/share page for one term. Attribute values are escaped
     so a quote or angle bracket in a term/definition can't break the meta tags.
     Marked noindex: it's a share-card redirect, not an indexable page."""
     e_term = html.escape(term, quote=True)
     e_def = html.escape(definition, quote=True)
-    slug = slugify(term)
     img_path = f"share-assets/{slug}.png"
-    dest = f"{PATH_PREFIX}misc/slang?term={slug}"
+    dest = f"{PATH_PREFIX}misc/slang/#{slug}"
     return f"""<!DOCTYPE html>
 <html>
 <head>
@@ -148,60 +78,50 @@ def write_route(slug, payload):
 
 def generate_routes():
     if not os.path.exists(HTML_PATH):
-        print(f"Error: Could not find build file at {HTML_PATH}")
+        print(f"Error: Could not find build file at {HTML_PATH} - run `properdocs build` first.")
         sys.exit(1)
 
     # clear previously generated per-term subfolders (keep files like index.html)
-    if os.path.exists(OUTPUT_BASE):
-        print(f"Clearing old generated subfolders from '{OUTPUT_BASE}'...")
-        for item in os.listdir(OUTPUT_BASE):
-            item_path = os.path.join(OUTPUT_BASE, item)
-            if os.path.isdir(item_path):
-                shutil.rmtree(item_path)
-    else:
-        os.makedirs(OUTPUT_BASE, exist_ok=True)
+    print(f"Clearing old generated subfolders from '{OUTPUT_BASE}'...")
+    for item in os.listdir(OUTPUT_BASE):
+        item_path = os.path.join(OUTPUT_BASE, item)
+        if os.path.isdir(item_path):
+            shutil.rmtree(item_path)
 
-    parser = SlangParser()
-    with open(HTML_PATH, "r", encoding="utf-8") as f:
-        parser.feed(f.read())
+    entries = sorted_entries(load_slang(JSON_PATH))
 
     count = 0
-    for item in parser.items:
-        term = item["term"]
-        definition = item["definition"] or ""
+    for e in entries:
+        term, term_slug = e["name"], e["id"]
+        definition = summary(e)
         if len(definition) > MAX_DESC:
             definition = definition[: MAX_DESC - 3] + "..."
 
-        term_slug = slugify(term)
-        if not term_slug:
-            continue
-
-        payload = make_payload(term, definition)
+        payload = make_payload(term, definition, term_slug)
         write_route(term_slug, payload)
 
-        for alias in item["aliases"]:
-            cleaned = alias.strip().lower()
-            if not cleaned or "ignore-exact" in cleaned or "content" in cleaned:
-                continue
-            alias_slug = slugify(cleaned)
+        for alias in e.get("slang", []) + e.get("rare_slang", []):
+            alias_slug = slugify(alias)
             if not alias_slug or alias_slug == term_slug:
                 continue
 
             target = alias_slug
             if os.path.exists(os.path.join(OUTPUT_BASE, alias_slug)):
                 target = f"{alias_slug}-{term_slug}"
-                print(f"Conflict for alias '{alias_slug}'. Created specific route: /share/{target}")
+                print(f"Conflict for alias '{alias_slug}'. Created specific route: /misc/slang/{target}/")
             write_route(target, payload)
 
         count += 1
 
     print(f"Success! Processed {count} share-card redirect routes (not indexed, not in sitemap).")
+
+    # The screenshot step is separate (and skipped by `./build.ps1 -Quick`); say so if images are missing.
+    missing = [e["id"] for e in entries if not os.path.exists(os.path.join(SHARE_ASSETS, f"{e['id']}.png"))]
+    if missing:
+        print(f"Note: {len(missing)}/{len(entries)} share images are missing in {SHARE_ASSETS} "
+              f"(screenshot step skipped or failed?) - og:image will 404 for those.")
     return count
 
 
-def main():
-    generate_routes()
-
-
 if __name__ == "__main__":
-    main()
+    generate_routes()

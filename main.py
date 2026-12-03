@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from data.icons import IMAGES
 from data.gear import GEAR_DB
 from data.territory import MATERIALS_DB, TERRITORY_DB, CROPS_DB, TOOLS_DB, DISHES_DB
+from scripts.slang_render import register_slang
 
 _EMPTY = "\u2014"
 
@@ -185,7 +186,12 @@ def define_env(env):
                 for name, item in GEAR_DB.items()]
         return _data_table(["Gear", "Type"], rows)
 
-
+    icons_out = os.path.join(env.project_dir, 'docs', 'assets', 'data', 'packages', 'icons.json')
+    icons_data = json.dumps({k: {"path": v[0], "label": v[1], "mono": "mono" in v[2:]} for k, v in IMAGES.items()}, ensure_ascii=False, indent=1)
+    old = open(icons_out, encoding='utf-8').read() if os.path.exists(icons_out) else None
+    if old != icons_data:
+        with open(icons_out, 'w', encoding='utf-8') as f:
+            f.write(icons_data)
 
     # ----------------------------------------- TERRITORY STUFF ----------------------------------------- #
 
@@ -457,3 +463,5 @@ def define_env(env):
             md.append(f'        ![Stage {battle["id"]} Collection]({path})\n')
 
         return "\n".join(md)
+
+    register_slang(env)

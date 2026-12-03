@@ -33,11 +33,11 @@ The gacha consists of banners and can be split into two categories: **Costumes**
 
 A single summon costs **1** {{Draw_Ticket}} **Draw Ticket** or **200** {{Dia}} **Free Dia** (for 10 pulls, **10** {{Draw_Ticket}} Draw Tickets or **2000** {{Dia}} Free Dia respectively).
 
-Some unique banners can also accept {{Selective_Exclusive_Draw_Ticket}} **Selective Exclusive Draw Ticket** or other specific tickets related to the banner.
+Some unique banners can also accept {{Selective_Draw_Ticket}} **Selective Draw Ticket** or other specific tickets related to the banner.
 
 The game always consumes {{Dia}} Paid Dia **last**, meaning there is a strict order in which consumables are used:
 
-* {{Selective_Exclusive_Draw_Ticket}} **Selective Exclusive Draw Ticket** &rarr; {{Draw_Ticket}} **Draw Ticket** &rarr; {{Dia}} **Free Dia** &rarr; {{Dia}} **Paid Dia**
+* {{Selective_Draw_Ticket}} **Selective Draw Ticket** &rarr; {{Draw_Ticket}} **Draw Ticket** &rarr; {{Dia}} **Free Dia** &rarr; {{Dia}} **Paid Dia**
 
 ---
 
@@ -410,7 +410,7 @@ This banner allows you to select a Costume to draw, essentially creating a custo
 * The Costume pool does not include **limited** Costumes.
 * The designated Costume has a rate of ~1.51% rate for Featured Costume, in comparison to 1.5% for [Pick-Up banner](#standard-pick-up-banners). Total rate for ★5 is 3%.
 * This banner has **Draw Points** and own, separate **soft pity counter**.
-* This banner allows the usage of {{Selective_Exclusive_Draw_Ticket}} **Selective Exclusive Draw Ticket**.
+* This banner allows the usage of {{Selective_Draw_Ticket}} **Selective Draw Ticket**.
 * The banner does NOT have **free daily draws**.
 * The banner lasts for 8 — 12 weeks.
 
@@ -459,7 +459,7 @@ It is NOT [12Pick Golden Hand Selective Draw](#12pick-golden-hand-selective-draw
 * All 12 Costumes have a 0.25% chance, resulting in a total of 3%. It is impossible to obtain off-rate except through soft pity.
 * This banner tracks its own **Draw Points** and features a dedicated **soft pity** counter.
 * The banner **does not have an exchange feature for specific Costumes**; instead, all Draw Points can be converted into {{Powder_of_Hope}} **Powder of Hope**.
-* This banner allows the usage of {{Selective_Exclusive_Draw_Ticket}} **Selective Exclusive Draw Ticket**.
+* This banner allows the usage of {{Selective_Draw_Ticket}} **Selective Draw Ticket**.
 * The banner does NOT have **free daily draws**.
 * The banner is available **permanently**.
 
@@ -472,7 +472,7 @@ It is NOT [12Pick Golden Hand Selective Draw](#12pick-golden-hand-selective-draw
 
 !!! tip "Pulling Guide {{ share_btn('12pick') }}"
 
-    **You should consider this banner from time to time.** Using {{Selective_Exclusive_Draw_Ticket}} **Selective Exclusive Draw Tickets** on this banner specifically is highly advised; however there are also cases you can use {{Draw_Ticket}} **Draw Tickets** as well.
+    **You should consider this banner from time to time.** Using {{Selective_Draw_Ticket}} **Selective Draw Tickets** on this banner specifically is highly advised; however there are also cases you can use {{Draw_Ticket}} **Draw Tickets** as well.
 
     The best time to spend on this banner is when you think you have enough pulls to cover future releases for some time or when current banners are optional or skip.
 
@@ -557,7 +557,7 @@ This banner is similar to the regular [12Pick Selective Draw](#12pick-selective-
 * All 12 Gear pieces have a 0.25% chance, resulting in a total of 3%. It is impossible to obtain off-rate except through soft pity.
 * This banner tracks its own **Draw Points** and features a dedicated **soft pity** counter.
 * The banner **does not have an exchange feature for specific Gear**; instead, all Draw Points can be converted into {{Powder_of_Hope}} **Powder of Hope**.
-* This banner allows the usage of {{Selective_Exclusive_Draw_Ticket}} **Selective Exclusive Draw Ticket**.
+* This banner allows the usage of {{Selective_Draw_Ticket}} **Selective Draw Ticket**.
 * The banner does NOT have **free daily draws**.
 * The banner usually lasts for **8 weeks**.
 

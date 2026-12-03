@@ -4505,6 +4505,706 @@
           "wrong": "It's only a part-time job. Don't put so much pressure on yourself."
         }
       ]
+    },
+  {
+      "id": "deal-snatcher-luvencia",
+      "costume": "Deal Snatcher Luvencia",
+      "character": "Luvencia",
+      "drinks": [
+        { "name": "Cold Beer", "icon": "assets/images/rapport/icons/icon_resource190002_396_3.avif" },
+        { "name": "Special Drink", "icon": "assets/images/rapport/icons/icon_resource190007_401_2.avif"}
+      ],
+      "encounters": [
+        {
+          "n": 1,
+          "intro": [
+            "Luvencia mutters, deep in thought.",
+            "I walked past a toy store the other day.",
+            "Have you seen what toys are like these days? The quality is insane.",
+            "Especially those scale models of real bikes. They're crazy detailed.",
+            "I kinda want one... Is that weird at my age?"
+          ],
+          "correct": "Toys aren't just for kids.",
+          "wrong": "Suggest collecting real bikes instead."
+        },
+        {
+          "n": 2,
+          "intro": [
+            "Luvencia shows me a flashy racing poster.",
+            "There's an amateur motorcycle Grand Prix in Carta City.",
+            "I'm thinking of entering.",
+            "And if I do, everyone else is racing for second. Right?"
+          ],
+          "correct": "First place is all yours.",
+          "wrong": "I doubt you'll even place."
+        },
+        {
+          "n": 3,
+          "intro": [
+            "Luvencia starts bragging about her bike.",
+            "Here's the quick rundown on Recon.",
+            "It's got a 1200cc inline-four engine. Absolute beast. Well over 220 horsepower.",
+            "I swapped the stock steel frame for top-grade carbon fiber and magnesium, so the dry weight's down to just 160 kilos.",
+            "Pretty impressive, right?"
+          ],
+          "correct": "That's impressive.",
+          "wrong": "I have no idea what any of that means."
+        },
+        {
+          "n": 4,
+          "intro": [
+            "A little tipsy, Luvencia starts talking about the one thing she's always wanted to do.",
+            "I'm not talking about something boring like being the company's top seller.",
+            "You know what I <i>really</i> want?",
+            "To break the sound barrier on Recon someday!"
+          ],
+          "correct": "Tell her she'll get there",
+          "wrong": "Tell her she'd need a jet for that"
+        },
+        {
+          "n": 5,
+          "intro": [
+            "Luvencia lets out a rare sigh.",
+            "I never cared about titles, but being a department head comes with so much annoying stuff.",
+            "I still haven't figured out how to be someone's boss.",
+            "What about you? Isn't being the boss a pain?"
+          ],
+          "correct": "It's rewarding.",
+          "wrong": "It's tough."
+        },
+        {
+          "n": 6,
+          "intro": [
+            "Luvencia hits me with an unexpected question.",
+            "Say you joined Ghenar Industry.",
+            "Who would you want as your boss?",
+            "Michaela from Sales Team 1? Or yours truly, head of Sales Team 2?"
+          ],
+          "correct": "You.",
+          "wrong": "Michaela."
+        },
+        {
+          "n": 7,
+          "intro": [
+            "Luvencia flips open a fashion magazine and holds it up for me to see.",
+            "So there's this super bubbly girl on my team.",
+            "And she told me I should wear the most ridiculous outfit.",
+            "A pink dress covered in frills from top to bottom, all floaty and fluttery.",
+            "Come on, she's gotta be messing with me, right?"
+          ],
+          "correct": "I think it'd suit you.",
+          "wrong": "It'd look pretty funny."
+        },
+        {
+          "n": 8,
+          "intro": [
+            "Luvencia takes a long drink of her beer and sighs.",
+            "You know how Ghenar Industry is all about firepower?",
+            "Don't get me wrong, I'm not against it. But something's missing.",
+            "We lean a little too hard on firepower.",
+            "Think about it. Wouldn't our weapons be even better with some speed behind all that firepower?"
+          ],
+          "correct": "Speed is firepower.",
+          "wrong": "More speed means less firepower."
+        },
+        {
+          "n": 9,
+          "intro": [
+            "Luvencia turns to me with a grin.",
+            "Back before my time, there was this legendary racer.",
+            "He never lost a single race his whole career. People called him the \"King of the Circuit.\"",
+            "He retired before I ever got the chance to go up against him, but man, I'd love to race him.",
+            "So? Who do you think would win?"
+          ],
+          "correct": "You would.",
+          "wrong": "The King of the Circuit."
+        },
+        {
+          "n": 10,
+          "intro": [
+            "Luvencia looks unusually serious today.",
+            "I'm working on a new riding technique, but I can't get it quite right.",
+            "Like, do I go vrooom! screech! zoooom!?",
+            "Or is it more like vraaam! screech! vrooom!?"
+          ],
+          "correct": "Braaam sounds good.",
+          "wrong": "What are you talking about?"
+        },
+        {
+          "n": 11,
+          "intro": [
+            "Luvencia seems to be mulling something over.",
+            "I saw this red sports car the other day. It looked amazing.",
+            "Got me thinking... maybe Recon needs a new paint job. Something bright and flashy.",
+            "What do you think?"
+          ],
+          "correct": "Nothing beats the original.",
+          "wrong": "I think it'd suit you."
+        },
+        {
+          "n": 12,
+          "intro": [
+            "Luvencia ducks into the restaurant just as the rain starts pouring down.",
+            "<i>Phew.</i> Made it just in time.",
+            "Mind if I borrow something for the rain?"
+          ],
+          "correct": "Hand her a black raincoat",
+          "wrong": "Hand her a pink umbrella"
+        },
+        {
+          "n": 13,
+          "intro": [
+            "Luvencia casually brings up some of the people she's run into on the job.",
+            "In sales, you run into a lot of big talkers.",
+            "You know the type. Always going on about how they're the top seller, like no deal would ever close without them.",
+            "Every once in a while, one of them actually backs it up. But most of them are just full of it.",
+            "They'll take credit for someone else's work, or spend all their energy hiding their own mistakes.",
+            "Taking people like that down a peg is kind of a hobby of mine.",
+            "People like that get on your nerves too, right?"
+          ],
+          "correct": 	"They do.",
+          "wrong": "I just ignore them."
+        },
+        {
+          "n": 14,
+          "intro": [
+            "Luvencia thunks a big shotgun down on the table.",
+            "Check it out—this just came in. Pretty sweet, huh?",
+            "Running a place in a town as rough as Carta City, you oughta keep one of these under the counter.",
+            "If you want it, I can give you a good price. Think it over."
+          ],
+          "correct": "I'm interested.",
+          "wrong": "I don't need it."
+        },
+        {
+          "n": 15,
+          "intro": [
+            "Luvencia surprises me by bringing up something that's been on her mind.",
+            "So... I've gotten kind of close with the new hires lately.",
+            "Nebris jokes around with me like we're friends, and Seir comes crying to me every time she messes up.",
+            "Not that I mind, but...",
+            "You know how it is at work, right?",
+            "If the boss is too soft on the new people, won't the whole team start slacking off?",
+            "So maybe I should keep them at arm's length. Or at least act a little stricter so they don't get too comfortable."
+          ],
+          "correct": "Keep doing what you're doing.",
+          "wrong": "Call them in for a lecture."
+        }
+      ]
+    },
+    {
+      "id": "pure-santa-sacred-justia",
+      "costume": "Pure Santa Sacred Justia",
+      "character": "Sacred Justia",
+      "drinks": [
+        { "name": "Warm Black Tea", "icon": "assets/images/rapport/icons/icon_resource190005_399_3.avif" },
+        { "name": "Special Drink", "icon": "assets/images/rapport/icons/icon_resource190007_401_2.avif"}
+      ],
+      "encounters": [
+        {
+          "n": 1,
+          "intro": [
+            "Justia has been in good spirits since starting her new job at Noel Company.",
+            "Noel really is a wonderful company. It's a nice place to work, and the benefits are excellent, too.",
+            "I'm proud to be part of it. And they do so much charity work for children, too."
+          ],
+          "correct": "Sounds like the perfect fit for you, Justia.",
+          "wrong": "Shame the pay isn't better, though."
+        },
+        {
+          "n": 2,
+          "intro": [
+            "Justia mentions that more and more of Noel's former staff have been returning.",
+            "Everyone at Noel takes their work so seriously. They're real professionals.",
+            "They each have strong personalities, but deep down, they're all very kind."
+          ],
+          "correct": "Sounds like you're in good company, Justia.",
+          "wrong": "I was worried you might not fit in."
+        },
+        {
+          "n": 3,
+          "intro": [
+            "Justia confides that when work wears her down, she gets through it by thinking about food.",
+            "Some days, the cafeteria lunch and the snacks in the break room just aren't enough to keep me going.",
+            "So I think about the rare steak I'll have after work. It only makes me hungrier, but... it does work."
+          ],
+          "correct": "Late-night meals after work are serious business.",
+          "wrong": "That late at night? You'll gain weight."
+        },
+        {
+          "n": 4,
+          "intro": [
+            "Justia's training at Noel has been keeping her very busy lately.",
+            "If I'm going to be the next Santa, I need to learn everything Noel does, from running the factory to delivering the gifts.",
+            "I can follow along when the president teaches me, but once I try it on my own, the details start to slip away."
+          ],
+          "correct": "When in doubt, ask first. Then move forward.",
+          "wrong": "Just push through first. Ask questions later."
+        },
+        {
+          "n": 5,
+          "intro": [
+            "Justia describes the morning commute as a battle every office worker has to fight.",
+            "Most people take the bus or the subway to work, and at rush hour, they're packed.",
+            "You almost never get a seat, so you're standing the whole way. By the time you arrive, you're already exhausted."
+          ],
+          "correct": "Maybe try biking to work?",
+          "wrong": "Why not move closer to work?"
+        },
+        {
+          "n": 6,
+          "intro": [
+            "On top of her Santa training, Justia has been helping out with sales.",
+            "Not everyone has come back yet, so the sales team is short-staffed. I've been lending a hand whenever I can.",
+            "The president gave me a list of our existing clients, and I've been visiting them one by one to introduce myself."
+          ],
+          "correct": "I bet the clients are impressed by how hard you work, Justia.",
+          "wrong": "Wouldn't phone calls be enough?"
+        },
+        {
+          "n": 7,
+          "intro": [
+            "I ask Justia why Noel's uniform is a Santa costume.",
+            "It's for the children. Most of them truly believe in Santa, and we want to protect that.",
+            "Imagine Santa showing up in a hard hat or a business suit. The magic would be gone in an instant.",
+            "I suppose it must seem a little childish to grown-ups, though."
+          ],
+          "correct": "It's not childish at all.",
+          "wrong": "Doesn't it get in the way at work?"
+        },
+        {
+          "n": 8,
+          "intro": [
+            "Justia tells me about a team dinner she recently had with her colleagues.",
+            "Our team dinner at Noel was more like a dessert party. We had sweets and cake, and we talked for hours.",
+            "At Ghenar, we were expected to drink at every team dinner, which was always hard for me. This was the first time I could actually relax and enjoy myself."
+          ],
+          "correct": "If the mood's right, who needs alcohol?",
+          "wrong": "A team dinner without alcohol sounds kind of dull."
+        },
+        {
+          "n": 9,
+          "intro": [
+            "Justia arrives later than usual and slumps over the table.",
+            "Our delivery deadline is coming up, so the work kept piling up and I had to stay late. I'm completely worn out... I haven't worked this late in a long time.",
+            "Well, at least I finished before dawn. I should be grateful for that."
+          ],
+          "correct": "I can't stand overtime either.",
+          "wrong": "I work overtime because I want to."
+        },
+        {
+          "n": 10,
+          "intro": [
+            "Justia worries that for a company with such advanced technology, Noel runs its office surprisingly inefficiently.",
+            "Did you know? Every time a new contract comes in, Noel just copies an old quote and changes the details.",
+            "They can build fully automated factories, yet they still do all their paperwork by hand. I couldn't believe it."
+          ],
+          "correct": "Time to bring in some new tech and streamline things.",
+          "wrong": "Nothing's gone wrong yet. Why change it?"
+        },
+        {
+          "n": 11,
+          "intro": [
+            "Justia looks more troubled than usual as she asks for my advice.",
+            "Noel has been looking for a supplier that can offer us cheaper materials for our toys.",
+            "We've found one, but our current supplier is struggling. If we stop working with them, they might have to close."
+          ],
+          "correct": "Give a little, but lock in a deal that pays off long-term.",
+          "wrong": "Noel's interests come first. Cut the contract."
+        },
+        {
+          "n": 12,
+          "intro": [
+            "Justia sips her black tea, her expression tense. After a long sigh, she begins to speak.",
+            "Working in sales, I've met so many people who would do anything to make a profit.",
+            "Adding unnecessary middlemen, quietly keeping part of the payments... To them, it was all just part of doing business.",
+            "Among people like that, what do you think my way of doing things looks like?"
+          ],
+          "correct": "As honest—the kind that earns real trust.",
+          "wrong": "As a bit too idealistic."
+        },
+        {
+          "n": 13,
+          "intro": [
+            "Justia is enjoying her black tea when a message arrives on her phone. As she reads it, her face clouds with worry.",
+            "We're having trouble getting plastic for the toys. At this rate, we might not deliver the gifts on time.",
+            "We could make the deadline with cheaper plastic, but it isn't safe for children."
+          ],
+          "correct": "Quality drives long-term revenue.",
+          "wrong": "The deadline's close. Let's settle for cheaper materials."
+        },
+        {
+          "n": 14,
+          "intro": [
+            "Justia sighs that Noel's toys may be a little too well made for the company's own good.",
+            "Some toy companies make their toys easy to break on purpose, so people have to keep buying new ones.",
+            "Ours last for years. That's wonderful for the children, but it means fewer sales, and our revenue keeps dropping."
+          ],
+          "correct": "Think of it as investing in tomorrow's customers.",
+          "wrong": "For revenue's sake, Noel should make its toys less durable too."
+        },
+        {
+          "n": 15,
+          "intro": [
+            "Justia slowly traces the rim of her teacup with one finger before she speaks.",
+            "Every time I try to stand by my beliefs, I'm reminded how little I can do on my own.",
+            "Maybe my principles were a luxury I could only afford when things were easy..."
+          ],
+          "correct": "Team up with people who share your beliefs.",
+          "wrong": "You can handle it on your own."
+        }
+      ]
+    },
+    {
+      "id": "retired-legend-olivier",
+      "costume": "Retired Legend Olivier",
+      "character": "Dalvi",
+      "drinks": [
+        { "name": "Velvety Wine", "icon": "assets/images/rapport/icons/icon_resource190003_397_3.avif" },
+        { "name": "Special Drink", "icon": "assets/images/rapport/icons/icon_resource190007_401_2.avif"}
+      ],
+      "encounters": [
+        {
+          "n": 1,
+          "intro": [
+            "Olivier watches me polish a wine glass and asks, looking impressed...",
+            "Oh my... You polish wine glasses so quickly, and so carefully too...",
+            "I thought I was pretty good at cleaning myself, being a homemaker and all, but...",
+            "...watching you work, Master, I feel like I've still got a long way to go.",
+            "If it's not too much trouble... could you teach me some of your tricks?"
+          ],
+          "correct": "I'm happy to teach you anything, as long as I can help.",
+          "wrong": "Tricks are something you need to pick up yourself."
+        },
+        {
+          "n": 2,
+          "intro": [
+            "Olivier hesitates for a moment, then turns to me.",
+            "When my daughter comes home from work, I always welcome her home with a nice, big hug.",
+            "She says she's fine with the hugs, but she also mentioned that I crush her so hard she can hardly breathe.",
+            "I've been trying to ease my hold, but... it never quite works out. She's just too cute.",
+            "If you wouldn't mind... could I give you a little hug, Master? Just to practice getting my hold right?"
+          ],
+          "correct": "Try not to hug me as hard as you do your daughter.",
+          "wrong": "Hug me like you do your daughter."
+        },
+        {
+          "n": 3,
+          "intro": [
+            "Olivier gives her wine glass a slight tilt, then asks...",
+            "Sometimes, when I'm home alone with nothing to do... I start feeling kind of lonely... and empty inside.",
+            "I heard that at times like this, it's better to pick up a hobby that gets you moving than to sit around. You know, for a change of pace.",
+            "Do you have anything you'd recommend?"
+          ],
+          "correct": "Working out.",
+          "wrong": "Cooking."
+        },
+        {
+          "n": 4,
+          "intro": [
+            "Olivier smooths the front of her dress and asks...",
+            "So there was this one time I stopped by a moms' meetup at my daughter's school.",
+            "I was wearing this exact outfit...",
+            "...and, well, compared to what everyone else was wearing, my dress felt a little... revealing. I just kept feeling like it stood out too much.",
+            "...Do you think I should wear something different?"
+          ],
+          "correct": "You should wear what you want and own it.",
+          "wrong": "It <i>is</i> a little revealing. You should probably wear something else."
+        },
+        {
+          "n": 5,
+          "intro": [
+            "Olivier stares at me, a worried look in her eyes...",
+            "All you ever seem to do is work, Master.",
+            "You look a little thinner than the last time I saw you...",
+            "You're not skipping meals, are you?"
+          ],
+          "correct": "I've been eating fine.",
+          "wrong": "I've been too busy to eat."
+        },
+        {
+          "n": 6,
+          "intro": [
+            "Olivier holds a photo out to me.",
+            "This is a photo from when I was in my twenties... What do you think?",
+            "Oh, but now that I look at it...",
+            "...my skin doesn't seem nearly as firm as it was back then... I suppose age is catching up with me."
+          ],
+          "correct": "You look a lot prettier now.",
+          "wrong": "It's not too late to start taking care of your skin."
+        },
+        {
+          "n": 7,
+          "intro": [
+            "Olivier asks me a question, sounding somewhat giddy.",
+            "So a while ago, I won two free movie tickets from an event they were holding at the supermarket.",
+            "I was thinking of going to see something with my daughter on her day off... a little mom-daughter date, you know?",
+            "But since I don't really watch movies, I have no idea what would be good.",
+            "Could you maybe recommend a good genre to watch with her?"
+          ],
+          "correct": "How about something nice and mellow... like a drama?",
+          "wrong": "How about a thriller?"
+        },
+        {
+          "n": 8,
+          "intro": [
+            "Olivier gives her wine glass a slight tilt, then asks...",
+            "Magical girls aren't nearly as big as they used to be, but...",
+            "...people still seem really fascinated by them.",
+            "So I was wondering... is there anything <i>you'd</i> like to know about magical girls, Master?",
+            "I was one myself, after all... If you have any questions, I'd be happy to answer."
+          ],
+          "correct": "Can you tell me about your adventures as a magical girl?",
+          "wrong": "Can I hear you say your transformation spell?"
+        },
+        {
+          "n": 9,
+          "intro": [
+            "Olivier gives her wine glass a slight tilt, then asks...",
+            "I've noticed this for a while now, but... everyone seems to have a different image of magical girls.",
+            "Master, what's the first thing that comes to mind when you hear \"magical girl\"?"
+          ],
+          "correct": "Someone who helps others.",
+          "wrong": "Someone with cute looks."
+        },
+        {
+          "n": 10,
+          "intro": [
+            "Olivier eyes the bottles on display.",
+            "I went out to dinner with my daughter the other day and had a glass of wine.",
+            "The people at the next table over were having so much fun saying what drink each other was like.",
+            "So I was wondering... if I were a drink, what would I be?"
+          ],
+          "correct": "A sweet, sparkling wine.",
+          "wrong": "A rich, well-aged wine."
+        },
+        {
+          "n": 11,
+          "intro": [
+            "Olivier fiddles with her wine glass and asks...",
+            "Every now and then, I see my daughter and I think... she's grown up to be such a fine young woman.",
+            "But then I start to wonder... Could I have raised her into the woman she is today...",
+            "...even if I <i>hadn't</i> quit being a magical girl?"
+          ],
+          "correct": "You quitting allowed her to become the woman she is today.",
+          "wrong": "She would've turned out fine even if you hadn't quit."
+        },
+        {
+          "n": 12,
+          "intro": [
+            "Olivier gives her wine glass a slight tilt, then asks...",
+            "There are so many things a parent needs to raise a child well...",
+            "...but nobody can seem to agree on which one's the most important.",
+            "What do <i>you</i> think is the most important, Master?"
+          ],
+          "correct": "Love for your child.",
+          "wrong": "Wealth to provide for the child's every need."
+        },
+        {
+          "n": 13,
+          "intro": [
+            "Olivier fidgets with her bangs as she asks...",
+            "A friend of my daughter's came over the other day and said I have odd-looking bangs.",
+            "The thing is... I wore my hair like this when my daughter was little. It was the first time she ever called it cute.",
+            "So how do I put it... I've just kept them this way ever since.",
+            "What do you think about them, Master?"
+          ],
+          "correct": "They're cute.",
+          "wrong": "They're like antennae."
+        },
+        {
+          "n": 14,
+          "intro": [
+            "Olivier covers her mouth with one hand, lets out a small yawn, and asks...",
+            "I'm a little tired... I think all the housework's been catching up with me lately.",
+            "I feel bad asking this at your restaurant of all places...",
+            "...but do you think I could put my head down and catch some shut-eye?"
+          ],
+          "correct": "I'll wake you before it gets too late.",
+          "wrong": "You can use the bed upstairs."
+        },
+        {
+          "n": 15,
+          "intro": [
+            "Olivier pulls an old doll from her bag and turns to me.",
+            "You know, my daughter gave me this doll when she was little.",
+            "It's all worn now, but... it means the world to me...",
+            "So I've kept it all this time. Sometimes, I even cuddle it when I go to sleep.",
+            "But when I told a friend about this, she gave me this look like I was crazy...",
+            "Do you think... I'm being silly?"
+          ],
+          "correct": "Nope. It's a doll full of precious memories—so why not?",
+          "wrong": "It <i>is</i> kinda weird when I imagine you cuddling a doll to sleep..."
+        }
+      ]
+    },
+    {
+      "id": "miracle-santa-mamonir",
+      "costume": "Miracle Santa Mamonir",
+      "character": "Mamonir",
+      "drinks": [
+        { "name": "Fragrant Whiskey", "icon": "assets/images/rapport/icons/icon_resource190004_398_3.avif" }, 
+        { "name": "Special Drink", "icon": "assets/images/rapport/icons/icon_resource190007_401_2.avif"}
+      ],
+      "encounters": [
+        {
+          "n": 1,
+          "intro": [
+            "Mamonir fiddles with the hem of her outfit, glancing up every so often.",
+            "I've been watching the kids who come into our shop lately, and it got me wondering.",
+            "Who do children like more... Santa or Magical Girls?"
+          ],
+          "correct": "A Magical Girl Santa would beat them both.",
+          "wrong": "In winter, Santa wins hands down."
+        },
+        {
+          "n": 2,
+          "intro": [
+            "Mamonir sighs, her eyes on the clock on the wall.",
+            "Master, I left before my staff today.\n...Though I did turn around at the door three times.",
+            "I know the boss doesn't have to be the last one out. But leaving while they were still working made me feel like I was skipping out on them."
+          ],
+          "correct": "Your staff won't leave until you do.",
+          "wrong": "That's part of being the boss."
+        },
+        {
+          "n": 3,
+          "intro": [
+            "Mamonir scratches her head, stumped, then leans in.",
+            "Lately, Liberta keeps flashing a business card from another company that wants to hire her. She calls it her \"bargaining chip.\"",
+            "I get that she wants a raise... but what if there's something else she wants, too? What would you do, Master?"
+          ],
+          "correct": "Just ask her.",
+          "wrong": "Make the card quietly disappear."
+        },
+        {
+          "n": 4,
+          "intro": [
+            "Mamonir's gaze drifts out the window.",
+            "Master, did you know Magical Girls and Santa have something in common?",
+            "Can you guess what it is?"
+          ],
+          "correct": "They both make people smile.",
+          "wrong": "They both look good in red."
+        },
+        {
+          "n": 5,
+          "intro": [
+            "Red to the tips of her ears, Mamonir keeps her eyes fixed on her glass.",
+            "When we were shooting our promo poster out on the street... Palette made me pose like a cat, with my hands curled up like little paws.",
+            "Just thinking about it makes my face burn... That's not a very dignified look for a Magical Girl, is it?"
+          ],
+          "correct": "I bet you looked adorable.",
+          "wrong": "Show me."
+        },
+        {
+          "n": 6,
+          "intro": [
+            "Mamonir pulls out a folded sheet of paper, carefully unfolds it, and holds it up.",
+            "One of our young customers drew this for me. It's supposed to be the three of us from the shop, smiling side by side.",
+            "<i>Sniff...</i> The lines are a little shaky, but the second I saw it, I got all teary.",
+            "Master, if someone gave you a drawing like this, where would you put it?"
+          ],
+          "correct": "I'd hang it by the counter.",
+          "wrong": "I'd lock it in the safe."
+        },
+        {
+          "n": 7,
+          "intro": [
+            "Mamonir clears her throat and sits up straight.",
+            "A Magical Girl exists to help those in need. That's our agency's motto, and rule number one out of 132!",
+            "It moves me every single time I say it. What do you think, Master?"
+          ],
+          "correct": "That's a great motto.",
+          "wrong": "It's a little cheesy."
+        },
+        {
+          "n": 8,
+          "intro": [
+            "Mamonir whips out her notebook and starts scribbling furiously.",
+            "I've got it! An event where kids design their very own Transformation Mirrors, with us helping out!",
+            "I'm dying to tell Liberta and Palette, but they've already gone home. Ugh, what do I do?"
+          ],
+          "correct": "Tell them tomorrow.",
+          "wrong": "Call them now."
+        },
+        {
+          "n": 9,
+          "intro": [
+            "Mamonir flips her notebook open to a long list of requests.",
+            "The agency's been buried in requests lately. Finding lost puppies, shoveling snow, helping out at events...",
+            "I want to say yes to all of them. But that's too much, isn't it?"
+          ],
+          "correct": "Pick the ones you can actually handle.",
+          "wrong": "You can take them all."
+        },
+        {
+          "n": 10,
+          "intro": [
+            "Mamonir swirls her glass, then looks up, struck by a thought.",
+            "We've had a lot more boys coming into the shop lately. They're clearly interested in the Magical Girl merch.",
+            "But when it's time to pick something, they freeze. Maybe they think boys are only supposed to like superheroes and race cars.",
+            "I'd love to find something they could enjoy without feeling embarrassed. Any ideas?"
+          ],
+          "correct": "Everyone loves transformation gear.",
+          "wrong": "It's a Magical Girl shop. They'll manage."
+        },
+        {
+          "n": 11,
+          "intro": [
+            "Mamonir smiles awkwardly, looking a little troubled.",
+            "A while back, Palette wrapped a customer's gift with the wrong color ribbon.",
+            "The customer didn't mind one bit... but Palette moped about it for the rest of the day.",
+            "How do you cheer someone up after something like that?"
+          ],
+          "correct": "Tell them about a mistake you made.",
+          "wrong": "Tell them to be more careful."
+        },  
+        {
+          "n": 12,
+          "intro": [
+            "Mamonir leans forward, unusually serious.",
+            "Master, I've got the perfect giveaway for the kids at our next event. Green juice! It's packed with vitamins!",
+            "I even bought a box from a new brand to test it out.",
+            "And it's surprisingly good! The kids are going to love it... right?"
+          ],
+          "correct": "Kids would rather have lollipops.",
+          "wrong": "Healthy and tasty? Sounds perfect."
+        },
+        {
+          "n": 13,
+          "intro": [
+            "Mamonir presses a hand to her forehead and lets out a long sigh.",
+            "Liberta and Palette have been at war over the display shelf.",
+            "Liberta wants the best-sellers front and center. Palette wants the prettiest pieces there.",
+            "And as the boss, I'm stuck in the middle. They both have a point..."
+          ],
+          "correct": "You're the boss. Make the call.",
+          "wrong": "Have them draw straws."
+        },
+        {
+          "n": 14,
+          "intro": [
+            "Mamonir stares into her glass for a moment, then speaks up.",
+            "Master, did you have a favorite toy growing up?",
+            "Mine was a toy Transformation Mirror, just like the ones real Magical Girls use.",
+            "Whenever things got tough, I'd look into it and tell myself to be brave."
+          ],
+          "correct": "I had one like that too.",
+          "wrong": "Can't say I did."
+        },
+        {
+          "n": 15,
+          "intro": [
+            "Mamonir pulls a palm-sized figure out of her bag and sets it on the counter.",
+            "Palette made this prototype. It's called \"The Magical Girl Who Overslept.\"",
+            "She sleeps through her alarm, botches her transformation in a panic, and races out the door with one boot on...",
+            "It's adorable, but... should a Magical Girl really look like such a mess?"
+          ],
+          "correct": "That's what makes her relatable.",
+          "wrong": "Magical Girls should be perfect."
+        }
+      ]
     }
   ]
 }

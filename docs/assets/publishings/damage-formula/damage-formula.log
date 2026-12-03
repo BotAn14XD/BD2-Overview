@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.3)  6 OCT 2026 18:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.9.3)  30 NOV 2026 13:17
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -365,31 +365,31 @@ File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
 ) (damage-formula.aux)
 \openout1 = `damage-formula.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 30.
-LaTeX Font Info:    ... okay on input line 30.
-LaTeX Info: Redefining \microtypecontext on input line 30.
-Package microtype Info: Applying patch `item' on input line 30.
-Package microtype Info: Applying patch `toc' on input line 30.
-Package microtype Info: Applying patch `eqnum' on input line 30.
-Package microtype Info: Applying patch `footnote' on input line 30.
-Package microtype Info: Applying patch `verbatim' on input line 30.
-LaTeX Info: Redefining \microtypesetup on input line 30.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 29.
+LaTeX Font Info:    ... okay on input line 29.
+LaTeX Info: Redefining \microtypecontext on input line 29.
+Package microtype Info: Applying patch `item' on input line 29.
+Package microtype Info: Applying patch `toc' on input line 29.
+Package microtype Info: Applying patch `eqnum' on input line 29.
+Package microtype Info: Applying patch `footnote' on input line 29.
+Package microtype Info: Applying patch `verbatim' on input line 29.
+LaTeX Info: Redefining \microtypesetup on input line 29.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -459,18 +459,18 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 30.
+Package hyperref Info: Link coloring OFF on input line 29.
  (damage-formula.out) (damage-formula.out)
 \@outlinefile=\write3
 \openout3 = `damage-formula.out'.
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 34.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 33.
  (C:\Users\zelen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 ) (C:\Users\zelen\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 34.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 33.
  (C:\Users\zelen\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 ) (C:\Users\zelen\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
@@ -478,47 +478,45 @@ File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 ) [1{C:/Users/zelen/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}
 
 
-] [2
-
 ]
-Underfull \hbox (badness 1147) in paragraph at lines 61--61
+Underfull \hbox (badness 1147) in paragraph at lines 60--60
 []\OT1/cmr/bx/n/14.4 (+20) System Mod-el-ing and Core
  []
 
-[3
-
-] [4] [5]
-Underfull \hbox (badness 4595) in paragraph at lines 253--254
+[2] [3] [4]
+Underfull \hbox (badness 4595) in paragraph at lines 252--253
 []\OT1/cmr/m/n/10 (+20) To en-force these op-er-a-tional bound-aries, the
  []
 
-[6] [7]
-Underfull \hbox (badness 1484) in paragraph at lines 481--482
+[5] [6]
+Underfull \hbox (badness 1484) in paragraph at lines 480--481
 \OT1/cmr/m/n/10 (+20) The di-rec-tional in-ter-ac-tion dy-nam-ics be-tween op-
  []
 
 
-Underfull \hbox (badness 1629) in paragraph at lines 498--499
+Underfull \hbox (badness 1629) in paragraph at lines 497--498
 []\OT1/cmr/m/n/10 (+20) The non-zero en-tries of $\OT1/cmr/bx/n/10 (+20) A[]$ \OT1/cmr/m/n/10 (+20) rep-re-sent a hy-
  []
 
 
-Underfull \hbox (badness 1337) in paragraph at lines 498--499
+Underfull \hbox (badness 1337) in paragraph at lines 497--498
 \OT1/cmr/m/n/10 (+20) brid in-ter-ac-tion graph: the cyclic sub-space over
  []
 
-[8]
-Overfull \hbox (0.65788pt too wide) detected at line 526
+[7]
+Overfull \hbox (0.65788pt too wide) detected at line 525
 [][][][][]
  []
 
-[9]
-Underfull \hbox (badness 1127) in paragraph at lines 651--652
+[8]
+Underfull \hbox (badness 1127) in paragraph at lines 656--657
 \OMS/cmsy/m/n/10 f[]\OML/cmm/m/it/10 ; []; []\OMS/cmsy/m/n/10 g$\OT1/cmr/m/n/10 (+20) ) by-pass re-duc-tive bar-ri-ers
  []
 
-[10]
-Overfull \hbox (405.40686pt too wide) detected at line 751
+[9] [10
+
+]
+Overfull \hbox (14.82802pt too wide) detected at line 771
 [][][][][]
  []
 
@@ -537,30 +535,36 @@ CUTED [rightcolumn badness]: 0
 [11
 
 
+
 ] [12
 
 
 ]
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 862.
+(caption)                particular \caption on input line 882.
 See the caption package documentation for explanation.
 
-<figures/aquila-stats.png, id=383, 313.77225pt x 375.804pt>
+<figures/aquila-stats.png, id=393, 313.77225pt x 375.804pt>
 File: figures/aquila-stats.png Graphic file (type png)
 <use figures/aquila-stats.png>
-Package pdftex.def Info: figures/aquila-stats.png  used on input line 869.
+Package pdftex.def Info: figures/aquila-stats.png  used on input line 889.
 (pdftex.def)             Requested size: 200.53397pt x 240.18115pt.
 
 Package caption Warning: The option `hypcap=true' will be ignored for this
-(caption)                particular \caption on input line 870.
+(caption)                particular \caption on input line 890.
 See the caption package documentation for explanation.
 
+
+Overfull \hbox (4.36502pt too wide) in paragraph at lines 902--957
+ [][] 
+ []
+
 [13 <./figures/aquila-stats.png>]
-<figures/fiend-hunter-telemetry.jpg, id=403, 1027.84pt x 738.76pt>
+<figures/fiend-hunter-telemetry.jpg, id=411, 1027.84pt x 738.76pt>
 File: figures/fiend-hunter-telemetry.jpg Graphic file (type jpg)
 <use figures/fiend-hunter-telemetry.jpg>
-Package pdftex.def Info: figures/fiend-hunter-telemetry.jpg  used on input line 970.
+Package pdftex.def Info: figures/fiend-hunter-telemetry.jpg  used on input line 991.
 (pdftex.def)             Requested size: 366.82715pt x 263.6538pt.
  [14] [15 <./figures/fiend-hunter-telemetry.jpg>] [16] [17] [18
 
@@ -570,20 +574,20 @@ LaTeX2e <2026-06-01>
 L3 programming layer <2026-05-26>
  ***********
 Package rerunfilecheck Info: File `damage-formula.out' has not changed.
-(rerunfilecheck)             Checksum: 3D59B6ADEC1978D4D7CC103522097345;11935.
+(rerunfilecheck)             Checksum: CD9DBD69196F79510875FEDA2877EC1E;12184.
  ) 
 Here is how much of TeX's memory you used:
- 14561 strings out of 467509
- 234951 string characters out of 5408781
- 710090 words of memory out of 5000000
- 43234 multiletter control sequences out of 15000+600000
- 648198 words of font info for 201 fonts, out of 8000000 for 9000
+ 14577 strings out of 467509
+ 235147 string characters out of 5408781
+ 711624 words of memory out of 5000000
+ 43240 multiletter control sequences out of 15000+600000
+ 648407 words of font info for 204 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  74i,20n,79p,1078b,604s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\zelen\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\zelen\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm0600.pk> <C:\Users\zelen\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm0800.pk><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx6.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx7.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx8.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmex8.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cmextra/cmex9.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy6.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti9.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt8.pfb><C:/Users/zelen/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on damage-formula.pdf (18 pages, 1099076 bytes).
+Output written on damage-formula.pdf (18 pages, 1103352 bytes).
 PDF statistics:
- 629 PDF objects out of 1000 (max. 8388607)
- 164 named destinations out of 1000 (max. 500000)
- 52611 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 637 PDF objects out of 1000 (max. 8388607)
+ 168 named destinations out of 1000 (max. 500000)
+ 52619 words of extra memory for PDF output out of 61914 (max. 10000000)
 

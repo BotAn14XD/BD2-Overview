@@ -216,11 +216,27 @@ This site focuses on high-quality explanations for every game aspect for new pla
     ---
 
     [View Page →](./misc/team-evaluator.md){: .md-button }
+
+-   ![P2W Calc](assets/images/site-assets/index-pc-nav-38.avif){: .card-header-img }
+
+    ---
+
+    [View Page →](./misc/p2w-calc.md){: .md-button }
+
 </div>
 
 ---
 <div class="banner-container">
     <img src="assets/images/site-assets/index-pc-6.avif" alt="Community" class="responsive-banner">
+</div>
+
+<div class="grid cards center-content" markdown>
+-   ![Changelog](assets/images/site-assets/index-pc-nav-39.avif){: .card-header-img }
+
+    ---
+
+    [Check the Website Changelog →](./changelog.md){: .md-button }
+
 </div>
 
 <div class="grid cards center-content" markdown>
@@ -291,6 +307,20 @@ This site focuses on high-quality explanations for every game aspect for new pla
 
     [Check the Website →](http://cymmina.gamependium.com/browndust2/){: .md-button }
 
+-   ![BD2-Index](assets/images/site-assets/index-pc-nav-37.avif){: .card-header-img }
+
+    ---
+
+    [Check the Website →](https://lecliss.github.io/bd2-index/){: .md-button }
+</div>
+
+<div class="grid cards center-content" markdown>
+
+-   ![BD2-Library](assets/images/site-assets/index-pc-nav-36.avif){: .card-header-img }
+
+    ---
+
+    [Check the Soul Wager Library →](https://babylath.github.io/browndust2-library/){: .md-button }
 </div>
 
 ---

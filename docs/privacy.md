@@ -1,3 +1,9 @@
+---
+
+robots: noindex
+
+---
+
 # Privacy Policy
 
 Last updated: October 2026

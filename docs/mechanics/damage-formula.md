@@ -27,7 +27,8 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
 \times \; (100\% - \text{Target's DMG Reduction\% Buffs}) \\\\
 \times \; (100\% - \text{Target's \textcolor{8A9A5B}{Property Resist\%}})^\text{\textcolor{AFDBF5}{[10]}} \\\\
 \times \; (100\% + \text{Weak Point\%})^\text{\textcolor{AFDBF5}{[11]}} \\\\
-\times \; (100\% + \text{Support Bonus\%})^\text{\textcolor{AFDBF5}{[12]}}$
+\times \; (100\% + \text{Support Bonus\%})^\text{\textcolor{AFDBF5}{[12]}} \\\\
+\times \; (100\% + \text{Guard Down Bonus\%})^\text{\textcolor{AFDBF5}{[14]}}$
 
 !!! example "Formula Notes"
     ${\textcolor{AFDBF5}{[1]}}$: Whenever {{HP}} **HP**{.orange} is used (either your own or the enemy's), there is a cap of $\text{50,000}$ for the value. In other words, if you use Angelica's skill on the enemy with $\text{2,000,000}$ {{HP}} **HP**{.orange}, only $\text{50,000}$ will be put as the value.
@@ -58,6 +59,8 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
 
     ${\textcolor{AFDBF5}{[13]}}$: Only when {{CritRate}} **Crit Rate**{.white} is greater than 100%.
 
+    ${\textcolor{AFDBF5}{[14]}}$: Exclusive to Fiend Hunter.
+
 ??? example "Master Formula"
     $$
     \footnotesize
@@ -71,12 +74,12 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
     & \cdot \max \bigg( 0, \; 1 + \max(0, \mathbf{e}_{\text{src}}^\top \mathbf{A}_{\text{elem}} \mathbf{e}_{\text{tgt}}) \Big( v_{\text{pr}}^{(\text{off})} + \sum_j b_j^{(\text{pr\_off})} \cdot P - \sum_j d_j^{(\text{pr\_off})} + \gamma_{\text{ec}} b^{(\text{pr\_ec})} \Big) \\
     & \qquad\qquad\quad - \max(0, -\mathbf{e}_{\text{src}}^\top \mathbf{A}_{\text{elem}} \mathbf{e}_{\text{tgt}}) \Big( v_{\text{pr}}^{(\text{def})} + \sum_j b_j^{(\text{pr\_def})} \cdot P - \sum_j d_j^{(\text{pr\_def})} \Big) \bigg) \\
     & \cdot \bigg( 1 + \gamma_{\text{chain}} \left( 0.10 + \sum_j b_{j,\text{src}}^{(\text{chain})} + \sum_k d_{k,\text{tgt}}^{(\text{chain})} \right) \left[ (1 - \gamma_{\text{ln}})\min(100, N_{\text{chain}}) + \gamma_{\text{ln}} N_{\text{chain}} \right] \bigg) \\
-    & \cdot \bigg( 1 + \sum_j b_j^{(\text{aug})} + \gamma_{\text{vuln}} \Big[ \sum_j b_j^{(\text{vuln\_gen})} + \operatorname{sgn}(v_1)\sum_j b_j^{(\text{vuln\_phys})} + \operatorname{sgn}(v_2)\sum_j b_j^{(\text{vuln\_mag})} \\
-    & \qquad\qquad\qquad\qquad\qquad\quad + \big( \sum_j \vec{\mathbf{b}}_j^{(\text{vuln\_elem})} \big)^\top \mathbf{e}_{\text{src}} + \gamma_{\text{dot}} \sum_j b_j^{(\text{vuln\_dot})} + \gamma_{\text{sum}} \sum_j b_j^{(\text{vuln\_sum})} \Big] \bigg) \\
+    & \cdot \bigg(1 + \sum_j b_j^{(\text{aug})} + \gamma_{\text{dot}} \sum_j b_j^{(\text{aug\_dot})} + \gamma_{\text{vuln}} \Big[ \sum_j b_j^{(\text{vuln\_gen})} + \operatorname{sgn}(v_1)\sum_j b_j^{(\text{vuln\_phys})} \\
+    & + \operatorname{sgn}(v_2)\sum_j b_j^{(\text{vuln\_mag})} + \big( \sum_j \vec{\mathbf{b}}_j^{(\text{vuln\_elem})} \big)^\top \mathbf{e}_{\text{src}} + \gamma_{\text{dot}} \sum_j b_j^{(\text{vuln\_dot})} + \gamma_{\text{sum}} \sum_j b_j^{(\text{vuln\_sum})} \Big] \bigg) \\
     & \cdot \prod_k \bigg( 1 - \gamma_{\text{barrier}} \Big[ r_k^{(\text{gen})} + \operatorname{sgn}(v_1) r_k^{(\text{phys})} + \operatorname{sgn}(v_2) r_k^{(\text{mag})} \Big] \bigg) \\
-    & \cdot \Big( 1 + \gamma_{\text{raid}} \gamma_{\text{weak}} b_{\text{weak}} \Big) \Big( 1 + \gamma_{\text{ln}} b_{\text{supp}} \Big) \Biggr\rfloor \Biggr)
+    & \cdot \Big( 1 + \gamma_{\text{raid}} \gamma_{\text{weak}} b_{\text{weak}} \Big) \Big( 1 + \gamma_{\text{ln}} b_{\text{supp}} \Big) \Big( 1 + \gamma_{\text{fh}} \big[ 1 - \operatorname{sgn}(N_{\text{poise}}) \big] b_{\text{guard}} \Big) \Biggr\rfloor \Biggr)
     \end{aligned}
-    $$ 
+    $$
 
     {{ redirect_btn('https://github.com/BotAn14XD/BD2-Overview/blob/main/docs/assets/publishings/damage-formula/damage-formula.pdf', 'Formula Breakdown & Testing', '#4caf50') }}
 ## Damage Formula Details {.tab-align}
@@ -141,14 +144,14 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                 ![Maid Name R Liatris](../assets/images/character-illustration/torso/illust_inven_char001207_114.avif){.icon-portrait}
                 </td>
                 <td><strong>Maid Name R<br>Liatris</strong></td>
-                <td>$\textcolor{white}{500\% \sim 850\% \text{ if enemy is under DoT effects}} \newline 400\% \sim 550\% \text{ otherwise}$</td>
+                <td>$\textcolor{white}{700\% \sim 1100\% \text{ if enemy is under DoT effects}} \newline 400\% \sim 550\% \text{ otherwise}$</td>
             </tr>
             <tr>
                 <td align="center">
                 ![Celebrity Bunny Loen](../assets/images/character-illustration/torso/illust_inven_char003203_153.avif){.icon-portrait}
                 </td>
                 <td><strong>Celebrity Bunny<br>Loen</strong></td>
-                <td>$50\% + [75\% \sim 175\%] \times \text{Targets affected}$</td>
+                <td>$300\% + [75\% \sim 175\%] \times \text{Targets affected}$</td>
             </tr>
             <tr>
                 <td align="center">
@@ -169,7 +172,7 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                 ![Overheat Levia](../assets/images/character-illustration/torso/illust_inven_char067303_154.avif){.icon-portrait}
                 </td>
                 <td><strong>Overheat<br>Levia</strong></td>
-                <td>$\textcolor{white}{550\% \sim 1000\% \newline \text{if enemy is in Vulnerability state}} \newline 200\% \sim 350\% \text{ otherwise}$</td>
+                <td>$\textcolor{white}{550\% \sim 1200\% \newline \text{if enemy is in Vulnerability state}} \newline 200\% \sim 350\% \text{ otherwise}$</td>
             </tr>
             <tr>
                 <td align="center">
@@ -183,14 +186,14 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                 ![Innocent Bunny Tyr](../assets/images/character-illustration/torso/illust_inven_char004102_186.avif){.icon-portrait}
                 </td>
                 <td><strong>Innocent Bunny<br>Tyr</strong></td>
-                <td>$[125\% \sim 300\%] + [100\% \sim 180\%] \times \text{SP Consumed}$</td>
+                <td>$[125\% \sim 300\%] + [130\% \sim 220\%] \times \text{SP Consumed}$</td>
             </tr>
             <tr>
                 <td align="center">
                 ![Snow White Ventana](../assets/images/character-illustration/torso/illust_inven_char067002_99.avif){.icon-portrait}
                 </td>
                 <td><strong>Snow White<br>Ventana</strong></td>
-                <td>$\textcolor{white}{600\% \sim 1300\% \newline \text{if enemy is in Taunt or Concentrated Fire state}} \newline 200\% \sim 450\% \text{ otherwise}$</td>
+                <td>$\textcolor{white}{800\% \sim 1800\% \newline \text{if enemy is in Taunt or Concentrated Fire state}} \newline 200\% \sim 450\% \text{ otherwise}$</td>
             </tr>
             <tr>
                 <td align="center">
@@ -239,7 +242,7 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                 ![Onsen Swordfighter Blade](../assets/images/character-illustration/torso/illust_inven_char003702_158.avif){.icon-portrait}
                 </td>
                 <td><strong>Onsen Swordfighter<br>Blade</strong></td>
-                <td>$[350\% \sim 600\%] + [70\% \sim 120\%] \times \text{Debuffs Applied on enemy}$</td>
+                <td>$[350\% \sim 600\%] + [70\% \sim 160\%] \times \text{Debuffs Applied on enemy}$</td>
             </tr>
             <tr>
                 <td align="center">
@@ -259,22 +262,36 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                 <td align="center">
                 ![Gentle Maid Anastasia](../assets/images/character-illustration/torso/illust_inven_char060501_79.avif){.icon-portrait}
                 </td>
-                <td><strong>Gentle Maid Anastasia</strong></td>
+                <td><strong>Gentle Maid<br>Anastasia</strong></td>
                 <td>$\textcolor{white}{250\% \sim 500\% \text{ to the Main Target}} \newline 110\% \sim 210\% \text{ otherwise}$</td>
             </tr>
             <tr>
                 <td align="center">
                 ![Fire Graffiti Anastasia](../assets/images/character-illustration/torso/illust_inven_char060502_46.avif){.icon-portrait}
                 </td>
-                <td><strong>Fire Graffiti Anastasia</strong></td>
+                <td><strong>Fire Graffiti<br>Anastasia</strong></td>
                 <td>$\textcolor{white}{55\% \sim 90\% \text{ to the Main Target}} \newline 30\% \sim 50\% \text{ otherwise}$</td>
             </tr>
             <tr>
                 <td align="center">
                 ![Pool Party Scheherazade](../assets/images/character-illustration/torso/illust_inven_char000306_92.avif){.icon-portrait}
                 </td>
-                <td><strong>Pool Party Scheherazade</strong></td>
+                <td><strong>Pool Party<br>Scheherazade</strong></td>
                 <td>$\textcolor{white}{140\% \sim 260\% \text{ if Chain Count on the enemy is 15 or more}} \newline 30\% \sim 60\% \text{ otherwise}$</td>
+            </tr>
+            <tr>
+                <td align="center">
+                ![Empress of the Ocean Rubia](../assets/images/character-illustration/torso/illust_inven_char000804_74.avif){.icon-portrait}
+                </td>
+                <td><strong>Empress<br>of the Ocean<br>Rubia</strong></td>
+                <td>$\textcolor{white}{100\% \sim 200\% \text{ if enemy is under DoT effects}} \newline 50\% \sim 100\% \text{ otherwise}$</td>
+            </tr>
+            <tr>
+                <td align="center">
+                ![Night of Betrayal Valze](../assets/images/character-illustration/torso/illust_inven_char068001_228.avif){.icon-portrait}
+                </td>
+                <td><strong>Night of Betrayal<br>Valze</strong></td>
+                <td>$\textcolor{white}{15\% \sim 25\% \times \text{Bloodfever stack}}$</td>
             </tr>
         </tbody>
     </table>
@@ -597,7 +614,7 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                 ![Dream Bride Eclipse](../assets/images/character-illustration/torso/illust_inven_char000708_170.avif){.icon-portrait}
                 </td>
                 <td><strong>Dream Bride Eclipse</strong></td>
-                <td>$50\% ~ 100\%$</td>
+                <td>$50\% \sim 100\%$</td>
                 <td>$6 \text{ Turns}$</td>
                 <td align="center">$5 \sim 4$</td>
             </tr>
@@ -1079,6 +1096,15 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                     <td>$2 \text{ Turns} \newline \text{\textcolor{AFDBF5}{[Conditional]}}$</td>
                     <td align="center">$9 \sim 8$</td>
                 </tr>
+                <tr>
+                    <td align="center">
+                    ![Cheers to Victory Venaka](../assets/images/character-illustration/torso/illust_inven_char067203_230.avif){.icon-portrait}
+                    </td>
+                    <td><strong>Cheers to Victory<br>Venaka</strong></td>
+                    <td>$100\% \sim 400\%$</td>
+                    <td>$8 \text{ Turns}$</td>
+                    <td align="center">$8 \sim 4$</td>
+                </tr>
             </tbody>
         </table>
     </div>
@@ -1304,14 +1330,15 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
     </div>
 
 === "Vulnerability"
-    Vulnerability is a **debuff** that increases damage received by the enemy. There are 5 types of Vulnerability: 
+    Vulnerability is a **debuff** that increases damage received by the enemy. There are 5 types of Vulnerability:
 
-    * **General**, which increases damage in every instance
-    * **Damage Type-related**, which increases damage only for the {{Physical}} **Physical**{.yellow} or {{Magical}} **Magical**{.magenta} damage type. 
-        * {{Physical}} **Physical**{.yellow} Vulnerability is described as **Vulnerability (Physical)**
-        * {{Magical}} **Magical**{.magenta} Vulnerability is described as **Vulnerability (Magic)**
-    * **Property-related**, that increases damage only if a specific property deals damage
-    * **Summons-related**, that increases damage dealt by summons
+    * **General**, which increases damage in every instance.
+    * **Damage Type-related**, which increases damage only for the {{Physical}} **Physical**{.yellow} or {{Magical}} **Magical**{.magenta} damage type.
+        * {{Physical}} **Physical**{.yellow} Vulnerability is described as **Vulnerability (Physical)**.
+        * {{Magical}} **Magical**{.magenta} Vulnerability is described as **Vulnerability (Magic)**.
+    * **Property-related**, that increases damage only if a specific property deals damage.
+    * **Summons-related**, that increases damage dealt by summons.
+    * **DoT-related**, that increases damage dealt by Damage over Time (DoT) effects.
 
     ---
 
@@ -1571,6 +1598,36 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
         </table>
     </div>
 
+    ---
+
+    Costumes <u>**applying**</u> **General Vulnerability** <u>**to self**</u>:
+
+    <div class="responsive-table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th colspan="2">Costume</th>
+                    <th>Vulnerability Value</th>
+                    <th>Duration</th>
+                    <th>SP</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td align="center">
+                    ![Acting Archbishop Michaela](../assets/images/character-illustration/torso/illust_inven_char067403_168.avif){.icon-portrait}
+                    </td>
+                    <td><strong>Acting Archbishop Michaela</strong></td>
+                    <td>$100\%$</td>
+                    <td>$4 \text{ Turns}$</td>
+                    <td align="center">$4 \sim 2$</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
+
 === "DMG Increase%"
     $\text{DMG Increase\%}$ Buffs are buffs that technically act as a reverse [**Vulnerability**](#vulnerability), increasing **your own characters'** damage instead of forcing the enemy to take more damage.
 
@@ -1705,9 +1762,47 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
                     <td>$4 \text{ Turns}$</td>
                     <td align="center">$7 \sim 6$</td>
                 </tr>
+                <tr>
+                    <td align="center">
+                    ![Night of Betrayal Valze](../assets/images/character-illustration/torso/illust_inven_char068001_228.avif){.icon-portrait}
+                    </td>
+                    <td><strong>Night of Betrayal<br>Valze</strong></td>
+                    <td>$50\% \newline \text{\textcolor{AFDBF5}{[If attacking enemy}} \newline \text{\textcolor{AFDBF5}{with DoT]}}$</td>
+                    <td>$2 \text{ Turns}$</td>
+                    <td align="center">$8$</td>
+                </tr>
             </tbody>
         </table>
     </div>
+
+    ---
+
+    Costumes providing $\text{DoT DMG Increase\%}$ Buffs to **themselves only**:
+    <div class="responsive-table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th colspan="2">Costume</th>
+                    <th>Buff Value</th>
+                    <th>Duration</th>
+                    <th>SP</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td align="center">
+                    ![Night of Betrayal Valze](../assets/images/character-illustration/torso/illust_inven_char068001_228.avif){.icon-portrait}
+                    </td>
+                    <td><strong>Night of Betrayal<br>Valze</strong></td>
+                    <td>$5\% \newline \text{\textcolor{AFDBF5}{per Bloodfever stack}}$</td>
+                    <td>$6 \text{ Turns}$</td>
+                    <td align="center">$5$</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+
 
 === "Property"
     Property is another aspect of any character. There are a total of 6 Properties: ![Water](../assets/images/battle-system/icons/elementicon1_1.avif){.icon} Water, ![Fire](../assets/images/battle-system/icons/elementicon2_2.avif){.icon} Fire, ![Wind](../assets/images/battle-system/icons/elementicon3_3.avif){.icon} Wind, ![Light](../assets/images/battle-system/icons/elementicon4_4.avif){.icon} Light, ![Darkness](../assets/images/battle-system/icons/elementicon5_5.avif){.icon} Darkness and ![Neutral](../assets/images/battle-system/icons/elementicon6_6.avif){.icon} Neutral.
@@ -2056,15 +2151,6 @@ $\small\text{Damage} = \\\\ \text{\textcolor{ffe8aa}{ATK} [\textcolor{ffa6ff}{MA
             <tbody>
                 <tr>
                     <td align="center">
-                    ![Acting Archbishop Michaela](../assets/images/character-illustration/torso/illust_inven_char067403_168.avif){.icon-portrait}
-                    </td>
-                    <td><strong>Acting Archbishop Michaela</strong></td>
-                    <td>$90\% \newline \text{\textcolor{ffe8aa}{DEF} \& \textcolor{ffa6ff}{MRES}}$</td>
-                    <td>$4 \text{ Turns}$</td>
-                    <td align="center">$4 \sim 2$</td>
-                </tr>
-                <tr>
-                    <td align="center">
                     ![Sealed Desires Aquila](../assets/images/character-illustration/torso/illust_inven_char067902_226.avif){.icon-portrait}
                     </td>
                     <td><strong>Sealed Desires Aquila</strong></td>
@@ -2318,7 +2404,7 @@ Putting that into the equation:
 
 $\text{Damage} = \left\lfloor \left\lfloor \underbrace{3133}_\text{ATK} \times \underbrace{(100\% + \overbrace{115\%}^\text{Liberta} + \overbrace{240\%}^\text{Lathel})}_\text{ATK Buffs}\right\rfloor \times \underbrace{150\%}_\text{Skill Multiplier} \right\rfloor \times \underbrace{(100\% - 25\%)}_\text{Enemy DEF} \times \underbrace{(100\% + \overbrace{200\%}^\text{Teresse})}_\text{DMG Increase} \times \underbrace{(100\% + 680.44\% + \overbrace{6 \cdot 10\%}^\text{CRate Overflow})}_\text{Crit DMG} \times \underbrace{(100\% + 60\%)}_\text{Property}$
 
-$\text{Damage} = \lfloor \lfloor 3133 \times 4.55 \rfloor \times 1.5 \rfloor \times \underbrace{0.75 \times 3 \times 8.344 \times 1.6}_{30.25584} = \\
+$\text{Damage} = \lfloor \lfloor 3133 \times 4.55 \rfloor \times 1.5 \rfloor \times \underbrace{0.75 \times 3 \times 8.4044 \times 1.6}_{30.25584} = \\
 = \lfloor 14255 \times 1.5 \rfloor \times 30.25584 = 21382 \times 30.25584 = 646930.37$
 
 That confirms the damage received by the enemy in-game:
@@ -2333,7 +2419,7 @@ During calculations, some numbers have a cap to avoid weird bugs or mechanics.
 * {{ATK}} **ATK**{.yellow} and {{MATK}} **MATK**{.magenta} are capped at $100,000$.
 * {{HP}} **HP**{.orange} is capped at $50,000$.
 * {{CritRate}} **Crit Rate**{.white} is capped at $100\%$.
-* {{CritDMG}} **Crit DMG**{.white} is capped at $10,000$
+* {{CritDMG}} **Crit DMG**{.white} is capped at $10,000\%$
 
 * Chains are capped at $100$, except in Last Night, where they have no cap.
 

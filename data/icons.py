@@ -115,7 +115,7 @@ IMAGES = {
         "Ring_of_the_Lake": ["assets/images/gear-system/icons/icon_equipment4505_89.avif", "Ring of the Lake"],
         "Rock": ["assets/images/territory/icons/icon_life_item_consumption_001.avif", "Rock"],
         "Scale_of_the_Sea_God": ["assets/images/gear-system/icons/icon_equipment4302_74.avif", "Scale of the Sea God"],
-        "Selective_Exclusive_Draw_Ticket": ["assets/images/icons/icon_resource40021_267.avif", "Selective Exclusive Draw Ticket"],
+        "Selective_Draw_Ticket": ["assets/images/icons/icon_resource40021_267.avif", "Selective Draw Ticket"],
         "Shackle_of_Treachery": ["assets/images/gear-system/icons/icon_equipment4206_84.avif", "Shackle of Treachery"],
         "Shapely_Potato": ["assets/images/territory/icons/icon_life_item_crop_002.avif", "Shapely Potato"],
         "Silver_Ore_T": ["assets/images/territory/icons/icon_life_item_consumption_004.avif", "Silver Ore"],

@@ -1,0 +1,48 @@
+{
+  "guests": [
+              {
+            "id": "hedonist_liberta",
+            "name": "Hedonist Liberta",
+            "viewBox": [
+              1280,
+              720
+            ],
+            "initialPhase": "phase_1-1",
+            "phases": [
+              {
+                "id": "phase_1-1",
+                "label": "Phase 1",
+                "image": "../../assets/images/interactions/hedonist-liberta/phase_1-1.avif",
+                "note": "Default state. Tap or drag points below to trigger reactions or advance phases.",
+                "hotspots": [
+                  {
+                    "id": "A",
+                    "type": "tap",
+                    "shape": "ellipse",
+                    "coords": [
+                      637,
+                      200,
+                      42,
+                      42
+                    ],
+                    "title": "Adorable Face",
+                    "desc": "Results varies each time.",
+                    "outcomes": [
+                      { "label": "Yawn", "desc": "Liberta yawns.", "media":"../../assets/videos/interactions/hedonist-liberta/yawn1.mp4"},
+                      { "label": "Resting the cheek", "desc": "Liberta rests her cheek on her fist.", "media":"../../assets/videos/interactions/hedonist-liberta/cheek1.mp4"},
+                      { "label": "Flustering", "desc": "Liberta gets flustered.", "media":"../../assets/videos/interactions/hedonist-liberta/flustering.mp4"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "phase_2_2",
+                "label": "Phase 2 (#2): Pose B",
+                "image": "../assets/images/fated-guests/loen_p2_2.avif",
+                "note": "Second interaction state.",
+                "hotspots": []
+              }
+            ]
+          }
+  ]
+}

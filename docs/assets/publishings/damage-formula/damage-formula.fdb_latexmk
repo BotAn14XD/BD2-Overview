@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1791301558.64471 "c:/Users/zelen/BD2-Overview/docs/assets/publishings/damage-formula/damage-formula.tex" "damage-formula.pdf" "damage-formula" 1791301560.0517 0
+["pdflatex"] 1796037439.63175 "c:/Users/zelen/BD2-Overview/docs/assets/publishings/damage-formula/damage-formula.tex" "damage-formula.pdf" "damage-formula" 1796037442.07854 0
   "C:/Users/zelen/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1788461723 82507 a9eef8696c92627b87e9975edea03b2a ""
   "C:/Users/zelen/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm0600.pk" 1791300923 7284 4e234be199519694f0be343a62d0d126 ""
   "C:/Users/zelen/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/tcrm0800.pk" 1791300924 9292 3e5cdec798e913daaed50f7015af98c7 ""
@@ -140,10 +140,10 @@
   "C:/Users/zelen/AppData/Local/Programs/MiKTeX/tex/latex/tools/longtable.sty" 1780057721 16761 72eba725e75c70a71d7559a1c5f9dcd5 ""
   "C:/Users/zelen/AppData/Local/Programs/MiKTeX/tex/latex/tools/verbatim.sty" 1780057721 7532 f4ccdd43fe3dcc1fb2fb9431b10aa336 ""
   "C:/Users/zelen/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
-  "c:/Users/zelen/BD2-Overview/docs/assets/publishings/damage-formula/damage-formula.tex" 1791301558 86512 cf7ba528435b1decac32ee419fa19b0f ""
-  "damage-formula.aux" 1791301559 17345 ac9ffe5d827a32c7cad6e95561c59489 "pdflatex"
-  "damage-formula.out" 1791301559 11935 3d59b6adec1978d4d7cc103522097345 "pdflatex"
-  "damage-formula.tex" 1791301558 86512 cf7ba528435b1decac32ee419fa19b0f ""
+  "c:/Users/zelen/BD2-Overview/docs/assets/publishings/damage-formula/damage-formula.tex" 1796037438 88641 7b59465e8f79e373159b63f91f4561e0 ""
+  "damage-formula.aux" 1796037441 17977 4b5001f01c1a371d7b1d7fc7cfe3fc4f "pdflatex"
+  "damage-formula.out" 1796037441 12184 cd9dbd69196f79510875feda2877ec1e "pdflatex"
+  "damage-formula.tex" 1796037438 88641 7b59465e8f79e373159b63f91f4561e0 ""
   "figures/aquila-stats.png" 1788437813 288643 aafef3c8409c139cd45844f344ad5c34 ""
   "figures/fiend-hunter-telemetry.jpg" 1788456541 280250 14866dfa4302273e9f7ad3c29a458b4f ""
   (generated)

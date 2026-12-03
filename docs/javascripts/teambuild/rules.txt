@@ -1,0 +1,30 @@
+1. Last Night
+* Supports must go before DPS (unless it is Sunny Inn Hand Helena)
+* Low Chain teams are usually bad, therefore if chain count is <50 maybe?, warn
+* Beach Angel Teresse is useless in the mode; not just warn about her buff not working, but warn about her being very useless
+* Offensive supports only; only those units that either buff or attack (taunt, summons or defensive / sp battery buffs are irrelevant)
+* Some preferred units that *should* be in the team (advice): New Hire Nebris, Pure White Blessing Refithea. I guess I could increase this list but not sure if it's worth
+* No SP rule, no single / aoe rule
+
+2. Tower of Pride
+* Team, ideally, should consist of
+	* Floor 1: 4 Fire property 
+	* Floor 2: 4 Light property
+	* Floor 3: 4 water property
+	* Floor 4: 4 light property
+	* Floor 5: 3 wind property
+	* Floor 6: 2 light + 2 darkness property
+What I mean is checking team, trying to figure out which floor it's closest to or something, then either all good if it works out, or advice / warning if not suitable for any floor. Wildcard(s) can be either property, usually it's different
+
+* Units that sacrifice HP will lower total score, therefore not ideal to use
+* Units that have high count tend to perform worse because overkill damage isn't a thing
+* Rest of normal General content rules apply (that makes sense I guess?)
+
+3. Tower of Jealousy
+* Enemies are immune to magic damage, therefore any dps with magic damage will not work. Supports (debuffers like Olstein and technically knockback, but we do not consider it) will work, but deal no damage. So like dunno how to properly set it up
+* Normal General content rules apply
+
+4. Tower of Wrath
+* Enemies are immune to physical damage, therefore any dps with magic damage will not work. Supports (like Teresse and technically knockback, but we do not consider it) will work, but deal no damage. So like dunno how to properly set it up
+* Normal General content rules apply
+

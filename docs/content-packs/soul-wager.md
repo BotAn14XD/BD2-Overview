@@ -28,7 +28,7 @@ icon: material/chess-bishop
 
 The Soul Wager is **seasonal** content, with each season lasting **8** weeks. During the season, you have unlimited attempts to clear all **Boards**, with each containing a fixed number of **Phases** (battles). To complete the Board, you must complete all Phases.
 
-To do that, you must purchase **Tiles**, **Units** and **Gear** from the **Soul Wager in-battle Shop**, place them on the **Main Field**, and start the **automated** battle.
+To do that, you must purchase **Tiles**, **Units**, and **Gear** from the **Soul Wager in-battle Shop**, place them on the **Main Field**, and start the **automated** battle.
 
 For any Victory or Defeat, you receive {{ Soul_Token }} **Soul Tokens** to continue your run (10 {{ Soul_Token }} for a loss and 16 {{ Soul_Token }} for a victory).
 
@@ -767,7 +767,7 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
 !!! abstract "Reroll"
     If you don't like the shop deals, you can **Reroll** the shop using {{ Soul_Token }} **Soul Tokens**.
     
-    The Reroll button is located at the bottom right part of the screen.
+    The Reroll button is located at the bottom-right part of the screen.
 
     ??? image "Reroll Button"
         ![Reroll Button](../assets/images/soul-wager/reroll.avif)
@@ -791,7 +791,7 @@ The Storage section is a space where you can leave your purchased Board Pieces. 
 ??? "Storage Image"
     ![Storage Image](../assets/images/soul-wager/storage.avif)
 
-You can filter your Storage by **Tiles**, **Units**, **Gear** or **All** at the same time.
+You can filter your Storage by **Tiles**, **Units**, **Gear**, or **All** at the same time.
 
 Additionally, the Storage zone features a "gravity" system. Placing any stored piece on the left side of the storage panel automatically slides it flush against the right boundary, behaving like a sideways Tetris stack.
 
@@ -799,7 +799,7 @@ Additionally, the Storage zone features a "gravity" system. Placing any stored p
 
 ## Codex
 
-The **Codex** is a place to learn more about **Tiles**, **Units** and **Gear**. To access it, press the corresponding icon on top of the screen before a run, or at the bottom of the screen during a run.
+The **Codex** is a place to learn more about **Tiles**, **Units**, and **Gear**. To access it, press the corresponding icon on top of the screen before a run, or at the bottom of the screen during a run.
 
 ??? image "Image Guide"
     ![Image Guide](../assets/images/soul-wager/codex.avif)
@@ -932,13 +932,13 @@ The damage scales every 3 seconds upward according to the following logic:
 
 ## Strategy
 
-Current Season offer decent variety of builds you can run to clear the mode. 
+Current Season revolves mainly around Poison and Frost stacking. 
 
-DPS that show themselves the best are **Liatris — Rodev's Star**, **Rubia — Thorn of the Desert** and **Blade — Apostle**.
+DPS that show themselves the best are **Nebris — Labyrinth Gatekeeper**, **Blade — Apostle** and .
 
-When in comes to Supports / Curse units, there are a lot of options, such as **Refithea — Pure While Blessing**, **Celia — The Curse**, **Levia — Overheat**, **Liberta — Onsen Manager**, **Palette — Shattered Dream** and more. 
+When in comes to Supports / Curse units, there are a lot of options, such as **Refithea — Poolside Fairy**, **Celia — The Curse**, **Cynthia — Warmth within the Severe Cold** and others.
 
-The goal is to stack huge amount of Debuffs, in particular {{Poison2}} **Poison**, while having moderate sustain to nullify enemy's incoming damage.
+You can check more detailed suggestions in [Soul Wager Library](https://babylath.github.io/browndust2-library/guide/current-season/).
 
 <!--Boards 1 — 3 don't require a specific strategy, since the enemy isn't that strong. As long as you build decent synergy within the team, it should work well.
 
@@ -982,3 +982,4 @@ Since excessive {{Alea_Chip}} **Alea Chips** are removed at the end of the seaso
 
 * [Soul Wager | <u>Seji</u> | YouTube](https://www.youtube.com/playlist?list=PLMEahgjxdooQ)
 * [Soul Wager Guide | <u>ButtonBash Gaming</u> & <u>Haradeas</u> | YouTube](https://www.youtube.com/watch?v=ByritmdGLTw)
+* [Brown Dust II Library by <u>BabyLath</u>](https://babylath.github.io/browndust2-library/)

@@ -237,6 +237,28 @@ If you accidentally cleared the Stage but do not want to repeat everything manua
 
 You can cancel replicating at any moment. Once the Turn count exceeds saved data, Auto Play stops automatically.
 
+### Code System
+
+If you want to share your team and rotation or use someone else's, you have the ability to use the **code**.
+
+To generate the code, press the **Replicate Battle** and then **Create Code**.
+
+??? image "Image Guide"
+    ![Creating Code](../assets/images/fiend-hunter/code-create.avif)
+
+You can create the code only from the latest saved battle data, although you can keep up to 10 **codes**.
+
+Codes are viable only for a given season and are reset at the end of the season.
+
+To use the code, enter it in the box below.
+
+??? image "Image Guide"
+    ![Using Code](../assets/images/fiend-hunter/code-use.avif)
+
+Note that the code **ignores Gear**, therefore you must equip units yourself.
+
+**Code cannot be used if you miss any Costume from used ones.** Additionally, Replicate Battle will stop if any unit dies, you lack SP compared to the recorded run, or your units cooldowns mismatch the recorded ones in the run.
+
 ---
 
 ## Rewards

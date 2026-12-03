@@ -3,6 +3,9 @@
 <div class="tree-nav" markdown="1">
 
 * [Home (Main) Page](index.md)
+    * [Common Questions](FAQ.md)
+    * [New Player Guide](new.md)
+    * [Game Routine Checklists](checklists.md)
     * Game Mechanics
         * [Battle System](mechanics/battle.md)
         * [Damage Formula](mechanics/damage-formula.md)
@@ -29,10 +32,7 @@
         * [Fiend Hunter Calculator](misc/fh-calc.md)
         * [Game Slang](misc/slang.md)
         * [Team Evaluator](misc/team-evaluator.md)
-    * [Common Questions](FAQ.md)
-    * [New Player Guide](new.md)
-    * [Game Routine Checklists](checklists.md)
-
+        * [Package Value Calculator](misc/p2w-calc.md)
 </div>
 
 ---
@@ -42,11 +42,18 @@
 <div class="tree-nav" markdown="1">
 
 * Resources & Community
+    * [Changelog](changelog.md)
     * [Survey](survey.md)
     * [Banner Recommendations](https://zormolo.github.io/BD2-Banner-Recommendation/)
     * [Our Discord Server](https://discord.gg/tays83ew3N)
-    * [P2W Efficiency Spreadsheet](https://docs.google.com/spreadsheets/d/19X4TjCjyrl6XV1jCh6kRoChubKjL9xBZbfyh9SB2egg/edit)
     * [Support Compendium](https://www.patreon.com/cw/BotAn14XD)
     * [Compendium Supporters](supporters.md)
+
+* Other Useful Websites
+    * [Brown Dust 2 Database by Souseha](https://browndust2-db.souseha.com/en/)
+    * [Brown Dust 2 Wiki by vGhost](https://browndust2.miraheze.org/wiki/Brown_Dust_2_Wiki)
+    * [Brown Dust 2 Library by BabyLath](https://babylath.github.io/browndust2-library/)
+    * [Brown Dust 2 Index by vGhost](https://lecliss.github.io/bd2-index/)
+    * [Cymmina's Website](http://cymmina.gamependium.com/browndust2/)
 
 </div>
