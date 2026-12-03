@@ -1,0 +1,123 @@
+/* Local look for the package widget. Change --pk-accent / --pk-new here instead of the site-wide accent. */
+.pk-root{--pk-accent:var(--md-default-fg-color--light,#888);--pk-new:#9d65c9;
+  --pk-icon:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 3h12l4 6-10 12L2 9z'/%3E%3C/svg%3E")}
+
+/* buttons */
+.pk-tabs button,.pk-bar>button,.pk-items-ctl button,.pk-more{padding:.35rem .9rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:.4rem;background:none;color:inherit;font:inherit;font-size:.8rem;cursor:pointer}
+.pk-chipbtn{padding:.2rem .7rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:1rem;background:none;color:inherit;font:inherit;font-size:.75rem;cursor:pointer}
+.pk-tabs button:hover,.pk-bar>button:hover,.pk-items-ctl button:hover,.pk-chipbtn:hover,.pk-more:hover{border-color:var(--pk-accent)}
+.pk-tabs button.on,.pk-chipbtn[aria-pressed=true],.pk-bar>button[aria-expanded=true]{background:var(--md-default-fg-color--lightest,#8883);border-color:var(--pk-accent);font-weight:700}
+.pk-root button:focus-visible,.pk-root input:focus,.pk-root select:focus{outline:2px solid var(--pk-accent);outline-offset:1px}
+
+/* sticky tabs + column header (offsets are measured in JS; --pk-top can be set by hand) */
+.pk-tabs{display:flex;flex-wrap:wrap;gap:.4rem;padding:.4rem 0;margin:0;position:sticky;top:var(--pk-top,3rem);z-index:3;background:var(--md-default-bg-color,#fff)}
+.pk-head{position:sticky;top:calc(var(--pk-top,3rem) + var(--pk-tabs-h,3rem) - 1px);z-index:2;background:var(--md-default-bg-color,#fff);border-bottom:1px solid var(--md-default-fg-color--lighter,#8885);font-size:.8em;padding:.4rem 1.875rem .4rem 2.275rem}
+.pk-head,.md-typeset details.pk>summary{display:grid;grid-template-columns:minmax(0,3fr) 5.5rem 6.5rem minmax(0,2.2fr);gap:.6rem;align-items:center}
+
+/* legend + toolbar */
+.pk-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin:.4rem 0 .6rem}
+.pk-legend{flex:1 1 100%;display:flex;align-items:center;gap:.6rem;font-size:.75rem;opacity:.85}
+.pk-legend i{flex:1;height:.7rem;border-radius:.35rem}
+
+/* package rows: same structure as the site's custom admonitions, colored by efficiency */
+.md-typeset details.pk{--pk-c:#6b7280;--pk-s:rgba(107,114,128,.12);margin:.35rem 0;border-color:var(--pk-c)}
+.md-typeset details.pk>summary{padding:.4rem 1.8rem .4rem 2.2rem;background-color:var(--pk-s)}
+.md-typeset details.pk>summary::before{background-color:var(--pk-c);-webkit-mask-image:var(--pk-icon);mask-image:var(--pk-icon)}
+.pk-new h3{margin:.6rem 0 .2rem;padding:0 .5rem}
+
+.pk-eff{position:relative;justify-self:start;min-width:4rem;padding:.15rem .7rem .3rem;border-radius:.9rem;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.pk-eff::after{content:"";position:absolute;left:.7rem;bottom:.18rem;height:3px;width:calc((100% - 1.4rem)*var(--t,0));background:currentColor;opacity:.6;border-radius:2px}
+.pk-tag{margin-left:.4rem;padding:0 .4em;border-radius:.8em;border:1px solid currentColor;opacity:.7;font-size:.8em;white-space:nowrap}
+.pk-chips{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.2rem}
+.pk-chip{padding:0 .45em;border-radius:.8em;background:var(--md-default-fg-color--lightest,#8883);font-size:.85em;font-weight:400;opacity:.9}
+.pk-date{display:flex;flex-direction:column;align-items:flex-start;gap:.1rem}
+.pk-range{font-size:.9em;opacity:.75}
+.pk-left{font-size:.95em;font-weight:500;color:#9a6700}
+[data-md-color-scheme=slate] .pk-left{color:#f2c94c}
+.pk-left.soon{font-weight:700}
+
+/* breakdown */
+.pk-lines{list-style:none;margin:.2rem 0 .4rem;padding:0 .2rem}
+.pk-lines li{display:grid;grid-template-columns:3fr 1fr 1fr .6fr;gap:.6rem;font-size:.9em;padding:.1rem 0}
+.pk-lines li span:nth-child(n+2){font-variant-numeric:tabular-nums}
+.pk-lines li.hl{font-weight:700}
+.pk-lh{font-size:.8em!important;opacity:.65}
+.pk-sum,.pk-stats{font-size:.85em;opacity:.8;margin:.2rem 0}
+
+/* archive controls, item filter, item values */
+.pk-filters{display:flex;flex-wrap:wrap;align-items:end;gap:.6rem;margin:0 0 .6rem;padding:.7rem;border:1px solid var(--md-default-fg-color--lightest,#8884);border-radius:.5rem}
+.pk-filters label{display:flex;flex-direction:column;gap:.15rem;font-size:.75rem;opacity:.9}
+.pk-filters input,.pk-filters select{padding:.4rem .6rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:.4rem;background:var(--md-default-bg-color,transparent);color:inherit;font:inherit;font-size:.8rem}
+.pk-filters input[type=search]{flex:1 1 14rem}
+.pk-items{margin:0 0 .8rem;padding:.7rem;border:1px solid var(--md-default-fg-color--lightest,#8884);border-radius:.5rem}
+.pk-items-ctl{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.6rem}
+.pk-chipset{display:flex;flex-wrap:wrap;gap:.35rem}
+.pk-vals{max-width:32rem;margin:.4rem 0}
+.pk-vals>div{display:grid;grid-template-columns:2fr 1fr;gap:.6rem;padding:.3rem .5rem;border-top:1px solid var(--md-default-fg-color--lightest,#8883);font-size:.9em}
+.pk-vals>div span:last-child{font-variant-numeric:tabular-nums}
+.pk-vals em{opacity:.6}
+@media(max-width:640px){.pk-head{display:none}.md-typeset details.pk>summary{grid-template-columns:1fr auto}.pk-date{grid-column:1/-1}.pk-lines li{grid-template-columns:2fr 1fr 1fr .6fr}}
+
+/* item icons (reuse the site's .icon class, just keep them inline with the text) */
+.pk-lines .icon,.pk-chip .icon,.pk-chipbtn .icon,.pk-vals .icon{width:1.4em;height:1.4em;object-fit:contain;vertical-align:-.3em;margin:0 .3em 0 0}
+.pk-chipbtn .icon{width:1.5em;height:1.5em}
+
+/* Recommended tab */
+.pk-mine-ctl{display:flex;flex-wrap:wrap;align-items:end;gap:.6rem 1rem;margin:0 0 .8rem}
+.pk-mine-ctl>label:not(.pk-chk){display:flex;flex-direction:column;gap:.15rem;font-size:.75rem}
+.pk-mine-ctl select,.pk-mine-ctl input[type=number],.pk-val input{padding:.4rem .6rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:.4rem;background:var(--md-default-bg-color,transparent);color:inherit;font:inherit;font-size:.8rem;width:9rem;height:2rem;}
+.pk-chk{display:inline-flex;align-items:center;gap:.35rem;font-size:.8rem;cursor:pointer}
+.pk-mine-ctl>button{padding:.35rem .9rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:.4rem;background:none;color:inherit;font:inherit;font-size:.8rem;cursor:pointer}
+.pk-mine-ctl>button[aria-expanded=true]{background:var(--md-default-fg-color--lightest,#8883);border-color:var(--pk-accent);font-weight:700}
+.pk-valgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:.4rem .8rem}
+.pk-val{display:grid;grid-template-columns:1fr 5.5rem;grid-template-areas:"n i" "n d";gap:0 .5rem;align-items:center;font-size:.8rem}
+.pk-val>span{grid-area:n}.pk-val>input{grid-area:i;width:100%}.pk-val>em{grid-area:d;font-size:.75em;opacity:.6}
+.pk-val .icon{width:1.4em;height:1.4em;object-fit:contain;vertical-align:-.3em;margin-right:.3em}
+.pk-head.static{position:static}
+.pk-buy{font-weight:700}
+.pk-got{margin:.2rem 0 1rem}
+.pk-got .icon{width:1.4em;height:1.4em;object-fit:contain;vertical-align:-.3em;margin-right:.3em}
+
+/* price + purchase limit on separate lines */
+.pk-price{display:flex;flex-direction:column;gap:.1rem}
+.pk-lim{font-size:.9em;opacity:.75}
+/* icon + chevron vertically centred in the (multi-line) summary instead of Material's fixed .625em offset */
+.md-typeset details.pk>summary::before{top:50%;transform:translateY(-50%)}
+.md-typeset details.pk>summary::after{top:50%;transform:translateY(-50%) rotate(0deg)}
+.md-typeset details.pk[open]>summary::after{transform:translateY(-50%) rotate(90deg)}
+
+/* efficiency column: pill and header label both centred; other columns stay left-aligned with their content */
+.md-typeset details.pk>summary .pk-eff{justify-self:center}
+.pk-head>span:nth-child(3){text-align:center}
+
+/* Recommended controls + custom-values notice */
+.pk-incs{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding-bottom:.5rem}
+.pk-mine-ctl select{width:auto;min-width:14rem}
+.pk-custom{font-size:.8rem;margin:0 0 .6rem;padding:.35rem .7rem;border-left:3px solid var(--pk-accent);background:var(--md-default-fg-color--lightest,#8882);border-radius:.2rem}
+.pk-custom button{margin-left:.5rem;padding:.1rem .6rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:.4rem;background:none;color:inherit;font:inherit;cursor:pointer}
+
+/* New-account offer: contrast RGB border + clean inner gradient */
+.md-typeset details.pk.pk-new-row {
+  --pk-rgb: linear-gradient(90deg, #ff3b5c, #ff9f1c, #ffe600, #00e676, #00b0ff, #d500f9);
+  --pk-new-bg: linear-gradient(
+    90deg,
+    rgba(255, 59, 92, 0.14) 0%,
+    rgba(0, 176, 255, 0.10) 55%,
+    rgba(213, 0, 249, 0.14) 100%
+  );
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(var(--md-default-bg-color, #fff), var(--md-default-bg-color, #fff)) padding-box,
+    var(--pk-rgb) border-box;
+  background-origin: border-box;
+  background-clip: padding-box, border-box;
+}
+
+.md-typeset details.pk.pk-new-row > summary {
+  background: var(--pk-new-bg);
+}
+
+/* Keep the diamond icon high-contrast instead of inheriting dark efficiency shades */
+.md-typeset details.pk.pk-new-row > summary::before {
+  background: var(--pk-rgb);
+}

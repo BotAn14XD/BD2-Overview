@@ -1,0 +1,1042 @@
+{
+ "S1_Ability_S_Book": {
+  "path": "assets/images/icons/icon_resource901_49.avif",
+  "label": "★1 Ability S. Book",
+  "mono": false
+ },
+ "S1_Rank_up_Star": {
+  "path": "assets/images/icons/icon_resource7780_58.avif",
+  "label": "★1 Rank-up Star",
+  "mono": false
+ },
+ "S2_Ability_S_Book": {
+  "path": "assets/images/icons/icon_resource906_50.avif",
+  "label": "★2 Ability S. Book",
+  "mono": false
+ },
+ "S2_Rank_up_Star": {
+  "path": "assets/images/icons/icon_resource7781_65.avif",
+  "label": "★2 Rank-up Star",
+  "mono": false
+ },
+ "S3_Ability_S_Book": {
+  "path": "assets/images/icons/icon_resource907_51.avif",
+  "label": "★3 Ability S. Book",
+  "mono": false
+ },
+ "S3_R_Contract": {
+  "path": "assets/images/icons/icon_resource40003_105.avif",
+  "label": "★3 R. Contract",
+  "mono": false
+ },
+ "S3_Rank_up_Star": {
+  "path": "assets/images/icons/icon_resource7782_66.avif",
+  "label": "★3 Rank-up Star",
+  "mono": false
+ },
+ "S4_Ability_S_Book": {
+  "path": "assets/images/icons/icon_resource910_54.avif",
+  "label": "★4 Ability S. Book",
+  "mono": false
+ },
+ "S4_R_Contract": {
+  "path": "assets/images/icons/icon_resource40004_106.avif",
+  "label": "★4 R. Contract",
+  "mono": false
+ },
+ "S4_Rank_up_Star": {
+  "path": "assets/images/icons/icon_resource7783_67.avif",
+  "label": "★4 Rank-up Star",
+  "mono": false
+ },
+ "S5_R_Contract": {
+  "path": "assets/images/icons/icon_resource40005_107.avif",
+  "label": "★5 R. Contract",
+  "mono": false
+ },
+ "Ability_Pill": {
+  "path": "assets/images/icons/ability_pill.avif",
+  "label": "Ability Pill",
+  "mono": false
+ },
+ "Accessory": {
+  "path": "assets/images/gear-system/icons/popupicon_equip4.avif",
+  "label": "Accessory",
+  "mono": true
+ },
+ "Ancient_Crystal": {
+  "path": "assets/images/icons/icon_resource603_76.avif",
+  "label": "Ancient Crystal",
+  "mono": false
+ },
+ "Armor": {
+  "path": "assets/images/gear-system/icons/popupicon_equip2.avif",
+  "label": "Armor",
+  "mono": true
+ },
+ "ATK": {
+  "path": "assets/images/gear-system/icons/icon_stats_physical_l.avif",
+  "label": "ATK",
+  "mono": true
+ },
+ "Aurum_Coin": {
+  "path": "assets/images/icons/icon_resource170001_326.avif",
+  "label": "Aurum Coin",
+  "mono": false
+ },
+ "Awakening_Elixir": {
+  "path": "assets/images/icons/icon_resource20023_223.avif",
+  "label": "Awakening Elixir",
+  "mono": false
+ },
+ "Bag": {
+  "path": "assets/images/icons/icon_bag.avif",
+  "label": "Bag",
+  "mono": true
+ },
+ "Blood_Cocktail": {
+  "path": "assets/images/icons/icon_resource60009_92.avif",
+  "label": "Blood Cocktail",
+  "mono": false
+ },
+ "Blue_Slime": {
+  "path": "assets/images/icons/icon_resource9002_60.avif",
+  "label": "Blue Slime",
+  "mono": false
+ },
+ "Charming_Gaze": {
+  "path": "assets/images/gear-system/icons/icon_equipment4506_90.avif",
+  "label": "Charming Gaze",
+  "mono": false
+ },
+ "Cleft_Garlic": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_013.avif",
+  "label": "Cleft Garlic",
+  "mono": false
+ },
+ "Coal": {
+  "path": "assets/images/icons/icon_resource214_35.avif",
+  "label": "Coal",
+  "mono": false
+ },
+ "Cooked_Rice": {
+  "path": "assets/images/icons/cooked_rice.avif",
+  "label": "Cooked Rice",
+  "mono": false
+ },
+ "Copper_Ore": {
+  "path": "assets/images/icons/icon_resource202_28.avif",
+  "label": "Copper Ore",
+  "mono": false
+ },
+ "Copper_Ore_T": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_002.avif",
+  "label": "Copper Ore",
+  "mono": false
+ },
+ "Costumes": {
+  "path": "assets/images/icons/icon_pictorialbook7.avif",
+  "label": "Costumes",
+  "mono": true
+ },
+ "CritDMG": {
+  "path": "assets/images/gear-system/icons/icon_stats_criticalhit_l.avif",
+  "label": "Critical DMG",
+  "mono": true
+ },
+ "CritRate": {
+  "path": "assets/images/gear-system/icons/icon_stats_critical_l.avif",
+  "label": "Critical Rate",
+  "mono": true
+ },
+ "Crown_of_Galaxy": {
+  "path": "assets/images/gear-system/icons/icon_equipment4406_72.avif",
+  "label": "Crown of Galaxy",
+  "mono": false
+ },
+ "Curvaceous_Paprika": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_008.avif",
+  "label": "Curvaceous Paprika",
+  "mono": false
+ },
+ "Darkness": {
+  "path": "assets/images/battle-system/icons/elementicon5_5.avif",
+  "label": "Darkness Property",
+  "mono": false
+ },
+ "Darkness_Magic_Crystal": {
+  "path": "assets/images/icons/icon_resource115_19.avif",
+  "label": "Darkness Magic Crystal",
+  "mono": false
+ },
+ "Dia": {
+  "path": "assets/images/icons/icon_resource60001_84.avif",
+  "label": "Dia",
+  "mono": false
+ },
+ "Deaths_Shroud": {
+  "path": "assets/images/gear-system/icons/icon_equipment4305_77.avif",
+  "label": "Death's Shroud",
+  "mono": false
+ },
+ "Deco_Coin": {
+  "path": "assets/images/icons/icon_resource180001_349.avif",
+  "label": "Deco Coin",
+  "mono": false
+ },
+ "DEF": {
+  "path": "assets/images/gear-system/icons/icon_stats_physicaldef_l.avif",
+  "label": "DEF",
+  "mono": true
+ },
+ "Demons_Forbidden_Book": {
+  "path": "assets/images/gear-system/icons/icon_equipment4106_66.avif",
+  "label": "Demon's Forbidden Book",
+  "mono": false
+ },
+ "Devil_Coin": {
+  "path": "assets/images/icons/devil_coin.avif",
+  "label": "Devil Coin",
+  "mono": false
+ },
+ "Dragon_Scales_Protection": {
+  "path": "assets/images/gear-system/icons/icon_equipment4205_83.avif",
+  "label": "Dragon's Scale Protection",
+  "mono": false
+ },
+ "Draw_Ticket": {
+  "path": "assets/images/icons/icon_resource40002_79.avif",
+  "label": "Draw Ticket",
+  "mono": false
+ },
+ "Engraving_Scroll": {
+  "path": "assets/images/icons/icon_resource701_219.avif",
+  "label": "Engraving Scroll",
+  "mono": false
+ },
+ "Essence_of_Life": {
+  "path": "assets/images/icons/icon_resource702_220.avif",
+  "label": "Essence of Life",
+  "mono": false
+ },
+ "Essence_of_Perseverance": {
+  "path": "assets/images/icons/icon_resource704_222.avif",
+  "label": "Essence of Perseverance",
+  "mono": false
+ },
+ "Essence_of_Strength": {
+  "path": "assets/images/icons/icon_resource703_221.avif",
+  "label": "Essence of Strength",
+  "mono": false
+ },
+ "Evil_Dragons_Blade": {
+  "path": "assets/images/gear-system/icons/icon_equipment4101_61.avif",
+  "label": "Evil Dragon's Blade",
+  "mono": false
+ },
+ "Exposed_Corn": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_005.avif",
+  "label": "Exposed Corn",
+  "mono": false
+ },
+ "Eye_of_the_Destroyer": {
+  "path": "assets/images/gear-system/icons/icon_equipment4105_65.avif",
+  "label": "Eye of the Destroyer",
+  "mono": false
+ },
+ "Fiend_Guard": {
+  "path": "assets/images/gear-system/icons/icon_equipment4304_76.avif",
+  "label": "Fiend Guard",
+  "mono": false
+ },
+ "Fine_Fabric": {
+  "path": "assets/images/icons/icon_resource411_43.avif",
+  "label": "Fine Fabric",
+  "mono": false
+ },
+ "Fine_Leather": {
+  "path": "assets/images/icons/icon_resource311_40.avif",
+  "label": "Fine Leather",
+  "mono": false
+ },
+ "Fire": {
+  "path": "assets/images/battle-system/icons/elementicon2_2.avif",
+  "label": "Fire Property",
+  "mono": false
+ },
+ "Fire_Magic_Crystal": {
+  "path": "assets/images/icons/icon_resource111_15.avif",
+  "label": "Fire Magic Crystal",
+  "mono": false
+ },
+ "Firm_Apple": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_007.avif",
+  "label": "Firm Apple",
+  "mono": false
+ },
+ "Gloves": {
+  "path": "assets/images/gear-system/icons/popupicon_equip5.avif",
+  "label": "Gloves",
+  "mono": true
+ },
+ "Glupy_Star": {
+  "path": "assets/images/icons/glupy_star.avif",
+  "label": "Glupy Star",
+  "mono": false
+ },
+ "God_Kings_Silver_Arm": {
+  "path": "assets/images/gear-system/icons/icon_equipment4201_79.avif",
+  "label": "God-King's Silver Arm",
+  "mono": false
+ },
+ "Gold": {
+  "path": "assets/images/icons/icon_resource60005_88.avif",
+  "label": "Gold",
+  "mono": false
+ },
+ "Gold_Ore": {
+  "path": "assets/images/icons/icon_resource203_29.avif",
+  "label": "Gold Ore",
+  "mono": false
+ },
+ "Gold_Ore_T": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_005.avif",
+  "label": "Gold Ore",
+  "mono": false
+ },
+ "Golden_Thread": {
+  "path": "assets/images/icons/icon_resource4_8.avif",
+  "label": "Golden Thread",
+  "mono": false
+ },
+ "Hammer_of_Thunder": {
+  "path": "assets/images/gear-system/icons/icon_equipment4102_62.avif",
+  "label": "Hammer of Thunder",
+  "mono": false
+ },
+ "Hardwood": {
+  "path": "assets/images/icons/icon_resource501_45.avif",
+  "label": "Hardwood",
+  "mono": false
+ },
+ "Hellfire_Robe": {
+  "path": "assets/images/gear-system/icons/icon_equipment4306_78.avif",
+  "label": "Hellfire Robe",
+  "mono": false
+ },
+ "Helm_of_Carnage": {
+  "path": "assets/images/gear-system/icons/icon_equipment4401_67.avif",
+  "label": "Helm of Carnage",
+  "mono": false
+ },
+ "Helm_of_Death": {
+  "path": "assets/images/gear-system/icons/icon_equipment4403_69.avif",
+  "label": "Helm of Death",
+  "mono": false
+ },
+ "Helmet": {
+  "path": "assets/images/gear-system/icons/popupicon_equip3.avif",
+  "label": "Helmet",
+  "mono": true
+ },
+ "HP": {
+  "path": "assets/images/gear-system/icons/icon_stats_hp_l.avif",
+  "label": "HP",
+  "mono": true
+ },
+ "Invulnerable_Armor": {
+  "path": "assets/images/gear-system/icons/icon_equipment4301_73.avif",
+  "label": "Invulnerable Armor",
+  "mono": false
+ },
+ "Immortal_Golden_Armor": {
+  "path": "assets/images/gear-system/icons/icon_equipment4303_75.avif",
+  "label": "Immortal Golden Armor",
+  "mono": false
+ },
+ "Iron_Ore": {
+  "path": "assets/images/icons/icon_resource201_27.avif",
+  "label": "Iron Ore",
+  "mono": false
+ },
+ "Iron_Ore_T": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_003.avif",
+  "label": "Iron Ore",
+  "mono": false
+ },
+ "Juicy_Onion": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_003.avif",
+  "label": "Juicy Onion",
+  "mono": false
+ },
+ "Key_of_Salvation": {
+  "path": "assets/images/icons/icon_resource60024_212.avif",
+  "label": "Key of Salvation",
+  "mono": false
+ },
+ "Knockback": {
+  "path": "assets/images/battle-system/icons/icon_stats_knockback.avif",
+  "label": "Knockback",
+  "mono": true
+ },
+ "Light": {
+  "path": "assets/images/battle-system/icons/elementicon4_4.avif",
+  "label": "Light Property",
+  "mono": false
+ },
+ "Light_Magic_Crystal": {
+  "path": "assets/images/icons/icon_resource114_18.avif",
+  "label": "Light Magic Crystal",
+  "mono": false
+ },
+ "Local_Points": {
+  "path": "assets/images/icons/icon_resource90080_382.avif",
+  "label": "Local Points",
+  "mono": false
+ },
+ "Lost_Silver": {
+  "path": "assets/images/icons/lost_silver.avif",
+  "label": "Lost Silver",
+  "mono": false
+ },
+ "Lucky_Silver_Coin": {
+  "path": "assets/images/icons/lucky_silver_coin.avif",
+  "label": "Lucky Silver Coin",
+  "mono": false
+ },
+ "Lumber": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_007.avif",
+  "label": "Lumber",
+  "mono": false
+ },
+ "Lustful_Grape": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_010.avif",
+  "label": "Lustful Grape",
+  "mono": false
+ },
+ "Magical": {
+  "path": "assets/images/icons/icon_stats_magical.avif",
+  "label": "Magical Damage Type",
+  "mono": true
+ },
+ "MATK": {
+  "path": "assets/images/gear-system/icons/icon_stats_magical_l.avif",
+  "label": "MATK",
+  "mono": true
+ },
+ "Medal_of_the_Fighting_Spirit": {
+  "path": "assets/images/icons/Medals of the Fighting Spirit.avif",
+  "label": "Medal of the Fighting Spirit",
+  "mono": false
+ },
+ "Mercenary_Alliance_Deed": {
+  "path": "assets/images/icons/Mercenary_Alliance_Deed.avif",
+  "label": "Mercenary Alliance Deed",
+  "mono": false
+ },
+ "MRES": {
+  "path": "assets/images/gear-system/icons/icon_stats_magicaldef_l.avif",
+  "label": "Magic RES",
+  "mono": true
+ },
+ "N_Grade": {
+  "path": "assets/images/gear-system/icons/N_Grade.avif",
+  "label": "N Grade",
+  "mono": false
+ },
+ "Neutral": {
+  "path": "assets/images/battle-system/icons/elementicon6_6.avif",
+  "label": "Neutral Property",
+  "mono": true
+ },
+ "Nickname_Ticket": {
+  "path": "assets/images/icons/icon_useitem1_1.avif",
+  "label": "Nickname Ticket",
+  "mono": false
+ },
+ "Night_World_Obsidian": {
+  "path": "assets/images/icons/night_world_obsidian.avif",
+  "label": "Night World Obsidian",
+  "mono": false
+ },
+ "Peat": {
+  "path": "assets/images/icons/icon_resource204_30.avif",
+  "label": "Peat",
+  "mono": false
+ },
+ "Peerless_Javelin": {
+  "path": "assets/images/gear-system/icons/icon_equipment4103_63.avif",
+  "label": "Peerless Javelin",
+  "mono": false
+ },
+ "Physical": {
+  "path": "assets/images/icons/icon_stats_physical.avif",
+  "label": "Physical Damage Type",
+  "mono": true
+ },
+ "Pinnacle_of_Aesthetics": {
+  "path": "assets/images/gear-system/icons/icon_equipment4502_86.avif",
+  "label": "Pinnacle of Aesthetics",
+  "mono": false
+ },
+ "Plain_Fabric": {
+  "path": "assets/images/icons/icon_resource401_42.avif",
+  "label": "Plain Fabric",
+  "mono": false
+ },
+ "Plain_Leather": {
+  "path": "assets/images/icons/icon_resource301_39.avif",
+  "label": "Plain Leather",
+  "mono": false
+ },
+ "Powder_of_Hope": {
+  "path": "assets/images/icons/icon_resource602_48.avif",
+  "label": "Powder of Hope",
+  "mono": false
+ },
+ "Prime_Authority": {
+  "path": "assets/images/gear-system/icons/icon_equipment4203_81.avif",
+  "label": "Prime Authority",
+  "mono": false
+ },
+ "Promise_of_Harmony": {
+  "path": "assets/images/gear-system/icons/icon_equipment4503_87.avif",
+  "label": "Promise of Harmony",
+  "mono": false
+ },
+ "Property_Selective_Draw_Exchange_Ticket": {
+  "path": "assets/images/icons/icon_resource40015_168.avif",
+  "label": "Property Selective Draw Exchange Ticket",
+  "mono": false
+ },
+ "Pulse_Saffron": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_015.avif",
+  "label": "Pulse Suffron",
+  "mono": false
+ },
+ "R_Grade": {
+  "path": "assets/images/gear-system/icons/R_Grade.avif",
+  "label": "R Grade",
+  "mono": false
+ },
+ "Radiant_Wisdom": {
+  "path": "assets/images/gear-system/icons/icon_equipment4404_70.avif",
+  "label": "Radiant Wisdom",
+  "mono": false
+ },
+ "Rebellion": {
+  "path": "assets/images/gear-system/icons/icon_equipment4202_80.avif",
+  "label": "Rebellion",
+  "mono": false
+ },
+ "Recommended_S5_Selective_Tickets": {
+  "path": "assets/images/icons/icon_resource40020_265.avif",
+  "label": "Recommended ★5 Selective Tickets",
+  "mono": false
+ },
+ "Red_Slime": {
+  "path": "assets/images/icons/icon_resource9003_61.avif",
+  "label": "Red Slime",
+  "mono": false
+ },
+ "Refinement_Remnants": {
+  "path": "assets/images/icons/refinement_remnants.avif",
+  "label": "Refinement Remnants",
+  "mono": false
+ },
+ "Refining_Crystal": {
+  "path": "assets/images/icons/icon_resource126_26.avif",
+  "label": "Refining Crystal",
+  "mono": false
+ },
+ "Refining_Powder": {
+  "path": "assets/images/icons/icon_resource80001_116.avif",
+  "label": "Refining Powder",
+  "mono": false
+ },
+ "Refining_Stone": {
+  "path": "assets/images/icons/icon_resource106_14.avif",
+  "label": "Refining Stone",
+  "mono": false
+ },
+ "Ring_of_Fury": {
+  "path": "assets/images/gear-system/icons/icon_equipment4204_82.avif",
+  "label": "Ring of Fury",
+  "mono": false
+ },
+ "Ring_of_the_Lake": {
+  "path": "assets/images/gear-system/icons/icon_equipment4505_89.avif",
+  "label": "Ring of the Lake",
+  "mono": false
+ },
+ "Rock": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_001.avif",
+  "label": "Rock",
+  "mono": false
+ },
+ "Scale_of_the_Sea_God": {
+  "path": "assets/images/gear-system/icons/icon_equipment4302_74.avif",
+  "label": "Scale of the Sea God",
+  "mono": false
+ },
+ "Selective_Draw_Ticket": {
+  "path": "assets/images/icons/icon_resource40021_267.avif",
+  "label": "Selective Draw Ticket",
+  "mono": false
+ },
+ "Shackle_of_Treachery": {
+  "path": "assets/images/gear-system/icons/icon_equipment4206_84.avif",
+  "label": "Shackle of Treachery",
+  "mono": false
+ },
+ "Shapely_Potato": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_002.avif",
+  "label": "Shapely Potato",
+  "mono": false
+ },
+ "Silver_Ore_T": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_004.avif",
+  "label": "Silver Ore",
+  "mono": false
+ },
+ "Skip": {
+  "path": "assets/images/icons/icon_skip.avif",
+  "label": "Skip Button",
+  "mono": true
+ },
+ "Solar_Brilliance": {
+  "path": "assets/images/gear-system/icons/icon_equipment4405_71.avif",
+  "label": "Solar Brilliance",
+  "mono": false
+ },
+ "Spanking_Wheat": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_001.avif",
+  "label": "Spanking Wheat",
+  "mono": false
+ },
+ "Spark_of_Rampage": {
+  "path": "assets/images/icons/icon_resource20045_383.avif",
+  "label": "Spark of Rampage",
+  "mono": false
+ },
+ "Spark_of_the_Otherworld": {
+  "path": "assets/images/icons/icon_resource20052_433_1.avif",
+  "label": "Spark of the Otherworld",
+  "mono": false
+ },
+ "SR_Exclusive_Gear_Draw_Exchange_Ticket": {
+  "path": "assets/images/icons/icon_resource40008_130.avif",
+  "label": "SR Exclusive Gear Draw Exchange Ticket",
+  "mono": false
+ },
+ "SR_Grade": {
+  "path": "assets/images/gear-system/icons/SR_Grade.avif",
+  "label": "SR Grade",
+  "mono": false
+ },
+ "Stamina_Pepper": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_012.avif",
+  "label": "Stamina Pepper",
+  "mono": false
+ },
+ "Sticky_Melon": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_014.avif",
+  "label": "Sticky Melon",
+  "mono": false
+ },
+ "Sticky_Rice": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_009.avif",
+  "label": "Sticky Rice",
+  "mono": false
+ },
+ "Sturdy_Lumber": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_008.avif",
+  "label": "Sturdy Lumber",
+  "mono": false
+ },
+ "Tear_of_Goddess": {
+  "path": "assets/images/icons/icon_resource20005_156.avif",
+  "label": "Tear of Goddess",
+  "mono": false
+ },
+ "Torch": {
+  "path": "assets/images/icons/icon_resource60023_163.avif",
+  "label": "Torch",
+  "mono": false
+ },
+ "Travel_Gods_Friend": {
+  "path": "assets/images/gear-system/icons/icon_equipment4104_64.avif",
+  "label": "Travel God's Friend",
+  "mono": false
+ },
+ "Twin_Beans": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_006.avif",
+  "label": "Twin Beans",
+  "mono": false
+ },
+ "Undefeated_Glory": {
+  "path": "assets/images/gear-system/icons/icon_equipment4402_68.avif",
+  "label": "Undefeated Glory",
+  "mono": false
+ },
+ "UR_Exclusive_Gear_Guaranteed_Draw_Exchange_Ticket": {
+  "path": "assets/images/icons/icon_resource40007_129.avif",
+  "label": "UR Exclusive Gear Guaranteed Draw Exchange Ticket",
+  "mono": false
+ },
+ "UR_Grade": {
+  "path": "assets/images/gear-system/icons/UR_Grade.avif",
+  "label": "UR Grade",
+  "mono": false
+ },
+ "Venomous_Touch": {
+  "path": "assets/images/gear-system/icons/icon_equipment4504_88.avif",
+  "label": "Venomous Touch",
+  "mono": false
+ },
+ "Venus_Cacao": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_011.avif",
+  "label": "Venus Cacao",
+  "mono": false
+ },
+ "Virile_Mushroom": {
+  "path": "assets/images/territory/icons/icon_life_item_crop_004.avif",
+  "label": "Virile_Mushroom",
+  "mono": false
+ },
+ "Warmth_of_the_Brazier": {
+  "path": "assets/images/gear-system/icons/icon_equipment4501_85.avif",
+  "label": "Warmth of the Brazier",
+  "mono": false
+ },
+ "Water": {
+  "path": "assets/images/battle-system/icons/elementicon1_1.avif",
+  "label": "Water Property",
+  "mono": false
+ },
+ "Water_Magic_Crystal": {
+  "path": "assets/images/icons/icon_resource112_16.avif",
+  "label": "Water Magic Crystal",
+  "mono": false
+ },
+ "Weapon": {
+  "path": "assets/images/gear-system/icons/popupicon_equip1.avif",
+  "label": "Weapon",
+  "mono": true
+ },
+ "Wind": {
+  "path": "assets/images/battle-system/icons/elementicon3_3.avif",
+  "label": "Wind Property",
+  "mono": false
+ },
+ "Wind_Magic_Crystal": {
+  "path": "assets/images/icons/icon_resource113_17.avif",
+  "label": "Wind Magic Crystal",
+  "mono": false
+ },
+ "Wooden_Branch": {
+  "path": "assets/images/territory/icons/icon_life_item_consumption_006.avif",
+  "label": "Wooden Branch",
+  "mono": false
+ },
+ "Yellow_Slime": {
+  "path": "assets/images/icons/icon_resource9001_59.avif",
+  "label": "Yellow Slime",
+  "mono": false
+ },
+ "S": {
+  "path": "assets/images/gear-system/icons/S_score.avif",
+  "label": "S Gear Score",
+  "mono": false
+ },
+ "A": {
+  "path": "assets/images/gear-system/icons/A_score.avif",
+  "label": "A Gear Score",
+  "mono": false
+ },
+ "B": {
+  "path": "assets/images/gear-system/icons/B_score.avif",
+  "label": "B Gear Score",
+  "mono": false
+ },
+ "C": {
+  "path": "assets/images/gear-system/icons/C_score.avif",
+  "label": "C Gear Score",
+  "mono": false
+ },
+ "Third_Anniversary_S5_Costume_Draw_Ticket": {
+  "path": "assets/images/icons/icon_resource40029_413_5.avif",
+  "label": "3rd Anniversary ★5 Costume Draw Ticket",
+  "mono": false
+ },
+ "SR_Exclusive_Gear_Guaranteed_Draw_Exchange_Ticket": {
+  "path": "assets/images/icons/icon_resource40008_130.avif",
+  "label": "SR Exclusive Gear Guaranteed Draw Exchange Ticket",
+  "mono": false
+ },
+ "Virile_Gnocchi": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_003.avif",
+  "label": "Virile Gnocchi",
+  "mono": false
+ },
+ "Bulbous_Crepe": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_013.avif",
+  "label": "Bulbous Crepe",
+  "mono": false
+ },
+ "Creamy_Congee": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_004.avif",
+  "label": "Creamy Congee",
+  "mono": false
+ },
+ "Curvaceous_Fried_Rice": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_002.avif",
+  "label": "Curvaceous Fried Rice",
+  "mono": false
+ },
+ "Milky_Steak": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_006.avif",
+  "label": "Milky Steak",
+  "mono": false
+ },
+ "Venus_Pudding": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_009.avif",
+  "label": "Venus Pudding",
+  "mono": false
+ },
+ "Stamina_Pasta": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_001.avif",
+  "label": "Stamina Pasta",
+  "mono": false
+ },
+ "Hormone_Glass_Noodles": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_005.avif",
+  "label": "Hormone Glass Noodles",
+  "mono": false
+ },
+ "Lingerie_Cookie": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_012.avif",
+  "label": "Lingerie Cookie",
+  "mono": false
+ },
+ "Apple_Tea": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_010.avif",
+  "label": "Apple Tea",
+  "mono": false
+ },
+ "Nude_Salad": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_008.avif",
+  "label": "Nude Salad",
+  "mono": false
+ },
+ "Lustful_Tart": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_011.avif",
+  "label": "Lustful Tart",
+  "mono": false
+ },
+ "Libido_Soup": {
+  "path": "assets/images/territory/icons/icon_life_item_dish_007.avif",
+  "label": "Libido Soup",
+  "mono": false
+ },
+ "Soul_Token": {
+  "path": "assets/images/soul-wager/icons/icon_resource90087_395.avif",
+  "label": "Soul Token",
+  "mono": false
+ },
+ "Life_Count": {
+  "path": "assets/images/soul-wager/icons/icon_life_count.avif",
+  "label": "Life Count",
+  "mono": false
+ },
+ "Alea_Chip": {
+  "path": "assets/images/soul-wager/icons/icon_resource90088_396.avif",
+  "label": "Alea Chip",
+  "mono": false
+ },
+ "Cross": {
+  "path": "assets/images/soul-wager/icons/slot_icon_s_2.avif",
+  "label": "",
+  "mono": false
+ },
+ "Close_Range_Attack": {
+  "path": "assets/images/soul-wager/icons/icon_tag_012.avif",
+  "label": "Close-Range Attack",
+  "mono": false
+ },
+ "Defending": {
+  "path": "assets/images/soul-wager/icons/icon_tag_022.avif",
+  "label": "Defending",
+  "mono": false
+ },
+ "Support": {
+  "path": "assets/images/soul-wager/icons/icon_tag_015.avif",
+  "label": "Support",
+  "mono": false
+ },
+ "Heal": {
+  "path": "assets/images/soul-wager/icons/icon_tag_016.avif",
+  "label": "Heal",
+  "mono": false
+ },
+ "Curse": {
+  "path": "assets/images/soul-wager/icons/icon_tag_017.avif",
+  "label": "Curse",
+  "mono": false
+ },
+ "Long_Range_Attack": {
+  "path": "assets/images/soul-wager/icons/icon_tag_019.avif",
+  "label": "Long-Range Attack",
+  "mono": false
+ },
+ "Cleanse": {
+  "path": "assets/images/soul-wager/icons/icon_tag_020.avif",
+  "label": "Cleanse",
+  "mono": false
+ },
+ "Remove": {
+  "path": "assets/images/soul-wager/icons/icon_tag_021.avif",
+  "label": "Remove",
+  "mono": false
+ },
+ "Regeneration": {
+  "path": "assets/images/soul-wager/icons/icon_tag_001.avif",
+  "label": "Regeneration",
+  "mono": false
+ },
+ "Overheat": {
+  "path": "assets/images/soul-wager/icons/icon_tag_002.avif",
+  "label": "Overheat",
+  "mono": false
+ },
+ "Lifesteal": {
+  "path": "assets/images/soul-wager/icons/icon_tag_003.avif",
+  "label": "Lifesteal",
+  "mono": false
+ },
+ "Focus": {
+  "path": "assets/images/soul-wager/icons/icon_tag_004.avif",
+  "label": "Focus",
+  "mono": false
+ },
+ "SP": {
+  "path": "assets/images/soul-wager/icons/icon_tag_005.avif",
+  "label": "SP",
+  "mono": false
+ },
+ "Strength": {
+  "path": "assets/images/soul-wager/icons/icon_tag_006.avif",
+  "label": "Strength",
+  "mono": false
+ },
+ "Counter": {
+  "path": "assets/images/soul-wager/icons/icon_tag_007.avif",
+  "label": "Counter",
+  "mono": false
+ },
+ "Poison": {
+  "path": "assets/images/soul-wager/icons/icon_tag_008.avif",
+  "label": "Poison",
+  "mono": false
+ },
+ "Frost": {
+  "path": "assets/images/soul-wager/icons/icon_tag_009.avif",
+  "label": "Frost",
+  "mono": false
+ },
+ "DarknessSW": {
+  "path": "assets/images/soul-wager/icons/icon_tag_010.avif",
+  "label": "Darkness",
+  "mono": false
+ },
+ "Laceration": {
+  "path": "assets/images/soul-wager/icons/icon_tag_011.avif",
+  "label": "Laceration",
+  "mono": false
+ },
+ "Regeneration2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_011.avif",
+  "label": "Regeneration",
+  "mono": false
+ },
+ "Overheat2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_012.avif",
+  "label": "Overheat",
+  "mono": false
+ },
+ "Lifesteal2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_013.avif",
+  "label": "Lifesteal",
+  "mono": false
+ },
+ "Focus2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_014.avif",
+  "label": "Focus",
+  "mono": false
+ },
+ "SP2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_015.avif",
+  "label": "SP",
+  "mono": false
+ },
+ "Strength2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_016.avif",
+  "label": "Strength",
+  "mono": false
+ },
+ "Counter2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_017.avif",
+  "label": "Counter",
+  "mono": false
+ },
+ "Poison2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_018.avif",
+  "label": "Poison",
+  "mono": false
+ },
+ "Frost2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_019.avif",
+  "label": "Frost",
+  "mono": false
+ },
+ "Darkness2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_020.avif",
+  "label": "Darkness",
+  "mono": false
+ },
+ "Laceration2": {
+  "path": "assets/images/soul-wager/icons/icon_buff_021.avif",
+  "label": "Laceration",
+  "mono": false
+ },
+ "pl0": {
+  "path": "assets/images/icons/upgrades/upgrade_0.avif",
+  "label": "+0",
+  "mono": false
+ },
+ "pl1": {
+  "path": "assets/images/icons/upgrades/upgrade_1.avif",
+  "label": "+1",
+  "mono": false
+ },
+ "pl2": {
+  "path": "assets/images/icons/upgrades/upgrade_2.avif",
+  "label": "+2",
+  "mono": false
+ },
+ "pl3": {
+  "path": "assets/images/icons/upgrades/upgrade_3.avif",
+  "label": "+3",
+  "mono": false
+ },
+ "pl4": {
+  "path": "assets/images/icons/upgrades/upgrade_4.avif",
+  "label": "+4",
+  "mono": false
+ },
+ "pl5": {
+  "path": "assets/images/icons/upgrades/upgrade_5.avif",
+  "label": "+5",
+  "mono": false
+ }
+}

@@ -1,0 +1,8181 @@
+[
+ {
+  "id": "butterfly_dream_dalvi_special_skin",
+  "name": "Butterfly Dream Dalvi Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Bright Moon Dalvi Special Skin - Butterfly Dream",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-09-09"
+   }
+  ]
+ },
+ {
+  "id": "clumsy_wuff_tyr_special_skin",
+  "name": "Clumsy Wuff Tyr Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Innocent Bunny Tyr Special Skin — Clumsy Wuff",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-08",
+    "end": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "id": "crimson_lotus_sylvia_special_skin",
+  "name": "Crimson Lotus Sylvia Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "The Sword Queen Sylvia Special Skin - Crimson Lotus",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "lucky_bikini_nebris_special_skin",
+  "name": "Lucky Bikini Nebris Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Laid-back Lifeguard Nebris Special Skin - Lucky Bikini",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "role_reversal_ren_yamashiro_special_skin",
+  "name": "Role Reversal Ren Yamashiro Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Lord of the Cosmos Ren Yamashiro Special Skin — Role Reversal",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_date_tenka_izumo_special_skin",
+  "name": "Special Date Tenka Izumo Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Ame-no-Mitori Tenka Izumo Special Skin - Special Date",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_skin_rising_star_helena_package",
+  "name": "Special Skin 'Rising Star Helena' Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "B-Rank Idol Helena Special Skin-Rising Star",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-25",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "tender_dream_blade_special_skin",
+  "name": "Tender Dream Blade Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Young Lady Blade Special Skin - Tender Dream",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-27",
+    "end": "2026-09-23"
+   }
+  ]
+ },
+ {
+  "id": "true_liberation_michaela_special_skin",
+  "name": "True Liberation Michaela Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Beachside Justice Michaela Special Skin-True Liberation",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "mega_3rd_anniversary_master_package",
+  "name": "MEGA! 3rd Anniversary Master Package",
+  "price_usd": 7.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 3
+   },
+   {
+    "item": "gold",
+    "qty": 3000000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   },
+   {
+    "item": "deco_coin",
+    "qty": 3000
+   },
+   {
+    "item": "iv_gear_set_physical",
+    "qty": 1
+   },
+   {
+    "item": "iv_gear_set_magic",
+    "qty": 1
+   }
+  ],
+  "tags": [
+   "conditional"
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_special_x10_pass",
+  "name": "3rd Anniversary Special x10 PASS",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "mega_1000_day_anniversary_login_10x_pass",
+  "name": "MEGA! 1000-Day Anniversary Login 10x PASS",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "mega_2_5th_anniversary_login_x10_pass",
+  "name": "MEGA! 2.5th Anniversary Login x10 Pass",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_login_pass",
+  "name": "1000-Day Anniversary Login PASS",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "recommended_star5_costume_selective_ticket",
+    "qty": 3
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "midnight_costume_selective_pass",
+  "name": "Midnight Costume Selective Pass",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "recommended_star5_costume_selective_ticket",
+    "qty": 3
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-22",
+    "end": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_welcoming_login_pass_1",
+  "name": "Special Guest Welcoming Login PASS 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "recommended_star5_costume_selective_ticket",
+    "qty": 3
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "summer_festival_login_pass",
+  "name": "Summer Festival Login PASS",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "recommended_star5_costume_selective_ticket",
+    "qty": 3
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_special_shop_package_iii",
+  "name": "Moonrise Special Shop Package III",
+  "price_usd": 7.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 480
+   },
+   {
+    "item": "refining_powder",
+    "qty": 240000
+   },
+   {
+    "item": "iv_gear_set_magic",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "paid_dia_exchange_shop_full_clearage",
+  "name": "Paid Dia Exchange Shop (Full Clearage)",
+  "price_usd": 26.58,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "tear_of_goddess",
+    "qty": 4
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 68
+   },
+   {
+    "item": "gold",
+    "qty": 26000000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 720000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "demon_s_pride_special_refining_pass",
+  "name": "Demon's Pride Special Refining Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "refining_powder",
+    "qty": 1000000
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "gold",
+    "qty": 10000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-27",
+    "end": "2026-09-09"
+   }
+  ]
+ },
+ {
+  "id": "spook_tacular_night_special_refining_pass",
+  "name": "Spook-Tacular Night Special Refining Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "refining_powder",
+    "qty": 1000000
+   },
+   {
+    "item": "gold",
+    "qty": 10000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-08",
+    "end": "2026-10-21"
+   }
+  ]
+ },
+ {
+  "id": "costume_growth_support_package",
+  "name": "Costume Growth Support Package",
+  "price_usd": 16.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   },
+   {
+    "item": "potential_liberation_support_set",
+    "qty": 2
+   },
+   {
+    "item": "gold",
+    "qty": 1000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-15",
+    "end": "2026-01-28"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_eve_countdown_5x_pass",
+  "name": "1000 Day Eve Countdown 5x Pass",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 300
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "login_5x_refinement_support_pass",
+  "name": "Login 5x Refinement Support Pass",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 300
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "spook_tacular_night_everyday_selective_draw_ticket_package",
+  "name": "Spook-Tacular Night Everyday Selective Draw Ticket Package",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-08",
+    "end": "2026-10-21"
+   }
+  ]
+ },
+ {
+  "id": "summer_festival_daily_selective_draw_ticket_package",
+  "name": "Summer Festival Daily Selective Draw Ticket Package",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_refining_support_login_package",
+  "name": "Master Pack Refining Support Login Package",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 31
+   },
+   {
+    "item": "refining_powder",
+    "qty": 1000000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "miracle_refining_support_login_package",
+  "name": "Miracle Refining Support Login Package",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 31
+   },
+   {
+    "item": "refining_powder",
+    "qty": 1000000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-07",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_paid_dia_special_shop_package_5",
+  "name": "3rd Anniversary Paid Dia Special Shop Package 5*",
+  "price_usd": 13.84,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "refining_powder",
+    "qty": 500000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 3
+   },
+   {
+    "item": "gold",
+    "qty": 3000000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1920
+   },
+   {
+    "item": "awakening_elixir",
+    "qty": 200
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "full_moon_blessing_package",
+  "name": "Full Moon Blessing Package",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 2400
+   },
+   {
+    "item": "refining_powder",
+    "qty": 550000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_special_shop_package_ii",
+  "name": "Moonrise Special Shop Package II",
+  "price_usd": 7.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 1200
+   },
+   {
+    "item": "iv_gear_set_physical",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_special_season_pass",
+  "name": "3rd Anniversary Special Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "spark_of_rampage",
+    "qty": 180
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 2
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 900
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "special_season_pass",
+  "name": "Special Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "spark_of_rampage",
+    "qty": 180
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 900
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 2
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-27",
+    "end": "2026-09-23"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_cooked_rice_burst_pass",
+  "name": "3rd Anniversary Cooked Rice Burst Pass",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "cooked_rice",
+    "qty": 1800
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_paid_dia_special_shop_package_2",
+  "name": "3rd Anniversary Paid Dia Special Shop Package 2*",
+  "price_usd": 1.38,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "refining_powder",
+    "qty": 50000
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_paid_dia_special_shop_package_4",
+  "name": "3rd Anniversary Paid Dia Special Shop Package 4*",
+  "price_usd": 6.92,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "refining_powder",
+    "qty": 200000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 1000000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 960
+   },
+   {
+    "item": "essence_of_strength",
+    "qty": 100
+   },
+   {
+    "item": "essence_of_perseverance",
+    "qty": 100
+   },
+   {
+    "item": "essence_of_life",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_daily_draw_ticket",
+  "name": "1000-Day Anniversary Daily Draw Ticket",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 80
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_daily_draw_ticket_package",
+  "name": "3rd Anniversary Daily Draw Ticket Package",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 80
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": "one_last_move_daily_draw_ticket_package",
+  "name": "One Last Move Daily Draw Ticket Package",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 80
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-05",
+    "end": "2026-11-18"
+   }
+  ]
+ },
+ {
+  "id": "way_of_the_demon_daily_draw_ticket_package",
+  "name": "Way of the Demon Daily Draw Ticket Package",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 80
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-27",
+    "end": "2026-09-09"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_100_selective_draws_season_pass",
+  "name": "3rd Anniversary 100 Selective Draws Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 80
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-18",
+    "end": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": "summer_festival_selective_360_draw_package",
+  "name": "Summer Festival Selective 360-Draw Package",
+  "price_usd": 89.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 3600
+   },
+   {
+    "item": "torch",
+    "qty": 3600
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "selective_draw_season_pass",
+  "name": "Selective Draw Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_paid_dia_special_shop_package_3",
+  "name": "3rd Anniversary Paid Dia Special Shop Package 3*",
+  "price_usd": 3.46,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "refining_powder",
+    "qty": 100000
+   },
+   {
+    "item": "gold",
+    "qty": 500000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "lunar_new_year_package_1",
+  "name": "Lunar New Year Package 1",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "merry_christmas_package_1",
+  "name": "Merry Christmas Package 1",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 100
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "harvest_moon_package",
+  "name": "Harvest Moon Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "torch",
+    "qty": 1800
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "summer_festival_selective_120_draw_package",
+  "name": "Summer Festival Selective 120-Draw Package",
+  "price_usd": 32.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 1200
+   },
+   {
+    "item": "torch",
+    "qty": 1200
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_legendary_gear_package_1",
+  "name": "1000-Day Anniversary Legendary Gear Package 1",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "iv_gear_set_physical",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_legendary_gear_package_1-2",
+  "name": "1000-Day Anniversary Legendary Gear Package 1",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "iv_gear_set_magic",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "mega_veteran_special_dash_package_3",
+  "name": "MEGA! Veteran Special Dash Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "free_dia",
+    "qty": 7000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 9
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 2200
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "mega_veteran_special_dash_package_2",
+  "name": "MEGA! Veteran Special Dash Package 2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 40
+   },
+   {
+    "item": "free_dia",
+    "qty": 4500
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 6
+   },
+   {
+    "item": "refining_powder",
+    "qty": 180000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1250
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 90
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "mega_veteran_special_dash_package_1",
+  "name": "MEGA! Veteran Special Dash Package 1",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 3
+   },
+   {
+    "item": "refining_powder",
+    "qty": 100000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "season_pass",
+  "name": "Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 49
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "special_season_pass-2",
+  "name": "Special Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 49
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   }
+  ],
+  "tags": [
+   "recurring"
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   },
+   {
+    "start": "2026-05-07",
+    "end": "2026-06-03"
+   },
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-29"
+   },
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   },
+   {
+    "start": "2026-10-08",
+    "end": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "id": "valentine_s_day_special_season_pass",
+  "name": "Valentine's Day Special Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 49
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "2026_new_year_s_welcome_package_2",
+  "name": "2026 New Year's Welcome Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 26
+   },
+   {
+    "item": "free_dia",
+    "qty": 2026
+   },
+   {
+    "item": "paid_dia",
+    "qty": 2026
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-01",
+    "end": "2026-01-07"
+   }
+  ]
+ },
+ {
+  "id": "attendance_reward_double_package",
+  "name": "Attendance Reward Double package",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "engraving_scroll",
+    "qty": 250
+   },
+   {
+    "item": "essence_of_strength",
+    "qty": 100
+   },
+   {
+    "item": "essence_of_perseverance",
+    "qty": 100
+   },
+   {
+    "item": "essence_of_life",
+    "qty": 100
+   },
+   {
+    "item": "awakening_elixir",
+    "qty": 200
+   },
+   {
+    "item": "gold",
+    "qty": 4000000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 3
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "trick_or_gold_login_pass",
+  "name": "Trick or Gold Login Pass",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "gold",
+    "qty": 30900000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-22",
+    "end": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_deluxe_package",
+  "name": "1000-Day Anniversary Deluxe Package",
+  "price_usd": 16.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 500000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "halloween_deluxe_package",
+  "name": "Halloween Deluxe Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 500000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-22",
+    "end": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "id": "valentine_s_day_deluxe_package",
+  "name": "Valentine's Day Deluxe Package",
+  "price_usd": 16.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 500000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_deluxe_package",
+  "name": "Master Pack Deluxe Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 90000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "black_friday_sale_package_3",
+  "name": "Black Friday Sale Package.3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 540
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "2_5th_anniversary_daily_refining_login_package",
+  "name": "2.5th Anniversary Daily Refining Login Package",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 240000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-15",
+    "end": "2026-01-28"
+   }
+  ]
+ },
+ {
+  "id": "summer_festival_special_season_pass",
+  "name": "Summer Festival Special Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "ability_pill",
+    "qty": 1000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 900
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_countdown_attendance_package",
+  "name": "2.5th Anniversary Countdown Attendance Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 35
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "gold",
+    "qty": 400000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 200
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 480
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "1000_days_special_season_pass",
+  "name": "1000 Days Special Season PASS",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "ability_pill",
+    "qty": 2000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 20000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "11_11_package",
+  "name": "11.11 Package",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-05",
+    "end": "2026-11-18"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_special_pass_2",
+  "name": "2.5th Anniversary Special Pass 2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "ability_pill",
+    "qty": 1000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 18000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-15",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "luxury_special_season_pass_2_5_anniversary",
+  "name": "Luxury Special Season Pass (2.5 Anniversary)",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 1
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "ability_pill",
+    "qty": 1000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 18000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "black_friday_sale_package_2",
+  "name": "Black Friday Sale Package.2",
+  "price_usd": 20.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 250
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "black_friday_special_package",
+  "name": "Black Friday Special Package",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "venomous_touch_craft_material_chest",
+    "qty": 5
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "1000_day_eve_selective_draw_ticket_relay_package_3",
+  "name": "1000 Day Eve Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_selective_draw_ticket_relay_package_3",
+  "name": "1000-Day Anniversary Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_eve_selective_draw_ticket_relay_package_3",
+  "name": "3rd Anniversary Eve Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_selective_draw_ticket_relay_package_3",
+  "name": "Master Pack Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_selective_draw_ticket_relay_package_3",
+  "name": "Moonrise Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_selective_draw_ticket_relay_package_3",
+  "name": "Special Guest Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "tale_of_the_dragon_s_heart_selective_draw_ticket_relay_package_3",
+  "name": "Tale of the Dragon's Heart Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_eve_selective_draw_ticket_relay_package_2",
+  "name": "1000 Day Eve Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_selective_draw_ticket_relay_package_2",
+  "name": "1000-Day Anniversary Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_eve_selective_draw_ticket_relay_package_2",
+  "name": "3rd Anniversary Eve Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_selective_draw_ticket_relay_package_2",
+  "name": "Master Pack Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_selective_draw_ticket_relay_package_2",
+  "name": "Moonrise Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_selective_draw_ticket_relay_package_2",
+  "name": "Special Guest Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "tale_of_the_dragon_s_heart_selective_draw_ticket_relay_package_2",
+  "name": "Tale of the Dragon's Heart Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "valentine_s_day_daily_gold_login_package",
+  "name": "Valentine's Day Daily Gold Login Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 24
+   },
+   {
+    "item": "gold",
+    "qty": 5100000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 120000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_eve_selective_draw_ticket_relay_package_1",
+  "name": "1000 Day Eve Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_selective_draw_ticket_relay_package_1",
+  "name": "1000-Day Anniversary Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_eve_selective_draw_ticket_relay_package_1",
+  "name": "3rd Anniversary Eve Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_selective_draw_ticket_relay_package_1",
+  "name": "Master Pack Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_selective_draw_ticket_relay_package_1",
+  "name": "Moonrise Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_selective_draw_ticket_relay_package_1",
+  "name": "Special Guest Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "tale_of_the_dragon_s_heart_selective_draw_ticket_relay_package_1",
+  "name": "Tale of the Dragon's Heart Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_daily_1000_dia_pass",
+  "name": "1000-Day Anniversary Daily 1000 Dia PASS",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 8000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "halloween_daily_dia_pass",
+  "name": "Halloween Daily Dia Pass",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 8000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-08",
+    "end": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "id": "2025_year_end_thank_you_package_1",
+  "name": "2025 Year-End Thank You Package 1",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "torch",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-25",
+    "end": "2026-01-01"
+   }
+  ]
+ },
+ {
+  "id": "2026_new_year_s_welcome_package_1",
+  "name": "2026 New Year's Welcome Package 1",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-01",
+    "end": "2026-01-07"
+   }
+  ]
+ },
+ {
+  "id": "lunar_new_year_package_2",
+  "name": "Lunar New Year Package 2",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "torch",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_selective_draw_ticket_relay_package_2",
+  "name": "2.5th Anniversary Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "fireworks_surprise_package",
+  "name": "Fireworks Surprise Package",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 60
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-12"
+   }
+  ]
+ },
+ {
+  "id": "special_magic_package",
+  "name": "Special Magic Package",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 60
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_special_shop_package_3",
+  "name": "2.5th Anniversary Special Shop Package 3",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "awakening_elixir",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_welcome_shop_package_iii",
+  "name": "Special Guest Welcome Shop Package III",
+  "price_usd": 7.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "awakening_elixir",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_special_shop_package_1",
+  "name": "2.5th Anniversary Special Shop Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_special_shop_package_i",
+  "name": "Moonrise Special Shop Package I",
+  "price_usd": 7.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_welcome_shop_package_i",
+  "name": "Special Guest Welcome Shop Package I",
+  "price_usd": 7.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_awakening_support_login_package",
+  "name": "2.5th Anniversary Awakening Support Login Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 25
+   },
+   {
+    "item": "free_dia",
+    "qty": 1600
+   },
+   {
+    "item": "awakening_elixir",
+    "qty": 400
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_eve_draw_ticket_package_1",
+  "name": "1000 Day Eve Draw Ticket Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_draw_ticket_relay_package_1",
+  "name": "1000-day Anniversary Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_eve_draw_ticket_relay_package_1",
+  "name": "3rd Anniversary Eve Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_draw_ticket_relay_package_1",
+  "name": "Master Pack Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_draw_ticket_relay_package_1",
+  "name": "Moonrise Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_draw_ticket_relay_package_1",
+  "name": "Special Guest Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "tale_of_the_dragon_s_heart_draw_ticket_relay_package_1",
+  "name": "Tale of the Dragon's Heart Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_eve_draw_ticket_package_2",
+  "name": "1000 Day Eve Draw Ticket Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_draw_ticket_relay_package_2",
+  "name": "1000-day Anniversary Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_eve_draw_ticket_relay_package_2",
+  "name": "3rd Anniversary Eve Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_draw_ticket_relay_package_2",
+  "name": "Moonrise Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_draw_ticket_relay_package_2",
+  "name": "Special Guest Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "tale_of_the_dragon_s_heart_draw_ticket_relay_package_2",
+  "name": "Tale of the Dragon's Heart Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "onsen_festival_selective_draw_ticket_relay_package_2",
+  "name": "Onsen Festival Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 130
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "black_friday_sale_package_1",
+  "name": "Black Friday Sale Package.1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 60
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 100
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "step_up_support_package",
+  "name": "Step Up Support Package",
+  "price_usd": 25.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "paid_dia",
+    "qty": 3000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 600
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06",
+    "limit": 4
+   },
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   },
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-29",
+    "limit": 1
+   },
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07",
+    "limit": 2
+   },
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-02",
+    "limit": 1
+   }
+  ]
+ },
+ {
+  "id": "step_up_support_package_1",
+  "name": "Step-up Support Package 1",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "paid_dia",
+    "qty": 3000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 600
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "step_up_support_package_2",
+  "name": "Step-up Support Package 2",
+  "price_usd": 25.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "paid_dia",
+    "qty": 3000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 600
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "step_up_support_package_3",
+  "name": "Step-up Support Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "paid_dia",
+    "qty": 3000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 600
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-15",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "step_up_support_package_4",
+  "name": "Step-up Support Package 4",
+  "price_usd": 25.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "paid_dia",
+    "qty": 3000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 600
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_eve_draw_ticket_package_3",
+  "name": "1000 Day Eve Draw Ticket Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_draw_ticket_relay_package_3",
+  "name": "1000-day Anniversary Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_eve_draw_ticket_relay_package_3",
+  "name": "3rd Anniversary Eve Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_draw_ticket_relay_package_3",
+  "name": "Master Pack Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_draw_ticket_relay_package_3",
+  "name": "Moonrise Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-23",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_draw_ticket_relay_package_3",
+  "name": "Special Guest Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "tale_of_the_dragon_s_heart_draw_ticket_relay_package_3",
+  "name": "Tale of the Dragon's Heart Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "3rd_anniversary_lucky_draw_package_3rd_anniversary_lucky_draw_full_clearage",
+  "name": "3rd Anniversary Lucky Draw Package + 3rd Anniversary Lucky Draw (Full Clearage)",
+  "price_usd": 39.95,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 2500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "torch",
+    "qty": 300
+   },
+   {
+    "item": "3rd_anniversary_costume_selective_ticket",
+    "qty": 1
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 41
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-18",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "farewell_summer_lucky_draw_package_farewell_summer_lucky_draw_full_clearance",
+  "name": "Farewell Summer! Lucky Draw Package + Farewell Summer! Lucky Draw (full clearance)",
+  "price_usd": 39.95,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 41
+   },
+   {
+    "item": "free_dia",
+    "qty": 2500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "torch",
+    "qty": 300
+   },
+   {
+    "item": "costume_select_ticket",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-08-13",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "happy_halloween_lucky_draw_package",
+  "name": "Happy Halloween! Lucky Draw Package",
+  "price_usd": 39.95,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 41
+   },
+   {
+    "item": "free_dia",
+    "qty": 2500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "torch",
+    "qty": 300
+   },
+   {
+    "item": "costume_select_ticket",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-10-22",
+    "end": "2026-11-04"
+   }
+  ]
+ },
+ {
+  "id": "master_pack_draw_ticket_relay_package_2",
+  "name": "Master Pack Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_selective_draw_ticket_relay_package_3",
+  "name": "2.5th Anniversary Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "exclusive_gear_12pick_selective_draw_release_celebration_package",
+  "name": "Exclusive Gear 12pick Selective Draw Release Celebration Package",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 240
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "2_5th_anniversary_special_shop_package_2",
+  "name": "2.5th Anniversary Special Shop Package 2",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "ur_legendary_iv_communal_gear_0_random_box",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_welcome_shop_package_ii",
+  "name": "Special Guest Welcome Shop Package II",
+  "price_usd": 7.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "ur_legendary_iv_communal_gear_0_random_box",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "luxury_furniture_pass",
+  "name": "Luxury Furniture Pass",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "school_track_and_field_club_set",
+    "qty": 9
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 25
+   },
+   {
+    "item": "refining_powder",
+    "qty": 40000
+   },
+   {
+    "item": "deco_coin",
+    "qty": 200
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "refining_support_package",
+  "name": "Refining Support Package",
+  "price_usd": 25.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "free_dia",
+    "qty": 2500
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-15",
+    "end": "2026-01-28"
+   }
+  ]
+ },
+ {
+  "id": "onsen_festival_selective_draw_ticket_relay_package_3",
+  "name": "Onsen Festival Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 40
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 200
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "merry_christmas_package_2",
+  "name": "Merry Christmas Package 2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "2025_year_end_thank_you_package_2",
+  "name": "2025 Year-End Thank You Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 25
+   },
+   {
+    "item": "free_dia",
+    "qty": 2025
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-25",
+    "end": "2026-01-01"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_draw_ticket_relay_package_1",
+  "name": "2.5th Anniversary Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 9000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "onsen_festival_relay_package_1",
+  "name": "Onsen Festival Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 9000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_draw_ticket_relay_package_2",
+  "name": "2.5th Anniversary Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 18000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "onsen_festival_relay_package_2",
+  "name": "Onsen Festival Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 18000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_selective_draw_ticket_relay_package_1",
+  "name": "2.5th Anniversary Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 15
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 60
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_draw_ticket_relay_package_3",
+  "name": "2.5th Anniversary Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 2400
+   },
+   {
+    "item": "refining_powder",
+    "qty": 27000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "onsen_festival_relay_package_3",
+  "name": "Onsen Festival Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 2400
+   },
+   {
+    "item": "refining_powder",
+    "qty": 27000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "selective_draw_exclusive_package_3",
+  "name": "Selective Draw Exclusive Package 3",
+  "price_usd": 67.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 120
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   }
+  ],
+  "tags": [
+   "recurring"
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "selective_draw_ticket_package_3",
+  "name": "Selective Draw Ticket Package 3",
+  "price_usd": 67.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 120
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   }
+  ],
+  "tags": [
+   "recurring"
+  ],
+  "windows": [],
+  "availability": {
+   "type": "windows",
+   "repeat": {
+    "anchor": "2026-06-18",
+    "every_days": 14,
+    "length_days": 14
+   }
+  }
+ },
+ {
+  "id": "1000_day_anniversary_premium_package_3",
+  "name": "1000-Day Anniversary Premium Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 140
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 480
+   },
+   {
+    "item": "torch",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_premium_package_iii",
+  "name": "2.5th Anniversary Premium Package III",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 140
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 480
+   },
+   {
+    "item": "torch",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-15",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_premium_package_i",
+  "name": "Moonrise Premium Package I",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 140
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 480
+   },
+   {
+    "item": "torch",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "premium_package_iii",
+  "name": "Premium Package III",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 140
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 480
+   },
+   {
+    "item": "torch",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_premium_package_iii",
+  "name": "Special Guest Premium Package III",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 140
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 480
+   },
+   {
+    "item": "torch",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_premium_package_1",
+  "name": "1000-Day Anniversary Premium Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_premium_package_i",
+  "name": "2.5th Anniversary Premium Package I",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-15",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_premium_package_i-2",
+  "name": "Moonrise Premium Package I",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "premium_package_i",
+  "name": "Premium Package I",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_premium_package_i",
+  "name": "Special Guest Premium Package I",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "selective_draw_exclusive_package_2",
+  "name": "Selective Draw Exclusive Package 2",
+  "price_usd": 32.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 50
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "tags": [
+   "recurring"
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "selective_draw_ticket_package_2",
+  "name": "Selective Draw Ticket Package 2",
+  "price_usd": 32.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 50
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "tags": [
+   "recurring"
+  ],
+  "windows": [],
+  "availability": {
+   "type": "windows",
+   "repeat": {
+    "anchor": "2026-06-18",
+    "every_days": 14,
+    "length_days": 14
+   }
+  }
+ },
+ {
+  "id": "1000_day_anniversary_premium_package_2",
+  "name": "1000-Day Anniversary Premium Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_premium_package_ii",
+  "name": "2.5th Anniversary Premium Package II",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-15",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "moonrise_premium_package_ii",
+  "name": "Moonrise Premium Package II",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-09-10",
+    "end": "2026-10-07"
+   }
+  ]
+ },
+ {
+  "id": "premium_package_ii",
+  "name": "Premium Package II",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_premium_package_ii",
+  "name": "Special Guest Premium Package II",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "onsen_festival_selective_draw_ticket_relay_package_1",
+  "name": "Onsen Festival Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 15
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 10
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 60
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "hot_summer_dream_justia_prestige_skin_lucky_draw_hot_summer_dream_justia_lucky_draw_package_full_clearage",
+  "name": "Hot Summer Dream Justia Prestige Skin Lucky Draw + Hot Summer Dream Justia Lucky Draw Package (Full Clearage)",
+  "price_usd": 55.93,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 420
+   },
+   {
+    "item": "torch",
+    "qty": 420
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 35
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 35
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "selective_draw_exclusive_package_1",
+  "name": "Selective Draw Exclusive Package 1",
+  "price_usd": 14.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 60
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   }
+  ],
+  "tags": [
+   "recurring"
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   }
+  ]
+ },
+ {
+  "id": "selective_draw_ticket_package_1",
+  "name": "Selective Draw Ticket Package 1",
+  "price_usd": 14.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 60
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   }
+  ],
+  "tags": [
+   "recurring"
+  ],
+  "windows": [],
+  "availability": {
+   "type": "windows",
+   "repeat": {
+    "anchor": "2026-06-18",
+    "every_days": 14,
+    "length_days": 14
+   }
+  }
+ },
+ {
+  "id": "deliberate_ace_scheherazade_prestige_skin_lucky_draw_package_deliberate_ace_scheherazade_prestige_skin_lucky_draw_full_clearage",
+  "name": "Deliberate Ace Scheherazade Prestige Skin Lucky Draw Package + Deliberate Ace Scheherazade Prestige Skin Lucky Draw (Full Clearage)",
+  "price_usd": 55.93,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 420
+   },
+   {
+    "item": "torch",
+    "qty": 420
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 63
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-04",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "forever_mascot_yuri_prestige_skin_lucky_draw_package_forever_mascot_yuri_prestige_skin_lucky_draw_full_clearage",
+  "name": "Forever Mascot Yuri Prestige Skin Lucky Draw Package + Forever Mascot Yuri Prestige Skin Lucky Draw (Full Clearage)",
+  "price_usd": 55.93,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 420
+   },
+   {
+    "item": "torch",
+    "qty": 420
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 63
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-30",
+    "end": "2026-08-26"
+   }
+  ]
+ },
+ {
+  "id": "milky_bikini_teresse_prestige_skin_lucky_draw_package_milky_bikini_teresse_prestige_skin_lucky_draw_full_clearage",
+  "name": "Milky Bikini Teresse Prestige Skin Lucky Draw Package + Milky Bikini Teresse Prestige Skin Lucky Draw (Full Clearage)",
+  "price_usd": 55.93,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 420
+   },
+   {
+    "item": "torch",
+    "qty": 420
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 63
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "stranger_bunny_zenith_prestige_skin_lucky_draw_full_clear",
+  "name": "Stranger Bunny Zenith Prestige Skin Lucky Draw (Full Clear)",
+  "price_usd": 55.93,
+  "purchase_limit": null,
+  "contents": [
+   {
+    "label": "Stranger Bunny Zenith Prestige Skin",
+    "cosmetic": true
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 63
+   },
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 420
+   },
+   {
+    "item": "torch",
+    "qty": 420
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-12",
+    "end": "2026-04-08"
+   },
+   {
+    "start": "2026-12-03",
+    "end": "2026-12-30"    
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_3",
+  "name": "Dark Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 720
+   },
+   {
+    "item": "gold",
+    "qty": 1000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-07",
+    "end": "2026-05-20"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_3",
+  "name": "Light Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "gold",
+    "qty": 1000000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 720
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "wind_property_pickup_package_3",
+  "name": "Wind Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 720
+   },
+   {
+    "item": "gold",
+    "qty": 1000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   },
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "2_5th_anniversary_lucky_draw_package_2_5th_anniversary_bittersweet_bunny_darian_lucky_draw_package_full_clearage",
+  "name": "2.5th Anniversary! Lucky Draw Package + 2.5th Anniversary! Bittersweet Bunny Darian Lucky Draw Package (Full Clearage)",
+  "price_usd": 39.95,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 2500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "torch",
+    "qty": 300
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 41
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-16",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "2026_new_year_lucky_draw_package_full_clearance",
+  "name": "2026 New Year Lucky Draw Package (Full Clearance)",
+  "price_usd": 39.95,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 2500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "torch",
+    "qty": 300
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 41
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_3-2",
+  "name": "Dark Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 80
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "fire_property_pickup_package_2",
+  "name": "Fire Property Pickup Package 2",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 80
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_3-2",
+  "name": "Light Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 80
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_3",
+  "name": "Water Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 80
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_2",
+  "name": "Light Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "gold",
+    "qty": 400000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "wind_property_pickup_package_2",
+  "name": "Wind Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "gold",
+    "qty": 400000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   },
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_3-3",
+  "name": "Light Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "gold",
+    "qty": 1000000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 540
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-18",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_3-2",
+  "name": "Water Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "gold",
+    "qty": 1000000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 540
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   },
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_3-3",
+  "name": "Dark Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 540
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_3-3",
+  "name": "Water Property Pickup Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 540
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_2",
+  "name": "Dark Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 40
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "fire_property_pickup_package_2-2",
+  "name": "Fire Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 40
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_2-2",
+  "name": "Light Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 40
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_2",
+  "name": "Water Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 40
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "1000_day_anniversary_gold_login_pass",
+  "name": "1000-Day Anniversary Gold Login PASS",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "gold",
+    "qty": 12300000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   }
+  ]
+ },
+ {
+  "id": "special_guest_welcoming_gold_login_pass_2",
+  "name": "Special Guest Welcoming Gold Login PASS 2",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "gold",
+    "qty": 12300000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-04-09",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_2-3",
+  "name": "Light Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "gold",
+    "qty": 400000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 250
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-18",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_2-2",
+  "name": "Water Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "gold",
+    "qty": 400000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 200
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   },
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_2-2",
+  "name": "Dark Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 250
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_2-3",
+  "name": "Water Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 200
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_2-3",
+  "name": "Dark Property Pickup Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 40
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "gold",
+    "qty": 400000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-07",
+    "end": "2026-05-20"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_1",
+  "name": "Dark Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-07",
+    "end": "2026-05-20"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_1",
+  "name": "Light Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "wind_property_pickup_package_1",
+  "name": "Wind Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-12",
+    "end": "2026-02-25"
+   },
+   {
+    "start": "2026-07-16",
+    "end": "2026-07-29"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_1-2",
+  "name": "Dark Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   }
+  ],
+  "windows": [],
+  "dateUnknown": true
+ },
+ {
+  "id": "fire_property_pickup_package_1",
+  "name": "Fire Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-07-02",
+    "end": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_1-2",
+  "name": "Light Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-02-26",
+    "end": "2026-03-11"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_1",
+  "name": "Water Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-05-21",
+    "end": "2026-06-03"
+   }
+  ]
+ },
+ {
+  "id": "dark_property_pickup_package_1-3",
+  "name": "Dark Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-01-29",
+    "end": "2026-02-11"
+   }
+  ]
+ },
+ {
+  "id": "light_property_pickup_package_1-3",
+  "name": "Light Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-06-18",
+    "end": "2026-07-01"
+   }
+  ]
+ },
+ {
+  "id": "water_property_pickup_package_1-2",
+  "name": "Water Property Pickup Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "gold",
+    "qty": 200000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 100
+   }
+  ],
+  "windows": [
+   {
+    "start": "2025-12-30",
+    "end": "2026-01-14"
+   },
+   {
+    "start": "2026-03-26",
+    "end": "2026-04-08"
+   },
+   {
+    "start": "2026-04-23",
+    "end": "2026-05-06"
+   }
+  ]
+ },
+ {
+  "id": "sweet_temptation_liatris_special_skin",
+  "name": "Sweet Temptation Liatris Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Maid Name R Liatris Special Skin - Sweet Temptation",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-05",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "mega_sale_first_time_countdown_package",
+  "name": "Mega SALE!!! First Time Countdown Package!",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "recommended_star5_costume_selective_ticket",
+    "qty": 5
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "level_growth_support_set",
+    "qty": 5
+   },
+   {
+    "item": "potential_liberation_support_set",
+    "qty": 5
+   },
+   {
+    "item": "ur_physical_iii_set",
+    "qty": 1
+   },
+   {
+    "item": "ur_magic_iii_set",
+    "qty": 1
+   }
+  ],
+  "tags": [
+   "conditional"
+  ],
+  "windows": [],
+  "availability": {
+   "type": "account_age",
+   "days": 3
+  }
+ },
+ {
+  "id": "3_5th_anniversary_eve_360_selective_draw_ticket_package",
+  "name": "3.5th Anniversary Eve 360 Selective Draw Ticket Package",
+  "price_usd": 89.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 3600
+   },
+   {
+    "item": "torch",
+    "qty": 3600
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_eve_120_selective_draw_ticket_package",
+  "name": "3.5th Anniversary Eve 120 Selective Draw Ticket Package",
+  "price_usd": 32.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 1200
+   },
+   {
+    "item": "torch",
+    "qty": 1200
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-16"
+   }
+  ]
+ },
+ {
+  "id": "one_last_move_special_season_pass",
+  "name": "One Last Move Special Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 900
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 2
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   },
+   {
+    "item": "ability_pill",
+    "qty": 1000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-05",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_eve_selective_draw_ticket_relay_package_3",
+  "name": "3.5th Anniversary Eve Selective Draw Ticket Relay Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "torch",
+    "qty": 360
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 360
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_eve_selective_draw_ticket_relay_package_2",
+  "name": "3.5th Anniversary Eve Selective Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_eve_selective_draw_ticket_relay_package_1",
+  "name": "3.5th Anniversary Eve Selective Draw Ticket Relay Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_eve_draw_ticket_relay_package_1",
+  "name": "3.5th Anniversary Eve Draw Ticket Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 50
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 720
+   },
+   {
+    "item": "refining_powder",
+    "qty": 30000
+   },
+   {
+    "item": "free_dia",
+    "qty": 750
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_eve_draw_ticket_relay_package_2",
+  "name": "3.5th Anniversary Eve Draw Ticket Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1440
+   },
+   {
+    "item": "refining_powder",
+    "qty": 60000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_eve_draw_ticket_relay_package_3",
+  "name": "3.5th Anniversary Eve Draw Ticket Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3600
+   },
+   {
+    "item": "refining_powder",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-19",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "one_last_move_premium_package_3",
+  "name": "One Last Move Premium Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 140
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 480
+   },
+   {
+    "item": "torch",
+    "qty": 480
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-05",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "one_last_move_premium_package_1",
+  "name": "One Last Move Premium Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 1500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-05",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "one_last_move_premium_package_2",
+  "name": "One Last Move Premium Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 5,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 240
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-11-05",
+    "end": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "id": "renew_special_dash_package_2",
+  "name": "Renew Special Dash Package.2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 35
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 70
+   },
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 2
+   },
+   {
+    "item": "level_growth_support_set",
+    "qty": 2
+   },
+   {
+    "item": "potential_liberation_support_set",
+    "qty": 2
+   },
+   {
+    "item": "awakening_support_set",
+    "qty": 2
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 6
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "renew_special_dash_package_3",
+  "name": "Renew Special Dash Package.3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 60
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 120
+   },
+   {
+    "item": "free_dia",
+    "qty": 6000
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 3
+   },
+   {
+    "item": "level_growth_support_set",
+    "qty": 3
+   },
+   {
+    "item": "potential_liberation_support_set",
+    "qty": 3
+   },
+   {
+    "item": "awakening_support_set",
+    "qty": 3
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 9
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "renew_special_dash_package_1",
+  "name": "Renew Special Dash Package.1",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 40
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 1
+   },
+   {
+    "item": "level_growth_support_set",
+    "qty": 1
+   },
+   {
+    "item": "potential_liberation_support_set",
+    "qty": 1
+   },
+   {
+    "item": "awakening_support_set",
+    "qty": 1
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 3
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "monthly_diamond_package_2",
+  "name": "Monthly Diamond Package 2",
+  "price_usd": 7.99,
+  "purchase_limit": {
+   "count": 1,
+   "per": "month"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 3750
+   },
+   {
+    "item": "paid_dia",
+    "qty": 1250
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "monthly_diamond_package_1",
+  "name": "Monthly Diamond Package 1",
+  "price_usd": 4.29,
+  "purchase_limit": {
+   "count": 1,
+   "per": "month"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 1800
+   },
+   {
+    "item": "paid_dia",
+    "qty": 700
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "weekly_relay",
+  "name": "Weekly Relay",
+  "price_usd": 9.99,
+  "purchase_limit": {
+   "count": 1,
+   "per": "week"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 15
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "paid_dia_1",
+  "name": "Paid Dia 1",
+  "price_usd": 89.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "paid_dia",
+    "qty": 13000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_hard_clear_package_1",
+  "name": "Story Pack (Hard) Clear Package 1",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_hard_clear_package_2",
+  "name": "Story Pack (Hard) Clear Package 2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_hard_clear_package_3",
+  "name": "Story Pack (Hard) Clear Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_hard_clear_package_4",
+  "name": "Story Pack (Hard) Clear Package 4",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_normal_clear_package_1",
+  "name": "Story Pack (Normal) Clear Package 1",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_normal_clear_package_2",
+  "name": "Story Pack (Normal) Clear Package 2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_normal_clear_package_3",
+  "name": "Story Pack (Normal) Clear Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_normal_clear_package_4",
+  "name": "Story Pack (Normal) Clear Package 4",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_very_hard_clear_package_1",
+  "name": "Story Pack (Very Hard) Clear Package 1",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_very_hard_clear_package_2",
+  "name": "Story Pack (Very Hard) Clear Package 2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_very_hard_clear_package_3",
+  "name": "Story Pack (Very Hard) Clear Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "story_pack_very_hard_clear_package_4",
+  "name": "Story Pack (Very Hard) Clear Package 4",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "tower_of_desire_clear_package_1",
+  "name": "Tower of Desire Clear Package 1",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "tower_of_desire_clear_package_2",
+  "name": "Tower of Desire Clear Package 2",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "tower_of_desire_clear_package_3",
+  "name": "Tower of Desire Clear Package 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "tower_of_desire_clear_package_4",
+  "name": "Tower of Desire Clear Package 4",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "paid_dia_2",
+  "name": "Paid Dia 2",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "paid_dia",
+    "qty": 6000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "paid_dia_3",
+  "name": "Paid Dia 3",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "paid_dia",
+    "qty": 3600
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "paid_dia_4",
+  "name": "Paid Dia 4",
+  "price_usd": 14.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "paid_dia",
+    "qty": 2000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "weekly_draw_ticket_package_3",
+  "name": "Weekly Draw Ticket Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": {
+   "count": 3,
+   "per": "week"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "free_dia",
+    "qty": 6500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 720
+   },
+   {
+    "item": "gold",
+    "qty": 2000000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 540
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 80
+   },
+   {
+    "item": "torch",
+    "qty": 240
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "paid_dia_5",
+  "name": "Paid Dia 5",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "paid_dia",
+    "qty": 1000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "weekly_draw_ticket_package_2",
+  "name": "Weekly Draw Ticket Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": {
+   "count": 3,
+   "per": "week"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "free_dia",
+    "qty": 3000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "gold",
+    "qty": 800000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 250
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 40
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "paid_dia_6",
+  "name": "Paid Dia 6",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "paid_dia",
+    "qty": 500
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "paid_dia_7",
+  "name": "Paid Dia 7",
+  "price_usd": 1.79,
+  "purchase_limit": 1,
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "paid_dia",
+    "qty": 200
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "weekly_draw_ticket_package_1",
+  "name": "Weekly Draw Ticket Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": {
+   "count": 3,
+   "per": "week"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "gold",
+    "qty": 400000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 100
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 20
+   },
+   {
+    "item": "torch",
+    "qty": 60
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "daily_package",
+  "name": "Daily Package",
+  "price_usd": 0.99,
+  "purchase_limit": {
+   "count": 1,
+   "per": "day"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 1
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 20
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "pick_up_10",
+  "name": "PICK UP 10",
+  "price_usd": 7.99,
+  "purchase_limit": {
+   "count": 1,
+   "per": "week"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "gold",
+    "qty": 50000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "pick_up_50",
+  "name": "PICK UP 50",
+  "price_usd": 42.99,
+  "purchase_limit": {
+   "count": 2,
+   "per": "month"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "gold",
+    "qty": 250000
+   },
+   {
+    "item": "free_dia",
+    "qty": 4000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "pick_up_30",
+  "name": "PICK UP 30",
+  "price_usd": 25.99,
+  "purchase_limit": {
+   "count": 2,
+   "per": "month"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "gold",
+    "qty": 150000
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "pick_up_100",
+  "name": "PICK UP 100",
+  "price_usd": 89.99,
+  "purchase_limit": {
+   "count": 2,
+   "per": "month"
+  },
+  "availability": {
+   "type": "permanent"
+  },
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 50
+   },
+   {
+    "item": "gold",
+    "qty": 600000
+   },
+   {
+    "item": "free_dia",
+    "qty": 10000
+   }
+  ],
+  "windows": []
+ },
+ {
+  "id": "3_5th_anniversary_mega_burst_package",
+  "name": "3.5th Anniversary MEGA BURST Package",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "spark_of_rampage",
+    "qty": 180
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 3
+   },
+   {
+    "item": "awakening_support_set",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+    "id": "3_5th_anniversary_membership_package",
+    "name": "3.5th Anniversary Membership Package",
+    "price_usd": 25.99,
+    "purchase_limit": 1,
+    "group": "membership-3-5",
+    "note": "Includes the 14 daily logins (10 Draw Tickets, 100,000 Refining Powder and 2,000,000 Gold each day). Unclaimed days still arrive in the mailbox.",
+    "contents": [
+    {
+        "item": "draw_ticket",
+        "qty": 190
+    },
+    {
+        "item": "refining_powder",
+        "qty": 1900000
+    },
+    {
+        "item": "spark_of_rampage",
+        "qty": 180
+    },
+    {
+        "item": "gold",
+        "qty": 28000000
+    }
+    ],
+    "windows": [
+    {
+        "start": "2026-12-03",
+        "end": "2026-12-30"
+    }
+    ]
+},
+{
+    "id": "3_5th_anniversary_membership_full_clear",
+    "name": "3.5th Anniversary Membership + Exclusive Shop (Full Clear)",
+    "price_usd": 25.99,
+    "price_paid_dia": 26400,
+    "purchase_limit": 1,
+    "group": "membership-3-5",
+    "note": "Buy the membership, then clear the Membership Exclusive Shop within 14 days: 26,400 Paid Dia with every item bought to its limit. Daily logins are included.",
+    "contents": [
+    {
+        "item": "draw_ticket",
+        "qty": 230
+    },
+    {
+        "item": "selective_draw_ticket",
+        "qty": 60
+    },
+    {
+        "item": "refining_powder",
+        "qty": 7900000
+    },
+    {
+        "item": "spark_of_rampage",
+        "qty": 180
+    },
+    {
+        "item": "gold",
+        "qty": 28000000
+    },
+    {
+        "item": "refining_crystal",
+        "qty": 12000
+    },
+    {
+        "item": "awakening_elixir",
+        "qty": 200
+    },
+    {
+        "item": "tear_of_goddess",
+        "qty": 2
+    },
+    {
+        "item": "cooked_rice",
+        "qty": 3600
+    },
+    {
+        "item": "torch",
+        "qty": 3600
+    }
+    ],
+    "windows": [
+    {
+        "start": "2026-12-03",
+        "end": "2026-12-30"
+    }
+    ]
+},
+{
+  "id": "mega_login_10x_pass",
+  "name": "MEGA! Login 10x Pass",
+  "price_usd": 7.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "free_dia",
+    "qty": 2000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-27"
+   }
+  ]
+},
+{
+  "id": "mega_newbie_welcome_pass",
+  "name": "MEGA! Newbie Welcome Pass",
+  "price_usd": 1.79,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "star5_r_contract",
+    "qty": 2
+   },
+   {
+    "item": "recommended_star5_costume_selective_ticket",
+    "qty": 2
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-27"
+   }
+  ]
+},
+{
+  "id": "override_santa_luvencia_prestige_skin_lucky_draw_full_clearage",
+  "name": "Override Santa Luvencia Prestige Skin Lucky Draw (Full Clear)",
+  "price_usd": 55.93,
+  "purchase_limit": null,
+  "contents": [
+   {
+    "label": "Override Santa Luvencia Prestige Skin",
+    "cosmetic": true
+   },
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 420
+   },
+   {
+    "item": "torch",
+    "qty": 420
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 63
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2026-12-30"
+   }
+  ]
+},
+ {
+  "id": "step_up_support_package",
+  "name": "Step-Up Support Package",
+  "price_usd": 25.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "paid_dia",
+    "qty": 3000
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 600
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-13"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_special_season_pass",
+  "name": "3.5th Anniversary Special Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "spark_of_rampage",
+    "qty": 180
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 180
+   },
+   {
+    "item": "torch",
+    "qty": 180
+   },
+   {
+    "item": "selective_draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "star4_r_contract",
+    "qty": 2
+   },
+   {
+    "item": "gold",
+    "qty": 1200000
+   },
+   {
+    "item": "free_dia",
+    "qty": 800
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 100
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 90000
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 2
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_350_package",
+  "name": "3.5th Anniversary 350 Package",
+  "price_usd": 114.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 350
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 3500
+   },
+   {
+    "item": "refining_powder",
+    "qty": 3500000
+   },
+   {
+    "item": "gold",
+    "qty": 35000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_special_shop_package_1",
+  "name": "3.5th Anniversary Special Shop Package 1",
+  "price_usd": 7.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "torch",
+    "qty": 120
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 120
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_special_shop_package_2",
+  "name": "3.5th Anniversary Special Shop Package 2",
+  "price_usd": 7.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 1200
+   },
+   {
+    "item": "ur_legendary_gear_chest",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_special_shop_package_3",
+  "name": "3.5th Anniversary Special Shop Package 3",
+  "price_usd": 7.99,
+  "purchase_limit": 3,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "free_dia",
+    "qty": 1000
+   },
+   {
+    "item": "refining_powder",
+    "qty": 240000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 480
+   },
+   {
+    "item": "ur_legendary_gear_chest",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-27"
+   }
+  ]
+ }
+]
