@@ -78,13 +78,14 @@ const leftSpan = w => { const l = endsIn(w); return `<span class="pk-left${l.soo
 const leftHtml = w => { const l = endsIn(w); return `<span class="pk-range">${range(w)}</span><span class="pk-left${l.soon ? ' soon' : ''}">${l.text}</span>`; };
 
 function row(p, ev, w, note, dom) {
+  const isNew = p.availability?.type === 'account_age';
   const c = dom && ev.eff !== null ? effStyle(ev.eff, dom) : null;
   const chips = (FILTER ? ev.lines.filter(l => FILTER.has(l.id)) : ev.lines.filter(l => l.hl)).map(l => `<span class="pk-chip">${l.hl ? '★ ' : ''}${ico(l.icon)}${esc(l.name)} × ${fmtQty(l.qty, l.abbr)}</span>`).join('');
   const lim = limitOf(p, w);
   const tags = [ev.unvalued && ev.eff !== null && 'partly unvalued', w?.assumed && 'dates unconfirmed'].filter(Boolean);
   const share = l => !l.value || !ev.value ? '' : l.value / ev.value < .01 ? '<1%' : Math.round(l.value / ev.value * 100) + '%';
   const lines = '<li class="pk-lh"><span>Item</span><span>Amount</span><span>Dia value</span><span>Share</span></li>' + [...ev.lines].sort((a, b) => (b.value ?? -1) - (a.value ?? -1)).map(l => `<li${l.hl ? ' class="hl"' : ''}><span>${l.hl ? '★ ' : ''}${ico(l.icon)}${esc(l.name)}${l.cosmetic ? ' (cosmetic)' : ''}</span><span>${l.qty ? '× ' + fmtQty(l.qty, l.abbr) : ''}</span><span>${l.value === undefined ? '' : l.value === null ? 'n/a' : nf.format(l.value)}</span><span>${share(l)}</span></li>`).join('');
-  return `<details class="pk"${c ? ` style="--pk-c:${c.bg};--pk-s:${c.soft}"` : ''}><summary>
+  return `<details class="pk${isNew ? ' pk-new-row' : ''}"${c ? ` style="--pk-c:${c.bg};--pk-s:${c.soft}"` : ''}><summary>
     <span class="pk-name">${esc(p.name)}${tags.map(t => `<small class="pk-tag">${t}</small>`).join('')}${chips ? `<span class="pk-chips">${chips}</span>` : ''}</span>
     <span class="pk-price">${p.price_paid_dia ? `<span title="${p.cash_usd ? '$' + p.cash_usd.toFixed(2) + ' + ' : ''}${nf.format(p.price_paid_dia)} Paid Dia, counted as about $${p.price_usd.toFixed(2)}">${p.cash_usd ? '$' + p.cash_usd.toFixed(2) + ' + ' : ''}${ico('Dia')}${nf.format(p.price_paid_dia)}</span><span class="pk-lim">≈ $${p.price_usd.toFixed(2)}</span>` : `<span>$${p.price_usd.toFixed(2)}</span>`}${lim ? `<span class="pk-lim">${limText(lim)}</span>` : ''}</span>
     <span class="pk-eff"${c ? ` style="background:${c.bg};color:${c.fg};--t:${c.t}"` : ''}>${ev.eff === null ? '—' : nf.format(ev.eff)}</span>
@@ -117,7 +118,7 @@ export async function initPacks(root, base = '.', siteRoot = '') {
   const st = { sel: new Set(allIds), mode: 'any', panel: false, tab: 'mine', q: '', from: '', to: '', sort: 'date', shown: 50 };
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem('pk-mine') || '{}'); } catch {}
-  Object.assign(st, { vals: saved.vals || {}, budget: saved.budget ?? '', th: saved.th || 'half', inc: saved.inc || { active: true, permanent: true, newp: false } });
+  Object.assign(st, { vals: saved.vals || {}, budget: saved.budget ?? '', th: saved.th || 'half', inc: saved.inc || { active: true, permanent: true, newp: true } });
   const customOn = () => Object.keys(st.vals).length > 0;
   const refresh = () => {
     const mine = Object.fromEntries(Object.entries(items).map(([id, it]) => [id, id in st.vals ? { ...it, value: st.vals[id] } : it]));
