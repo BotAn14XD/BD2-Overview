@@ -1517,7 +1517,7 @@
  },
  {
   "id": "attendance_reward_double_package",
-  "name": "Attendance Reward Double package",
+  "name": "Attendance Reward package",
   "price_usd": 7.99,
   "purchase_limit": 1,
   "contents": [
@@ -8169,6 +8169,48 @@
    {
     "item": "ur_legendary_gear_chest",
     "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-03",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "double_rewards_login_package",
+  "name": "Double Rewards Login Package",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "engraving_scroll",
+    "qty": 250
+   },
+   {
+    "item": "essence_of_strength",
+    "qty": 100
+   },
+   {
+    "item": "essence_of_perseverance",
+    "qty": 100
+   },
+   {
+    "item": "essence_of_life",
+    "qty": 100
+   },
+   {
+    "item": "awakening_elixir",
+    "qty": 200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   },
+   {
+    "item": "tear_of_goddess",
+    "qty": 3
    }
   ],
   "windows": [
