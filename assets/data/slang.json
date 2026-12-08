@@ -1,0 +1,2423 @@
+[
+  {
+    "id": "ability-skill-books",
+    "name": "Ability Skill Books",
+    "category": "Resource",
+    "slang": ["Books", "Ability S. Books"],
+    "description": "Ability Books are a collective term for ★1 — ★4 Ability Skill Books, used for upgrading a Character's Field Ability."
+  },
+  {
+    "id": "acting-archbishop-michaela",
+    "name": "Acting Archbishop Michaela",
+    "category": "Costume",
+    "slang": ["Bishop", "Bishop Michaela"],
+    "rare_slang": ["Arch Michaela", "Arch Bish Mich"],
+    "description": "[Acting Archbishop](https://browndust2.miraheze.org/wiki/Michaela/Acting_Archbishop) is one of [Michaela's](https://browndust2.miraheze.org/wiki/Michaela) costumes. Used as a self-buff costume and weak [[DPS]]."
+  },
+  {
+    "id": "admiral-sylvia",
+    "name": "Admiral Sylvia",
+    "category": "Costume",
+    "slang": ["ASylvia", "Adm Sylvia"],
+    "description": "[Admiral](https://browndust2.miraheze.org/wiki/Sylvia/Admiral) is one of [Sylvia's](https://browndust2.miraheze.org/wiki/Sylvia) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "adventurer-of-the-unknown-diana",
+    "name": "Adventurer of the Unknown Diana",
+    "category": "Costume",
+    "slang": ["AotU Diana", "Base Diana", "Glasses Diana"],
+    "rare_slang": ["AU Diana"],
+    "description": "[Adventurer of the Unknown](https://browndust2.miraheze.org/wiki/Diana/Adventurer_of_the_Unknown) is one of [Diana's](https://browndust2.miraheze.org/wiki/Diana) costumes. Used as a Property Buffer (Support)."
+  },
+  {
+    "id": "alice-glacia",
+    "name": "Alice Glacia",
+    "category": "Costume",
+    "slang": ["Alice"],
+    "rare_slang": ["Fairytale Glacia", "Tank Glacia"],
+    "description": "[Alice](https://browndust2.miraheze.org/wiki/Glacia/Alice) is one of [Glacia's](https://browndust2.miraheze.org/wiki/Glacia) costumes. Used as a [[PvP]] Tank costume."
+  },
+  {
+    "id": "amplifier",
+    "name": "Amplifier",
+    "category": "Game Mechanics",
+    "description": "An Amplifier is a Character or a Costume that increases the damage to the target, mostly due to Vulnerability."
+  },
+  {
+    "id": "anastasia",
+    "name": "Anastasia",
+    "category": "Character",
+    "slang": ["Ana"],
+    "description": "[Anastasia](https://browndust2.miraheze.org/wiki/Anastasia) is a playable Fire Character."
+  },
+  {
+    "id": "ancient-crystal",
+    "name": "Ancient Crystal",
+    "category": "Resource",
+    "slang": ["AC"],
+    "rare_slang": ["ACrystal"],
+    "keywords": ["crystals"],
+    "description": "[Ancient Crystal](https://browndust2.miraheze.org/wiki/Ancient_Crystal) is a resource used for crafting [[UR]] Gear."
+  },
+  {
+    "id": "android-queen-lecliss",
+    "name": "Android Queen Lecliss",
+    "category": "Costume",
+    "slang": ["AQ Lecliss", "Android Lecliss"],
+    "rare_slang": ["Firechip Lecliss"],
+    "description": "[Android Queen](https://browndust2.miraheze.org/wiki/Lecliss/Android_Queen) is one of [Lecliss's](https://browndust2.miraheze.org/wiki/Lecliss) costumes. Used as a [[PvP]] Tank costume."
+  },
+  {
+    "id": "angel-of-destruction-teresse",
+    "name": "Angel of Destruction Teresse",
+    "category": "Costume",
+    "slang": ["AoD Teresse", "Base Teresse", "Angel Teresse"],
+    "rare_slang": ["Knockback Teresse"],
+    "description": "[Angel of Destruction](https://browndust2.miraheze.org/wiki/Teresse/Angel_of_Destruction) is one of [Teresse's](https://browndust2.miraheze.org/wiki/Teresse) costumes. Used as a Knockback unit and [[SP Battery]]."
+  },
+  {
+    "id": "angelica",
+    "name": "Angelica",
+    "category": "Character",
+    "slang": ["Ange"],
+    "description": "[Angelica](https://browndust2.miraheze.org/wiki/Angelica) is a playable Light Character."
+  },
+  {
+    "id": "anonymous-sage-nartas",
+    "name": "Anonymous Sage Nartas",
+    "category": "Costume",
+    "slang": ["Sage Nartas"],
+    "description": "[Anonymous Sage](https://browndust2.miraheze.org/wiki/Nartas/Anonymous_Sage) is one of [Nartas's](https://browndust2.miraheze.org/wiki/Nartas) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "anti-dystopia-diana",
+    "name": "Anti-Dystopia Diana",
+    "category": "Costume",
+    "slang": ["AD Diana", "Drunk Diana"],
+    "rare_slang": ["Dystopia Diana"],
+    "description": "[Anti-Dystopia](https://browndust2.miraheze.org/wiki/Diana/Anti-Dystopia) is one of [Diana's](https://browndust2.miraheze.org/wiki/Diana) costumes. Used as a defensive Support."
+  },
+  {
+    "id": "apostle-blade",
+    "name": "Apostle Blade",
+    "category": "Costume",
+    "slang": ["Base Blade"],
+    "rare_slang": ["Ablade", "Apblade", "Apos Blade", "Apo Blade"],
+    "description": "[Apostle](https://browndust2.miraheze.org/wiki/Blade/Apostle) is one of [Blade's](https://browndust2.miraheze.org/wiki/Blade) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "apostle-morpeah",
+    "name": "Apostle Morpeah",
+    "category": "Costume",
+    "slang": ["Base Morpeah"],
+    "rare_slang": ["Apo Morpeah", "Apos Morpeah", "Apo Morph"],
+    "keywords": ["Morpheah"],
+    "description": "[Apostle](https://browndust2.miraheze.org/wiki/Morpeah/Apostle) is one of [Morpeah's](https://browndust2.miraheze.org/wiki/Morpeah) costumes. Used as a Self-Support Costume and Concentrated Fire Support."
+  },
+  {
+    "id": "apostle-olivier",
+    "name": "Apostle Olivier",
+    "category": "Costume",
+    "rare_slang": ["AP Olivier"],
+    "description": "[Apostle](https://browndust2.miraheze.org/wiki/Olivier/Apostle) is one of [Olivier's](https://browndust2.miraheze.org/wiki/Olivier) costumes. Used as a Self-Buffer and [[PvP]] Costume."
+  },
+  {
+    "id": "area-of-effect",
+    "name": "Area of Effect",
+    "category": "Game Mechanics",
+    "slang": ["AoE"],
+    "description": "Area of Effect refers to the tiles on the Field that are affected by a skill.\n\nAlternatively, this term can specifically refer to a large tile count from a skill."
+  },
+  {
+    "id": "attack",
+    "name": "Attack",
+    "category": "Game Mechanics",
+    "slang": ["ATK"],
+    "description": "Attack is one of the in-game stats used mostly by units with Physical damage type to deal damage."
+  },
+  {
+    "id": "augmentation",
+    "name": "Augmentation",
+    "category": "Game Mechanics",
+    "slang": ["Aug", "Amp"],
+    "description": "Augmentation is a type of Buff that increases the Damage of allies, usually with some condition for activation or value."
+  },
+  {
+    "id": "awakening-elixir",
+    "name": "Awakening Elixir",
+    "category": "Resource",
+    "slang": ["Elixir"],
+    "description": "[Awakening Elixir](https://browndust2.miraheze.org/wiki/Awakening_Elixir) is a resource used for Awakening Characters."
+  },
+  {
+    "id": "b-rank-idol-eleaneer",
+    "name": "B-Rank Idol Eleaneer",
+    "category": "Costume",
+    "slang": ["Idol Ele", "Idol Eleaneer", "B-Rank Eleaneer"],
+    "rare_slang": ["B-Rank Ele", "BEle", "Bidol Ele", "Bidol Eleaneer"],
+    "description": "[B-Rank Idol](https://browndust2.miraheze.org/wiki/Eleaneer/B-Rank_Idol) is one of [Eleaneer's](https://browndust2.miraheze.org/wiki/Eleaneer) costumes."
+  },
+  {
+    "id": "b-rank-idol-helena",
+    "name": "B-Rank Idol Helena",
+    "category": "Costume",
+    "slang": ["BHelena", "Bidol Helena"],
+    "description": "[B-Rank Idol](https://browndust2.miraheze.org/wiki/Helena/B-Rank_Idol) is one of [Helena's](https://browndust2.miraheze.org/wiki/Helena) costumes. Used as a core Magic Support."
+  },
+  {
+    "id": "b-rank-idol-seir",
+    "name": "B-Rank Idol Seir",
+    "category": "Costume",
+    "slang": ["Idol Seir"],
+    "rare_slang": ["Bidol Seir", "B-Rank Seir"],
+    "description": "[B-Rank Idol](https://browndust2.miraheze.org/wiki/Seir/B-Rank_Idol) is one of [Seir's](https://browndust2.miraheze.org/wiki/Seir) costumes. Used as an [[SP Battery]]."
+  },
+  {
+    "id": "b-rank-manager-gray",
+    "name": "B-Rank Manager Gray",
+    "category": "Costume",
+    "slang": ["B Rank Gray", "Manager Gray"],
+    "rare_slang": ["Idol Manager Gray", "Idol Gray"],
+    "description": "[B-Rank Manager](https://browndust2.miraheze.org/wiki/Gray/B-Rank_Manager) is one of [Gray's](https://browndust2.miraheze.org/wiki/Gray) costumes."
+  },
+  {
+    "id": "basic-attack",
+    "name": "Basic Attack",
+    "category": "Game Mechanics",
+    "slang": ["Normal Attack"],
+    "description": "Basic Attack is one of the possible actions that a Character can perform during a Turn. It is a single-tile attack with no Skill Multiplier."
+  },
+  {
+    "id": "basic-skill",
+    "name": "Basic Skill",
+    "category": "Game Mechanics",
+    "slang": ["S1", "S2", "S3", "S4"],
+    "description": "Basic Skill is a Boss Skill that is used by the Boss by default. The number represents the display order of said skill."
+  },
+  {
+    "id": "beach-vacation-eclipse",
+    "name": "Beach Vacation Eclipse",
+    "category": "Costume",
+    "slang": ["Beach Eclipse", "BV Eclipse", "Summer Eclipse"],
+    "description": "[Beach Vacation](https://browndust2.miraheze.org/wiki/Eclipse/Beach_Vacation) is one of [Eclipse's](https://browndust2.miraheze.org/wiki/Eclipse) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "beach-vacation-morpeah",
+    "name": "Beach Vacation Morpeah",
+    "category": "Costume",
+    "slang": ["Beach Morpeah", "BV Morpeah"],
+    "keywords": ["Morpheah"],
+    "description": "[Beach Vacation](https://browndust2.miraheze.org/wiki/Morpeah/Beach_Vacation) is one of [Morpeah's](https://browndust2.miraheze.org/wiki/Morpeah) costumes. Used as a [[DPS]] and [[Staller]]."
+  },
+  {
+    "id": "beachside-angel-teresse",
+    "name": "Beachside Angel Teresse",
+    "category": "Costume",
+    "slang": ["Beach Teresse", "BTeresse", "Summer Teresse", "BA Teresse", "BATeresse"],
+    "rare_slang": ["Bikini Teresse"],
+    "description": "[Beachside Angel](https://browndust2.miraheze.org/wiki/Teresse/Beachside_Angel) is one of [Teresse's](https://browndust2.miraheze.org/wiki/Teresse) costumes. Used as a Buffer."
+  },
+  {
+    "id": "beachside-justice-michaela",
+    "name": "Beachside Justice Michaela",
+    "category": "Costume",
+    "slang": ["Summer Mich", "Summer Michaela", "Beach Mich", "Beach Michaela"],
+    "rare_slang": ["BJ Mich", "BJ Michaela"],
+    "description": "[Beachside Justice](https://browndust2.miraheze.org/wiki/Michaela/Beachside_Justice) is one of [Michaela's](https://browndust2.miraheze.org/wiki/Michaela) costumes. Used as a [[DPS]] and a Self-Buffer."
+  },
+  {
+    "id": "beatrice",
+    "name": "Beatrice",
+    "category": "Character",
+    "slang": ["Bea"],
+    "description": "[Beatrice](https://browndust2.miraheze.org/wiki/Beatrice) is a playable Fire Character."
+  },
+  {
+    "id": "bikini-agent-sylvia",
+    "name": "Bikini Agent Sylvia",
+    "category": "Costume",
+    "slang": ["Bikini Sylvia", "BA Sylvia"],
+    "rare_slang": ["BA Sylv", "Beach Sylvia", "Summer Sylvia", "Bikini Sylv"],
+    "description": "[Bikini Agent](https://browndust2.miraheze.org/wiki/Sylvia/Bikini_Agent) is one of [Sylvia's](https://browndust2.miraheze.org/wiki/Sylvia) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "bittersweet-bunny-darian",
+    "name": "Bittersweet Bunny Darian",
+    "category": "Costume",
+    "slang": ["Bunny Darian"],
+    "rare_slang": ["BDarian", "B Darian", "Bunny Durian", "Winter Durian"],
+    "description": "[Bittersweet Bunny](https://browndust2.miraheze.org/wiki/Darian/Bittersweet_Bunny) is one of [Darian's](https://browndust2.miraheze.org/wiki/Darian) costumes. Used as [[DoT]] [[DPS]]."
+  },
+  {
+    "id": "blade",
+    "name": "Blade",
+    "category": "Character",
+    "slang": ["Balde"],
+    "description": "[Blade](https://browndust2.miraheze.org/wiki/Blade) is a playable Darkness Character."
+  },
+  {
+    "id": "blood-glutton-justia",
+    "name": "Blood Glutton Justia",
+    "category": "Costume",
+    "slang": ["BG Justia", "Blood Justia", "Glutton Justia"],
+    "rare_slang": ["BG Justi", "Gluttonous Justia"],
+    "description": "[Blood Glutton](https://browndust2.miraheze.org/wiki/Justia/Blood_Glutton) is one of [Justia's](https://browndust2.miraheze.org/wiki/Justia) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "bomb-fanatic-wiggle",
+    "name": "Bomb Fanatic Wiggle",
+    "category": "Costume",
+    "slang": ["Base Wiggle"],
+    "rare_slang": ["Wiggle"],
+    "description": "[Bomb Fanatic](https://browndust2.miraheze.org/wiki/Wiggle/Bomb_Fanatic) is one of [Wiggle's](https://browndust2.miraheze.org/wiki/Wiggle) costumes."
+  },
+  {
+    "id": "bomb-in-the-hoodie-wiggle",
+    "name": "Bomb in the Hoodie Wiggle",
+    "category": "Costume",
+    "slang": ["Hoodie Wiggle"],
+    "description": "[Bomb in the Hoodie](https://browndust2.miraheze.org/wiki/Wiggle/Bomb_in_the_Hoodie) is one of [Wiggle's](https://browndust2.miraheze.org/wiki/Wiggle) costumes."
+  },
+  {
+    "id": "boo-ghost-granhildr",
+    "name": "Boo Ghost Granhildr",
+    "category": "Costume",
+    "slang": ["Boo Gran", "Ghost Gran", "Boo Granhildr", "Ghost Granhildr"],
+    "rare_slang": ["Halloween Gran", "Boogran", "Boohildr"],
+    "description": "[Boo Ghost](https://browndust2.miraheze.org/wiki/Granhildr/Boo_Ghost) is one of [Granhildr's](https://browndust2.miraheze.org/wiki/Granhildr) costumes. Used as [[PvE]] [[DPS]]."
+  },
+  {
+    "id": "breakpoint",
+    "name": "Breakpoint",
+    "category": "Game Mechanics",
+    "description": "Breakpoint is a specific Costume's Upgrade level, with which Costume becomes more powerful / usable without simple damage increase."
+  },
+  {
+    "id": "bright-moon-dalvi",
+    "name": "Bright Moon Dalvi",
+    "category": "Costume",
+    "slang": ["BM Dalvi"],
+    "description": "[Bright Moon](https://browndust2.miraheze.org/wiki/Dalvi/Bright_Moon) is one of [Dalvi's](https://browndust2.miraheze.org/wiki/Dalvi) costumes. Used as weak [[DPS]]."
+  },
+  {
+    "id": "bunny-spectre",
+    "name": "Bunny Spectre",
+    "category": "Character",
+    "slang": ["Bot", "Robot", "Summon"],
+    "rare_slang": ["Bunny Robot"],
+    "description": "Bunny Spectre is a Summon Character from [Daydream Bunny](https://browndust2.miraheze.org/wiki/Morpeah/Daydream_Bunny) [Morpeah](https://browndust2.miraheze.org/wiki/Morpeah)."
+  },
+  {
+    "id": "burst",
+    "name": "Burst",
+    "category": "Game Mechanics",
+    "slang": ["B0", "B1", "B2", "B3"],
+    "description": "Different [Burst](https://botan14xd.github.io/BD2-Overview/progression/burst/) Upgrades [Burst 0 (No Burst) — Burst 3 (Maximum Burst)]."
+  },
+  {
+    "id": "celebrity-bunny-loen",
+    "name": "Celebrity Bunny Loen",
+    "category": "Costume",
+    "slang": ["Bunny Loen", "CB Loen", "BLoen", "B Loen"],
+    "description": "[Celebrity Bunny](https://browndust2.miraheze.org/wiki/Loen/Celebrity_Bunny) is one of [Loen's](https://browndust2.miraheze.org/wiki/Loen) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "chainer",
+    "name": "Chainer",
+    "category": "Game Mechanics",
+    "description": "A Chainer is a Character / Costume that has a high [[Chain]] or Hit count. (For example, [Wilhelmina](https://browndust2.miraheze.org/wiki/Wilhelmina))."
+  },
+  {
+    "id": "chains",
+    "name": "Chains",
+    "keyword":"chain",
+    "category": "Game Mechanics",
+    "description": "A battle mechanic where every hit on an enemy or boss tile applies one chain stack. Each chain stack increases the damage dealt to that enemy by 10%, and they last for one turn before resetting."
+  },
+  {
+    "id": "character-pack",
+    "name": "Character Pack",
+    "category": "Content",
+    "slang": ["Char Pack", "Cpack"],
+    "description": "Character Packs are a specific pack type, set in an alternate universe separate from the main story."
+  },
+  {
+    "id": "charming-gaze",
+    "name": "Charming Gaze",
+    "category": "Gear",
+    "rare_slang": ["CritDMG / HP% Ring", "HP% Ring", "HP Ring"],
+    "description": "[Charming Gaze](https://browndust2.miraheze.org/wiki/Charming_Gaze) is a UR Craftable Accessory."
+  },
+  {
+    "id": "cheerleading-team",
+    "name": "Cheerleading Team",
+    "category": "Miscellaneous",
+    "rare_slang": ["Cheerleading Squad"],
+    "description": "A Cheerleading Team is one of the teams in [Fiend Hunter](https://botan14xd.github.io/BD2-Overview/content/fh/) that deals very little damage, focusing on providing bonuses to the next team instead."
+  },
+  {
+    "id": "cheers-to-victory-venaka",
+    "name": "Cheers to Victory Venaka",
+    "category": "Costume",
+    "slang": ["Cheerleader Venaka"],
+    "rare_slang": ["CTV Venaka"],
+    "description": "[Cheers to Victory](https://browndust2.miraheze.org/wiki/Venaka/Cheers_to_Victory) is one of [Venaka's](https://browndust2.miraheze.org/wiki/Venaka) costumes. Used as a Support."
+  },
+  {
+    "id": "code-name-a-rafina",
+    "name": "Code Name A Rafina",
+    "category": "Costume",
+    "slang": ["Code Rafina", "Code A Rafina"],
+    "rare_slang": ["Spy Raf", "CNA Rafina"],
+    "description": "[Code Name A](https://browndust2.miraheze.org/wiki/Rafina/Code_Name_A) is one of [Rafina's](https://browndust2.miraheze.org/wiki/Rafina) costumes. Used as [[DEF]] Shredder."
+  },
+  {
+    "id": "code-name-o-elise",
+    "name": "Code Name O Elise",
+    "category": "Costume",
+    "slang": ["Code Elise", "Code O Elise"],
+    "rare_slang": ["Spy Elise", "CNO Elise"],
+    "description": "[Code Name O](https://browndust2.miraheze.org/wiki/Elise/Code_Name_O) is one of [Elise's](https://browndust2.miraheze.org/wiki/Elise) costumes. Used as an [[SP Battery]]."
+  },
+  {
+    "id": "code-name-s-scheherazade",
+    "name": "Code Name S Scheherazade",
+    "category": "Costume",
+    "slang": ["Code S Schera", "Spy Schera", "Spy Scheherazade"],
+    "rare_slang": ["Code Schera", "CNS Schera"],
+    "description": "[Code Name S](https://browndust2.miraheze.org/wiki/Scheherazade/Code_Name_S) is one of [Scheherazade's](https://browndust2.miraheze.org/wiki/Scheherazade) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "combat-medic-granhildr",
+    "name": "Combat Medic Granhildr",
+    "category": "Costume",
+    "slang": ["Medic Gran"],
+    "rare_slang": ["CM Granhildr", "Summer Gran"],
+    "description": "[Combat Medic](https://browndust2.miraheze.org/wiki/Granhildr/Combat_Medic) is one of [Granhildr's](https://browndust2.miraheze.org/wiki/Granhildr) costumes. Used as a Self-Buffer."
+  },
+  {
+    "id": "comeback-idol-granhildr",
+    "name": "Comeback Idol Granhildr",
+    "category": "Costume",
+    "slang": ["Idol Gran", "Idol Granhildr"],
+    "rare_slang": ["Comeback Gran", "CI Granhildr"],
+    "description": "[Comeback Idol](https://browndust2.miraheze.org/wiki/Granhildr/Comeback_Idol) is one of [Granhildr's](https://browndust2.miraheze.org/wiki/Granhildr) costumes. Used as a [[PvP]] Tank and Self-Support."
+  },
+  {
+    "id": "comeback-idol-ventana",
+    "name": "Comeback Idol Ventana",
+    "category": "Costume",
+    "slang": ["Idol Vent", "Idol Ventana"],
+    "rare_slang": ["CI Ventana"],
+    "description": "[Comeback Idol](https://browndust2.miraheze.org/wiki/Ventana/Comeback_Idol) is one of [Ventana's](https://browndust2.miraheze.org/wiki/Ventana) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "comeback-idol-yuri",
+    "name": "Comeback Idol Yuri",
+    "category": "Costume",
+    "slang": ["Idol Yuri"],
+    "rare_slang": ["CI Yuri"],
+    "description": "[Comeback Idol](https://browndust2.miraheze.org/wiki/Yuri/Comeback_Idol) is one of [Yuri's](https://browndust2.miraheze.org/wiki/Yuri) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "conditional-skill",
+    "name": "Conditional Skill",
+    "category": "Game Mechanics",
+    "slang": ["C1", "C2", "C3", "C4"],
+    "description": "Conditional Skill is a Boss Skill that is triggered whenever the condition is met. The number represents the display order of said skill."
+  },
+  {
+    "id": "cooked-rice",
+    "name": "Cooked Rice",
+    "category": "Resource",
+    "slang": ["Rice"],
+    "description": "[Cooked Rice](https://browndust2.miraheze.org/wiki/Cooked_Rice) is a Consumable Resource used to obtain Crafting Materials, Gold, or Slimes."
+  },
+  {
+    "id": "costume-collection",
+    "name": "Costume Collection",
+    "category": "Miscellaneous",
+    "slang": ["Box"],
+    "description": "Costume Collection is a display of Costumes you have on your account. It is generally done via Last Night."
+  },
+  {
+    "id": "costume-selective-enhancement",
+    "name": "Costume Selective Enhancement",
+    "category": "Resource",
+    "slang": ["Unidupe", "Universal Dupe"],
+    "rare_slang": ["CSE"],
+    "description": "Costume Selective Enhancement is a resource purchasable from the [[Golden Thread Shop]] that allows the upgrade of the chosen non-limited Costume."
+  },
+  {
+    "id": "crit-fish",
+    "name": "Crit Fish",
+    "category": "Game Mechanics",
+    "keywords": ["Critfish"],
+    "description": "Crit Fish is a mechanic where you restart the turn/battle to trigger [[Critical Damage]]."
+  },
+  {
+    "id": "critical-damage",
+    "name": "Critical Damage",
+    "category": "Game Mechanics",
+    "slang": ["Crit DMG", "CDMG"],
+    "description": "Critical Damage represents a damage increase for the attack whenever a character triggers a critical hit."
+  },
+  {
+    "id": "critical-rate",
+    "name": "Critical Rate",
+    "category": "Game Mechanics",
+    "slang": ["Crit Rate", "Crate", "CR"],
+    "description": "Critical Rate represents the chance that the attack will be a critical one, dealing increased damage."
+  },
+  {
+    "id": "crown-of-galaxy",
+    "name": "Crown of Galaxy",
+    "category": "Gear",
+    "slang": ["Crown", "HP% Helm", "HP Helm"],
+    "rare_slang": ["MRES / HP% Helm"],
+    "description": "[Crown of Galaxy](https://browndust2.miraheze.org/wiki/Crown_of_Galaxy) is a UR Craftable Helmet."
+  },
+  {
+    "id": "daily-missions",
+    "name": "Daily Missions",
+    "category": "Content",
+    "slang": ["Dailies"],
+    "description": "Daily Missions are tasks for various activities that are refreshed each day."
+  },
+  {
+    "id": "damage-dealer",
+    "name": "Damage Dealer",
+    "category": "Game Mechanics",
+    "slang": ["DPS"],
+    "rare_slang": ["DD"],
+    "description": "A Damage Dealer is a Character or Costume that is used to deal massive damage to the enemy."
+  },
+  {
+    "id": "damage-over-time",
+    "name": "Damage Over Time",
+    "category": "Game Mechanics",
+    "slang": ["DoT"],
+    "keywords": ["Burn", "Frostbite", "Bleed", "Rot"],
+    "description": "Damage Over Time is damage that is dealt at the end of each round."
+  },
+  {
+    "id": "dancing-snowflake-yumi",
+    "name": "Dancing Snowflake Yumi",
+    "category": "Costume",
+    "rare_slang": ["DS Yumi"],
+    "description": "[Dancing Snowflake](https://browndust2.miraheze.org/wiki/Yumi/Dancing_Snowflake) is one of [Yumi's](https://browndust2.miraheze.org/wiki/Yumi) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "darian",
+    "name": "Darian",
+    "category": "Character",
+    "slang": ["Durian"],
+    "description": "[Darian](https://browndust2.miraheze.org/wiki/Darian) is a playable Water Character."
+  },
+  {
+    "id": "dark-knight-lathel",
+    "name": "Dark Knight Lathel",
+    "category": "Costume",
+    "slang": ["DK Lathel"],
+    "description": "[Dark Knight](https://browndust2.miraheze.org/wiki/Lathel/Dark_Knight) is one of [Lathel's](https://browndust2.miraheze.org/wiki/Lathel) costumes. Primarily used as a [[PvP]] Costume."
+  },
+  {
+    "id": "dark-saintess-liberta",
+    "name": "Dark Saintess Liberta",
+    "category": "Costume",
+    "slang": ["DS Liberta", "Base Liberta", "Nun Liberta"],
+    "description": "[Dark Saintess](https://browndust2.miraheze.org/wiki/Liberta/Dark_Saintess) is one of [Liberta's](https://browndust2.miraheze.org/wiki/Liberta) costumes. Used as Physical Buffer."
+  },
+  {
+    "id": "daydream-bunny-morpeah",
+    "name": "Daydream Bunny Morpeah",
+    "category": "Costume",
+    "slang": ["Bunny Morp", "Bunny Morph"],
+    "rare_slang": ["BMorp", "BMorph"],
+    "keywords": ["Morpheah"],
+    "description": "[Daydream Bunny](https://browndust2.miraheze.org/wiki/Morpeah/Daydream_Bunny) is one of [Morpeah's](https://browndust2.miraheze.org/wiki/Morpeah) costumes. Used as a [[DPS]] and [[Staller]]."
+  },
+  {
+    "id": "deadeye-nekyndalia",
+    "name": "Deadeye Nekyndalia",
+    "category": "Costume",
+    "rare_slang": ["Summer Neky"],
+    "description": "[Deadeye](https://browndust2.miraheze.org/wiki/Nekyndalia/Deadeye) is one of [Nekyndalia's](https://browndust2.miraheze.org/wiki/Nekyndalia) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "deal-snatcher-luvencia",
+    "name": "Deal Snatcher Luvencia",
+    "category": "Costume",
+    "slang": ["DS Luv", "DS Luven", "DS Luvencia", "Office Luv", "Office Luvencia"],
+    "rare_slang": ["Office Luven"],
+    "description": "[Deal Snatcher](https://browndust2.miraheze.org/wiki/Luvencia/Deal_Snatcher) is one of [Luvencia's](https://browndust2.miraheze.org/wiki/Luvencia) costumes. Used as a [[DPS]] and [[Chainer]]."
+  },
+  {
+    "id": "deaths-shroud",
+    "name": "Death's Shroud",
+    "category": "Gear",
+    "slang": ["Flat HP Armor"],
+    "rare_slang": ["MRES / Flat HP Armor", "MRES / HP Armor"],
+    "description": "[Death's Shroud](https://browndust2.miraheze.org/wiki/Death's_Shroud) is a UR Craftable Armor."
+  },
+  {
+    "id": "defence",
+    "name": "Defence",
+    "category": "Game Mechanics",
+    "slang": ["DEF"],
+    "description": "Defense is one of a Character's stats that reduces incoming damage from Physical Characters."
+  },
+  {
+    "id": "demons-daughter-seir",
+    "name": "Demon's Daughter Seir",
+    "category": "Costume",
+    "slang": ["DD Seir", "Base Seir"],
+    "rare_slang": ["Demon Seir"],
+    "description": "[Demon's Daughter](https://browndust2.miraheze.org/wiki/Seir/Demon's_Daughter) is one of [Seir's](https://browndust2.miraheze.org/wiki/Seir) costumes. Used as a [[PvP]] Tank."
+  },
+  {
+    "id": "demons-forbidden-book",
+    "name": "Demon's Forbidden Book",
+    "category": "Gear",
+    "rare_slang": ["Demon Book", "DFB", "MATK / MATK Weapon", "Double Flat MATK Weapon"],
+    "description": "[Demon's Forbidden Book](https://browndust2.miraheze.org/wiki/Demon's_Forbidden_Book) is a UR Craftable Weapon."
+  },
+  {
+    "id": "descendant-of-the-great-witch-celia",
+    "name": "Descendant of the Great Witch Celia",
+    "category": "Costume",
+    "slang": ["Young Celia", "Great Witch Celia", "Descendant Celia"],
+    "description": "[Descendant of the Great Witch](https://browndust2.miraheze.org/wiki/Celia/Descendant_of_the_Great_Witch) is one of [Celia's](https://browndust2.miraheze.org/wiki/Celia) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "desert-flower-sylvia",
+    "name": "Desert Flower Sylvia",
+    "category": "Costume",
+    "slang": ["Base Sylvia", "Desert Sylvia", "Base Sylv"],
+    "rare_slang": ["DF Sylvia"],
+    "description": "[Desert Flower](https://browndust2.miraheze.org/wiki/Sylvia/Desert_Flower) is one of [Sylvia's](https://browndust2.miraheze.org/wiki/Sylvia) costumes."
+  },
+  {
+    "id": "disciplinary-committee-glacia",
+    "name": "Disciplinary Committee Glacia",
+    "category": "Costume",
+    "slang": ["School Glacia"],
+    "rare_slang": ["DC Glacia"],
+    "description": "[Disciplinary Committee](https://browndust2.miraheze.org/wiki/Glacia/Disciplinary_Committee) is one of [Glacia's](https://browndust2.miraheze.org/wiki/Glacia) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "dj-venaka",
+    "name": "DJ Venaka",
+    "category": "Costume",
+    "rare_slang": ["DJ Ven"],
+    "description": "[DJ](https://browndust2.miraheze.org/wiki/Venaka/DJ) is one of [Venaka's](https://browndust2.miraheze.org/wiki/Venaka) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "dragon-scales-protection",
+    "name": "Dragon Scales Protection",
+    "category": "Gear",
+    "slang": ["Dragon Scale", "Flat MATK Glove"],
+    "rare_slang": ["MATK% / MATK Glove", "MATK / Flat MATK Glove", "DSP"],
+    "description": "[Dragon Scales Protection](https://browndust2.miraheze.org/wiki/Dragon_Scales_Protection) is a UR Craftable Glove."
+  },
+  {
+    "id": "draw-ticket",
+    "name": "Draw Ticket",
+    "category": "Resource",
+    "slang": ["Tix", "Red Tix", "Draw Tix"],
+    "description": "[Draw Ticket](https://browndust2.miraheze.org/wiki/Draw_Ticket) is a Resource used to obtain Costumes and Gear."
+  },
+  {
+    "id": "dream-bride-eclipse",
+    "name": "Dream Bride Eclipse",
+    "category": "Costume",
+    "slang": ["Bride Eclipse"],
+    "rare_slang": ["DB Eclipse"],
+    "description": "[Dream Bride](https://browndust2.miraheze.org/wiki/Eclipse/Dream_Bride) is one of [Eclipse's](https://browndust2.miraheze.org/wiki/Eclipse) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "eclipse",
+    "name": "Eclipse",
+    "category": "Character",
+    "rare_slang": ["Clipse"],
+    "description": "[Eclipse](https://browndust2.miraheze.org/wiki/Eclipse) is a playable Darkness Character."
+  },
+  {
+    "id": "eleaneer",
+    "name": "Eleaneer",
+    "category": "Character",
+    "slang": ["Ele", "Elea"],
+    "description": "[Eleaneer](https://browndust2.miraheze.org/wiki/Eleaneer) is a playable Darkness Character."
+  },
+  {
+    "id": "emerging-desire-roxy",
+    "name": "Emerging Desire Roxy",
+    "category": "Costume",
+    "slang": ["Succubus Roxy", "ED Roxy", "Desire Roxy"],
+    "description": "[Emerging Desire](https://browndust2.miraheze.org/wiki/Roxy/Emerging_Desire) is one of [Roxy's](https://browndust2.miraheze.org/wiki/Roxy) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "energy-guard",
+    "name": "Energy Guard",
+    "category": "Game Mechanics",
+    "slang": ["EG", "Shield"],
+    "rare_slang": ["EGuard"],
+    "description": "Energy Guard is a Buff that gives temporary [[HP]] that is spent before the Character's own [[HP]] upon taking Damage."
+  },
+  {
+    "id": "engraving-scroll",
+    "name": "Engraving Scroll",
+    "category": "Resource",
+    "slang": ["Scrolls"],
+    "description": "[Engraving Scroll](https://browndust2.miraheze.org/wiki/Engraving_Scroll) is a Resource used for Engraving Characters."
+  },
+  {
+    "id": "essences",
+    "name": "Essences",
+    "category": "Resource",
+    "slang": ["RGB"],
+    "description": "Essences are a collective term for [Essence of Perseverance](https://browndust2.miraheze.org/wiki/Essence_of_Perseverance), [Essence of Strength](https://browndust2.miraheze.org/wiki/Essence_of_Strength) and [Essence of Life](https://browndust2.miraheze.org/wiki/Essence_of_Life), used to Engrave a Character."
+  },
+  {
+    "id": "esteemed-adventurer-eris",
+    "name": "Esteemed Adventurer Eris",
+    "category": "Costume",
+    "slang": ["Base Eris"],
+    "rare_slang": ["Adv Eris", "EA Eris"],
+    "description": "[Esteemed Adventurer](https://browndust2.miraheze.org/wiki/Eris/Esteemed_Adventurer) is one of [Eris's](https://browndust2.miraheze.org/wiki/Eris) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "event-pack",
+    "name": "Event Pack",
+    "category": "Content",
+    "rare_slang": ["Epack"],
+    "description": "Event Packs were a specific pack type, set in an alternate universe separate from the main story. Were moved to Character Packs."
+  },
+  {
+    "id": "evil-castle",
+    "name": "Evil Castle",
+    "category": "Content",
+    "slang": ["EC", "Castle"],
+    "rare_slang": ["ECastle"],
+    "description": "[Evil Castle](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle/) is a Content Pack, featuring one-time clear and repetitive roguelike content."
+  },
+  {
+    "id": "evil-dragons-blade",
+    "name": "Evil Dragon's Blade",
+    "category": "Gear",
+    "slang": ["UR Sword"],
+    "rare_slang": ["CDMG Sword", "ATK / CDMG Weapon", "Crit DMG Sword", "EDB"],
+    "description": "[Evil Dragon's Blade](https://browndust2.miraheze.org/wiki/Evil_Dragon's_Blade) is a UR Craftable Weapon."
+  },
+  {
+    "id": "eye-of-the-destroyer",
+    "name": "Eye of the Destroyer",
+    "category": "Gear",
+    "rare_slang": ["EotD", "MATK / MATK% Weapon"],
+    "description": "[Eye of the Destroyer](https://browndust2.miraheze.org/wiki/Eye_of_the_Destroyer) is a UR Craftable Weapon."
+  },
+  {
+    "id": "faithful-wings-olivier",
+    "name": "Faithful Wings Olivier",
+    "category": "Costume",
+    "slang": ["Base Olivier"],
+    "rare_slang": ["FaithW Olivier", "FW Olivier"],
+    "description": "[Faithful Wings](https://browndust2.miraheze.org/wiki/Olivier/Faithful_Wings) is one of [Olivier's](https://browndust2.miraheze.org/wiki/Olivier) costumes. Used as an [[SP Battery]]."
+  },
+  {
+    "id": "fallen-wings-olivier",
+    "name": "Fallen Wings Olivier",
+    "category": "Costume",
+    "rare_slang": ["FallW Olivier", "FW Olivier"],
+    "description": "[Fallen Wings](https://browndust2.miraheze.org/wiki/Olivier/Fallen_Wings) is one of [Olivier's](https://browndust2.miraheze.org/wiki/Olivier) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "fantasia-square",
+    "name": "Fantasia Square",
+    "category": "Content",
+    "slang": ["FS", "Plaza"],
+    "description": "[Fantasia Square](https://botan14xd.github.io/BD2-Overview/life-sim/plaza) is one of the content packs, focused on player interaction with one another, as well as different events taking place."
+  },
+  {
+    "id": "fated-guest",
+    "name": "Fated Guest",
+    "category": "Content",
+    "slang": ["FG"],
+    "rare_slang": ["Fated"],
+    "description": "Fated Guest is a type of Guest in the [Glupy Diner](https://botan14xd.github.io/BD2-Overview/content-packs/glupy-diner/) that has a story and interactive scenes."
+  },
+  {
+    "id": "fiend-guard",
+    "name": "Fiend Guard",
+    "category": "Gear",
+    "slang": ["Magic Armor", "Robe", "MRES / MRES Armor", "MRES Armor"],
+    "rare_slang": ["MRES / MRES Robe"],
+    "description": "[Fiend Guard](https://browndust2.miraheze.org/wiki/Fiend_Guard) is a UR Craftable Armor."
+  },
+  {
+    "id": "fiend-hunt-damage-threshold",
+    "name": "Fiend Hunt Damage Threshold",
+    "category": "Miscellaneous",
+    "slang": ["Threshold"],
+    "description": "The Threshold is the minimum damage required to be dealt in a single fight to achieve a given Fiend Hunter Level clear on the last day of the event."
+  },
+  {
+    "id": "fiend-hunter",
+    "name": "Fiend Hunter",
+    "category": "Content",
+    "slang": ["FH"],
+    "description": "Fiend Hunter is one of the key Game Modes, revolving around defeating a Boss."
+  },
+  {
+    "id": "fire-graffiti-anastasia",
+    "name": "Fire Graffiti Anastasia",
+    "category": "Costume",
+    "rare_slang": ["FG Ana", "FG Anastasia", "Fire Graf Ana"],
+    "description": "[Fire Graffiti](https://browndust2.miraheze.org/wiki/Anastasia/Fire_Graffiti) is one of [Anastasia's](https://browndust2.miraheze.org/wiki/Anastasia) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "flat-stat",
+    "name": "Flat Stat",
+    "category": "Game Mechanics",
+    "slang": ["Flat HP", "Flat ATK", "Flat MATK"],
+    "rare_slang": ["HP+", "ATK+", "MATK+"],
+    "description": "A Flat Stat is a Stat Bonus that is applied before a % Bonus and is mostly used in Gear."
+  },
+  {
+    "id": "frozen-queen-wilhelmina",
+    "name": "Frozen Queen Wilhelmina",
+    "category": "Costume",
+    "slang": ["FQ Wilh", "FQ Wilhelmina", "Ice Queen Wilh", "Ice Queen Wilhelmina"],
+    "description": "[Frozen Queen](https://browndust2.miraheze.org/wiki/Wilhelmina/Frozen_Queen) is one of [Wilhelmina's](https://browndust2.miraheze.org/wiki/Wilhelmina) costumes. Used as a [[Chainer]] and a Self-Buff Costume."
+  },
+  {
+    "id": "game-club-rafina",
+    "name": "Game Club Rafina",
+    "category": "Costume",
+    "slang": ["GC Rafina", "Gamer Rafina", "Gaming Rafina"],
+    "rare_slang": ["School Rafina"],
+    "description": "[Game Club](https://browndust2.miraheze.org/wiki/Rafina/Game_Club) is one of [Rafina's](https://browndust2.miraheze.org/wiki/Rafina) costumes. Used as an Amplifier."
+  },
+  {
+    "id": "gear-calculator",
+    "name": "Gear Calculator",
+    "category": "Miscellaneous",
+    "slang": ["GCalc"],
+    "description": "[Gear Calculator](https://browndust2-db.souseha.com/en/option-calculator) made by Souseha."
+  },
+  {
+    "id": "gentle-maid-anastasia",
+    "name": "Gentle Maid Anastasia",
+    "category": "Costume",
+    "slang": ["Maid Ana", "Maid Anastasia", "Base Ana", "Base Anastasia"],
+    "description": "[Gentle Maid](https://browndust2.miraheze.org/wiki/Anastasia/Gentle_Maid) is one of [Anastasia's](https://browndust2.miraheze.org/wiki/Anastasia) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "glacia",
+    "name": "Glacia",
+    "category": "Character",
+    "rare_slang": ["Glac"],
+    "description": "[Glacia](https://browndust2.miraheze.org/wiki/Glacia) is a playable Water Character."
+  },
+  {
+    "id": "glupy-diner",
+    "name": "Glupy Diner",
+    "category": "Content",
+    "slang": ["Diner"],
+    "rare_slang": ["GD"],
+    "description": "[Glupy Diner](https://botan14xd.github.io/BD2-Overview/content-packs/glupy-diner) is a Content Pack, focused on building your own Diner and interacting with its visitors."
+  },
+  {
+    "id": "goblin-slayer",
+    "name": "Goblin Slayer",
+    "category": "Character",
+    "slang": ["GS"],
+    "description": "[Goblin Slayer](https://browndust2.miraheze.org/wiki/Goblin_Slayer) is a playable Fire Character."
+  },
+  {
+    "id": "god-kings-silver-arm",
+    "name": "God-King's Silver Arm",
+    "category": "Gear",
+    "slang": ["Silver Arm", "ATK% Glove"],
+    "rare_slang": ["ATK% / ATK% Glove", "Double ATK% Glove", "GKSA"],
+    "description": "[God-King's Silver Arm](https://browndust2.miraheze.org/wiki/God-King's_Silver_Arm) is a UR Craftable Glove."
+  },
+  {
+    "id": "golden-colosseum",
+    "name": "Golden Colosseum",
+    "category": "Content",
+    "slang": ["GC", "Colo", "PvP"],
+    "rare_slang": ["Gcolo", "Coloss"],
+    "description": "[Golden Colosseum](https://botan14xd.github.io/BD2-Overview/content-packs/gc/) is a Content Pack, focusing on the [[PvP]] experience."
+  },
+  {
+    "id": "golden-thread",
+    "name": "Golden Thread",
+    "category": "Resource",
+    "slang": ["GT", "Thread"],
+    "description": "[Golden Thread](https://browndust2.miraheze.org/wiki/Golden_Thread) is a Resource which is mostly used for obtaining [[Unidupe]] and other Resources. Obtained from getting a Costume after already having it at +5."
+  },
+  {
+    "id": "golden-thread-shop",
+    "name": "Golden Thread Shop",
+    "category": "Content",
+    "slang": ["GT Shop"],
+    "rare_slang": ["Threads Shop"],
+    "description": "The [Golden Thread Shop](https://browndust2.miraheze.org/wiki/Golden_Threads) is a shop that uses [[Golden Thread|Golden Threads]] as currency."
+  },
+  {
+    "id": "granadair",
+    "name": "Granadair",
+    "category": "Character",
+    "slang": ["Grana"],
+    "rare_slang": ["Gran"],
+    "description": "[Granadair](https://browndust2.miraheze.org/wiki/Granadair) is a playable Water Character."
+  },
+  {
+    "id": "granhildr",
+    "name": "Granhildr",
+    "category": "Character",
+    "slang": ["Gran"],
+    "description": "[Granhildr](https://browndust2.miraheze.org/wiki/Granhildr) is a playable Light Character."
+  },
+  {
+    "id": "guild-raid",
+    "name": "Guild Raid",
+    "category": "Content",
+    "slang": ["GR"],
+    "rare_slang": ["GRaid", "G Raid"],
+    "description": "Guild Raid is a [[PvE]] type of content, revolving around killing a Boss and gaining points for the Guild."
+  },
+  {
+    "id": "hammer-of-thunder",
+    "name": "Hammer of Thunder",
+    "category": "Gear",
+    "slang": ["Hammer"],
+    "rare_slang": ["ATK / ATK% Weapon", "UR Hammer"],
+    "description": "[Hammer of Thunder](https://browndust2.miraheze.org/wiki/Hammer_of_Thunder) is a UR Craftable Weapon."
+  },
+  {
+    "id": "health-points",
+    "name": "Health Points",
+    "category": "Game Mechanics",
+    "slang": ["HP"],
+    "rare_slang": ["Health"],
+    "description": "Health Points represent the character's health. It is used for sustaining enemy damage."
+  },
+  {
+    "id": "heavenly-guardian-successor-glacia",
+    "name": "Heavenly Guardian Successor Glacia",
+    "category": "Costume",
+    "rare_slang": ["HG Glacia", "HGS Glacia"],
+    "description": "[Heavenly Guardian Successor](https://browndust2.miraheze.org/wiki/Glacia/Heavenly_Guardian_Successor) is one of [Glacia's](https://browndust2.miraheze.org/wiki/Glacia) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "helena",
+    "name": "Helena",
+    "category": "Character",
+    "slang": ["Hel"],
+    "rare_slang": ["Lena"],
+    "description": "[Helena](https://browndust2.miraheze.org/wiki/Helena) is a playable Light Character."
+  },
+  {
+    "id": "helm-of-carnage",
+    "name": "Helm of Carnage",
+    "category": "Gear",
+    "slang": ["Phys Helm", "DEF / DEF Helm", "DEF Helm"],
+    "rare_slang": ["Carnage Helm"],
+    "description": "[Helm of Carnage](https://browndust2.miraheze.org/wiki/Helm_of_Carnage) is a UR Craftable Helmet."
+  },
+  {
+    "id": "helm-of-death",
+    "name": "Helm of Death",
+    "category": "Gear",
+    "slang": ["HP% Helm", "HP Helm"],
+    "rare_slang": ["DEF / HP% Helm"],
+    "description": "[Helm of Death](https://browndust2.miraheze.org/wiki/Helm_of_Death) is a UR Craftable Helmet."
+  },
+  {
+    "id": "herb-tracker-lathel",
+    "name": "Herb Tracker Lathel",
+    "category": "Costume",
+    "slang": ["Herbalist Lathel"],
+    "rare_slang": ["HoT Lathel", "HT Lathel"],
+    "description": "[Herb Tracker](https://browndust2.miraheze.org/wiki/Lathel/Herb_Tracker) is one of [Lathel's](https://browndust2.miraheze.org/wiki/Lathel) costumes. Primarily used as a low [[Chainer]] and Sub [[DPS]]."
+  },
+  {
+    "id": "high-elf-archer",
+    "name": "High Elf Archer",
+    "category": "Character",
+    "slang": ["Archer"],
+    "rare_slang": ["HEA"],
+    "description": "[High Elf Archer](https://browndust2.miraheze.org/wiki/High_Elf_Archer) is a playable Wind Character."
+  },
+  {
+    "id": "homunculus-lathel",
+    "name": "Homunculus Lathel",
+    "category": "Costume",
+    "slang": ["HLathel", "Homo Lathel", "Homo", "Homunculus"],
+    "description": "[Homunculus](https://browndust2.miraheze.org/wiki/Lathel/Homunculus) is one of [Lathel's](https://browndust2.miraheze.org/wiki/Lathel) costumes. Used as a buffer."
+  },
+  {
+    "id": "ikaruga",
+    "name": "Ikaruga",
+    "category": "Character",
+    "slang": ["Ika"],
+    "rare_slang": ["Ikar"],
+    "description": "[Ikaruga](https://browndust2.miraheze.org/wiki/Ikaruga) is a playable Fire Character."
+  },
+  {
+    "id": "immortal-golden-armor",
+    "name": "Immortal Golden Armor",
+    "category": "Gear",
+    "slang": ["HP% Armor", "HP Armor"],
+    "rare_slang": ["DEF / HP% Armor"],
+    "description": "[Immortal Golden Armor](https://browndust2.miraheze.org/wiki/Immortal_Golden_Armor) is a UR Craftable Armor."
+  },
+  {
+    "id": "innocent-bunny-tyr",
+    "name": "Innocent Bunny Tyr",
+    "category": "Costume",
+    "slang": ["Bunny Tyr"],
+    "rare_slang": ["BTyr", "IB Tyr"],
+    "description": "[Innocent Bunny](https://browndust2.miraheze.org/wiki/Tyr/Innocent_Bunny) is one of [Tyr's](https://browndust2.miraheze.org/wiki/Tyr) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "invulnerable-armor",
+    "name": "Invulnerable Armor",
+    "category": "Gear",
+    "slang": ["Phys Armor", "DEF / DEF Armor", "DEF Armor"],
+    "rare_slang": ["Invul Armor"],
+    "description": "[Invulnerable Armor](https://browndust2.miraheze.org/wiki/Invulnerable_Armor) is a UR Craftable Armor."
+  },
+  {
+    "id": "iron-monarch-wilhelmina",
+    "name": "Iron Monarch Wilhelmina",
+    "category": "Costume",
+    "slang": ["IM Wilh", "IM Wilhelmina", "Base Wilh", "Base Wilhelmina"],
+    "rare_slang": ["Iron Wilh"],
+    "description": "[Iron Monarch](https://browndust2.miraheze.org/wiki/Wilhelmina/Iron_Monarch) is one of [Wilhelmina's](https://browndust2.miraheze.org/wiki/Wilhelmina) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "kendo-club-justia",
+    "name": "Kendo Club Justia",
+    "category": "Costume",
+    "rare_slang": ["Kendo Justia", "KC Justia"],
+    "description": "[Kendo Club](https://browndust2.miraheze.org/wiki/Justia/Kendo_Club) is one of [Justia's](https://browndust2.miraheze.org/wiki/Justia) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "killer-doll-lecliss",
+    "name": "Killer Doll Lecliss",
+    "category": "Costume",
+    "slang": ["Base Lecliss", "KD Lecliss"],
+    "rare_slang": ["Doll Lecliss"],
+    "description": "[Killer Doll](https://browndust2.miraheze.org/wiki/Lecliss/Killer_Doll) is one of [Lecliss's](https://browndust2.miraheze.org/wiki/Lecliss) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "kind-liberator-samay",
+    "name": "Kind Liberator Samay",
+    "category": "Costume",
+    "slang": ["Base Samay"],
+    "rare_slang": ["KL Samay", "Lib Samay"],
+    "description": "[Kind Liberator](https://browndust2.miraheze.org/wiki/Samay/Kind_Liberator) is one of [Samay's](https://browndust2.miraheze.org/wiki/Samay) costumes."
+  },
+  {
+    "id": "kind-student-samay",
+    "name": "Kind Student Samay",
+    "category": "Costume",
+    "slang": ["Student Samay", "School Samay"],
+    "rare_slang": ["KS Samay"],
+    "description": "[Kind Student](https://browndust2.miraheze.org/wiki/Samay/Kind_Student) is one of [Samay's](https://browndust2.miraheze.org/wiki/Samay) costumes. Used as a Buffer."
+  },
+  {
+    "id": "knight-of-blood-justia",
+    "name": "Knight of Blood Justia",
+    "category": "Costume",
+    "slang": ["KoB Justia", "Base Justia"],
+    "description": "[Knight of Blood](https://browndust2.miraheze.org/wiki/Justia/Knight_of_Blood) is one of [Justia's](https://browndust2.miraheze.org/wiki/Justia) costumes. Used as a [[PvP]] [[DPS]]."
+  },
+  {
+    "id": "knockback",
+    "name": "Knockback",
+    "category": "Game Mechanics",
+    "slang": ["KB"],
+    "description": "Knockback is one of the available actions for a character, allowing you to adjust enemy positioning."
+  },
+  {
+    "id": "labyrinth-gatekeeper-nebris",
+    "name": "Labyrinth Gatekeeper Nebris",
+    "category": "Costume",
+    "slang": ["Base Nebris"],
+    "rare_slang": ["Lab Nebris", "Gate Nebris", "Gatekeeper Nebris", "LG Nebris", "Labyrinth Nebris", "Base Neb"],
+    "description": "[Labyrinth Gatekeeper](https://browndust2.miraheze.org/wiki/Nebris/Labyrinth_Gatekeeper) is one of [Nebris's](https://browndust2.miraheze.org/wiki/Nebris) costumes. Used as a [[DPS]] and Self-Support."
+  },
+  {
+    "id": "laid-back-lifeguard-nebris",
+    "name": "Laid-back Lifeguard Nebris",
+    "category": "Costume",
+    "slang": ["Beach Nebris", "Summer Nebris"],
+    "rare_slang": ["LBL Nebris", "LL Nebris", "Summer Neb", "Beach Neb"],
+    "description": "[Laid-back Lifeguard](https://browndust2.miraheze.org/wiki/Nebris/Laid-back_Lifeguard) is one of [Nebris's](https://browndust2.miraheze.org/wiki/Nebris) costumes. Used as a [[DPS]] and Self-Support."
+  },
+  {
+    "id": "lancelot",
+    "name": "Lancelot",
+    "category": "Miscellaneous",
+    "slang": ["Lance", "Robot"],
+    "rare_slang": ["Lanc"],
+    "description": "Lancelot is a Support Character in [[Guild Raid]] that provides a unique set of Abilities for a limited number of Turns."
+  },
+  {
+    "id": "last-hope-loen",
+    "name": "Last Hope Loen",
+    "category": "Costume",
+    "slang": ["Base Loen"],
+    "rare_slang": ["LH Loen"],
+    "description": "[Last Hope](https://browndust2.miraheze.org/wiki/Loen/Last_Hope) is one of [Loen's](https://browndust2.miraheze.org/wiki/Loen) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "last-night",
+    "name": "Last Night",
+    "category": "Content",
+    "slang": ["LN"],
+    "description": "[Last Night](https://botan14xd.github.io/BD2-Overview/content-packs/last-night) is a Content Pack, focused on [[PvE]] battles with the help of the entire roster."
+  },
+  {
+    "id": "lecliss",
+    "name": "Lecliss",
+    "category": "Character",
+    "slang": ["Lec", "Leclis"],
+    "description": "[Lecliss](https://browndust2.miraheze.org/wiki/Lecliss) is a playable Wind Character."
+  },
+  {
+    "id": "liatris",
+    "name": "Liatris",
+    "category": "Character",
+    "slang": ["Lia"],
+    "description": "[Liatris](https://browndust2.miraheze.org/wiki/Liatris) is a playable Fire Character."
+  },
+  {
+    "id": "liberated-marauder-kry",
+    "name": "Liberated Marauder Kry",
+    "category": "Costume",
+    "slang": ["Base Kry"],
+    "rare_slang": ["Liberator Kry", "LM Kry", "Lib Kry"],
+    "description": "[Liberated Marauder](https://browndust2.miraheze.org/wiki/Kry/Liberated_Marauder) is one of [Kry's](https://browndust2.miraheze.org/wiki/Kry) costumes. Used as an early [[DPS]] and [[DEF]] Shredder."
+  },
+  {
+    "id": "liberta",
+    "name": "Liberta",
+    "category": "Character",
+    "slang": ["Lib"],
+    "rare_slang": ["Libe"],
+    "description": "[Liberta](https://browndust2.miraheze.org/wiki/Liberta) is a playable Fire Character."
+  },
+  {
+    "id": "little-pumpkin-girl-sonya",
+    "name": "Little Pumpkin Girl Sonya",
+    "category": "Costume",
+    "slang": ["LPG Sonya", "Pumpkin Sonya", "Halloween Sonya"],
+    "rare_slang": ["Pumpkin Tanya", "Halloween Tanya"],
+    "description": "[Little Pumpkin Girl](https://browndust2.miraheze.org/wiki/Sonya/Little_Pumpkin_Girl) is one of [Sonya's](https://browndust2.miraheze.org/wiki/Sonya) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "lonely-survivor-lathel",
+    "name": "Lonely Survivor Lathel",
+    "category": "Costume",
+    "slang": ["Firechip Lathel", "LS Lathel"],
+    "rare_slang": ["Apocalypse Lathel"],
+    "description": "[Lonely Survivor](https://browndust2.miraheze.org/wiki/Lathel/Lonely_Survivor) is one of [Lathel's](https://browndust2.miraheze.org/wiki/Lathel) costumes. Primarily used as a low [[Chainer]] and Sub [[DPS]]."
+  },
+  {
+    "id": "lovely-lady-elise",
+    "name": "Lovely Lady Elise",
+    "category": "Costume",
+    "slang": ["Base Elise"],
+    "rare_slang": ["LL Elise"],
+    "description": "[Lovely Lady](https://browndust2.miraheze.org/wiki/Elise/Lovely_Lady) is one of [Elise's](https://browndust2.miraheze.org/wiki/Elise) costumes. Used as [[DEF]] and [[MRES]] Shredder."
+  },
+  {
+    "id": "loyal-butler-andrew",
+    "name": "Loyal Butler Andrew",
+    "category": "Costume",
+    "rare_slang": ["Butler Andrew"],
+    "description": "[Loyal Butler](https://browndust2.miraheze.org/wiki/Andrew/Loyal_Butler) is one of [Andrew's](https://browndust2.miraheze.org/wiki/Andrew) costumes."
+  },
+  {
+    "id": "luvencia",
+    "name": "Luvencia",
+    "category": "Character",
+    "slang": ["Luv", "Luven"],
+    "rare_slang": ["Luva"],
+    "description": "[Luvencia](https://browndust2.miraheze.org/wiki/Luvencia) is a playable Darkness Character."
+  },
+  {
+    "id": "magic-amplifier-et001",
+    "name": "Magic Amplifier ET001",
+    "category": "Character",
+    "slang": ["Bot", "Robot", "Summon"],
+    "description": "Magic Amplifier ET001 is a Summon Character from [Magical Innovator](https://browndust2.miraheze.org/wiki/Diana/Magical_Innovator) [Diana](https://browndust2.miraheze.org/wiki/Diana)."
+  },
+  {
+    "id": "magical-attack",
+    "name": "Magical Attack",
+    "category": "Game Mechanics",
+    "slang": ["MATK"],
+    "description": "Magical Attack is one of the in-game stats used mostly by units with a Magical damage type to deal damage."
+  },
+  {
+    "id": "magical-innovator-diana",
+    "name": "Magical Innovator Diana",
+    "category": "Costume",
+    "slang": ["MI Diana"],
+    "rare_slang": ["Innovator Diana"],
+    "description": "[Magical Innovator](https://browndust2.miraheze.org/wiki/Diana/Magical_Innovator) is one of [Diana's](https://browndust2.miraheze.org/wiki/Diana) costumes. Used as a Property Buffer."
+  },
+  {
+    "id": "magical-resistance",
+    "name": "Magical Resistance",
+    "category": "Game Mechanics",
+    "slang": ["MRES"],
+    "description": "Magical Resistance is one of a Character's stats that reduces incoming damage from Magical Characters."
+  },
+  {
+    "id": "maid-bikini-rubia",
+    "name": "Maid Bikini Rubia",
+    "category": "Costume",
+    "slang": ["Bikini Rubia", "Summer Rubia"],
+    "rare_slang": ["Beach Rubia", "MB Rubia"],
+    "description": "[Maid Bikini](https://browndust2.miraheze.org/wiki/Rubia/Maid_Bikini) is one of [Rubia's](https://browndust2.miraheze.org/wiki/Rubia) costumes. Used as [[DoT]] [[DPS]]."
+  },
+  {
+    "id": "maid-name-c-rubia",
+    "name": "Maid Name C Rubia",
+    "category": "Costume",
+    "slang": ["Maid Rubia"],
+    "rare_slang": ["MNC Rubia"],
+    "description": "[Maid Name C](https://browndust2.miraheze.org/wiki/Rubia/Maid_Name_C) is one of [Rubia's](https://browndust2.miraheze.org/wiki/Rubia) costumes. Used as a [[Staller]]."
+  },
+  {
+    "id": "maid-name-r-liatris",
+    "name": "Maid Name R Liatris",
+    "category": "Costume",
+    "slang": ["Maid Lia", "Maid Liatris"],
+    "description": "[Maid Name R](https://browndust2.miraheze.org/wiki/Liatris/Maid_Name_R) is one of [Liatris's](https://browndust2.miraheze.org/wiki/Liatris) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "mamonir",
+    "name": "Mamonir",
+    "category": "Character",
+    "slang": ["Mamo"],
+    "description": "[Mamonir](https://browndust2.miraheze.org/wiki/Mamonir) is a playable Water Character."
+  },
+  {
+    "id": "manga-research-club-jayden",
+    "name": "Manga Research Club Jayden",
+    "category": "Costume",
+    "rare_slang": ["MRC Jayden", "Manga Club Jayden"],
+    "description": "[Manga Research Club](https://browndust2.miraheze.org/wiki/Jayden/Manga_Research_Club) is one of [Jayden's](https://browndust2.miraheze.org/wiki/Jayden) costumes."
+  },
+  {
+    "id": "masquerade-bunny-celia",
+    "name": "Masquerade Bunny Celia",
+    "category": "Costume",
+    "slang": ["BCelia", "Bunny Celia"],
+    "rare_slang": ["Winter Celia"],
+    "description": "[Masquerade Bunny](https://browndust2.miraheze.org/wiki/Celia/Masquerade_Bunny) is one of [Celia's](https://browndust2.miraheze.org/wiki/Celia) costumes. Used as a [[Chainer]] and Self-Support."
+  },
+  {
+    "id": "medical-club-teresse",
+    "name": "Medical Club Teresse",
+    "category": "Costume",
+    "slang": ["MC Teresse", "School Teresse", "Med Teresse"],
+    "description": "[Medical Club](https://browndust2.miraheze.org/wiki/Teresse/Medical_Club) is one of [Teresse's](https://browndust2.miraheze.org/wiki/Teresse) costumes. Used as a Buffer."
+  },
+  {
+    "id": "michaela",
+    "name": "Michaela",
+    "category": "Character",
+    "slang": ["Mich"],
+    "description": "[Michaela](https://browndust2.miraheze.org/wiki/Michaela) is a playable Light Character."
+  },
+  {
+    "id": "miracle-marine-mamonir",
+    "name": "Miracle Marine Mamonir",
+    "category": "Costume",
+    "slang": ["Magical Mamonir"],
+    "rare_slang": ["MM Mamonir", "MM Mamo"],
+    "description": "[Miracle Marine](https://browndust2.miraheze.org/wiki/Mamonir/Miracle_Marine) is one of [Mamonir's](https://browndust2.miraheze.org/wiki/Mamonir) costumes. Used as an [[Amplifier]]."
+  },
+  {
+    "id": "miracle-rose-liberta",
+    "name": "Miracle Rose Liberta",
+    "category": "Costume",
+    "slang": ["Magical Liberta"],
+    "rare_slang": ["MR Liberta"],
+    "description": "[Miracle Rose](https://browndust2.miraheze.org/wiki/Liberta/Miracle_Rose) is one of [Liberta's](https://browndust2.miraheze.org/wiki/Liberta) costumes. Used as Sub [[DPS]] and [[Chainer]]."
+  },
+  {
+    "id": "miracle-violet-palette",
+    "name": "Miracle Violet Palette",
+    "category": "Costume",
+    "slang": ["Magical Palette"],
+    "rare_slang": ["MV Palette"],
+    "description": "[Miracle Violet](https://browndust2.miraheze.org/wiki/Palette/Miracle_Violet) is one of [Palette's](https://browndust2.miraheze.org/wiki/Palette) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "mirror-wars",
+    "name": "Mirror Wars",
+    "category": "Content",
+    "slang": ["MW", "Arena", "PvP"],
+    "description": "[Mirror Wars](https://botan14xd.github.io/BD2-Overview/content-packs/mirror-wars/) is a Content Pack, focusing on the [[PvP]] experience."
+  },
+  {
+    "id": "morpeah",
+    "name": "Morpeah",
+    "category": "Character",
+    "slang": ["Morp", "Morph", "Morphea", "Morpheah"],
+    "description": "[Morpeah](https://browndust2.miraheze.org/wiki/Morpeah) is a playable Water Character."
+  },
+  {
+    "id": "naive-lady-elise",
+    "name": "Naive Lady Elise",
+    "category": "Costume",
+    "rare_slang": ["NL Elise"],
+    "description": "[Naive Lady](https://browndust2.miraheze.org/wiki/Elise/Naive_Lady) is one of [Elise's](https://browndust2.miraheze.org/wiki/Elise) costumes. Used as a [[DPS]] and Self-Buffer."
+  },
+  {
+    "id": "naked-character",
+    "name": "Naked Character",
+    "category": "Game Mechanics",
+    "description": "Naked Character is a Character with no Gear, either unintentionally or on purpose."
+  },
+  {
+    "id": "natures-claw-rou",
+    "name": "Nature's Claw Rou",
+    "category": "Costume",
+    "slang": ["NC Rou"],
+    "description": "[Nature's Claw](https://browndust2.miraheze.org/wiki/Rou/Nature's_Claw) is one of [Rou's](https://browndust2.miraheze.org/wiki/Rou) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "nebris",
+    "name": "Nebris",
+    "category": "Character",
+    "slang": ["Neb", "Nebi"],
+    "description": "[Nebris](https://browndust2.miraheze.org/wiki/Nebris) is a playable Wind Character."
+  },
+  {
+    "id": "nekyndalia",
+    "name": "Nekyndalia",
+    "category": "Character",
+    "slang": ["Nekyn"],
+    "rare_slang": ["Nek"],
+    "description": "[Nekyndalia](https://browndust2.miraheze.org/wiki/Nekyndalia) is a playable Wind Character."
+  },
+  {
+    "id": "neon-savior-angelica",
+    "name": "Neon Savior Angelica",
+    "category": "Costume",
+    "slang": ["Neon Angelica", "Neon Ange"],
+    "rare_slang": ["NS Angelica", "NS Ange"],
+    "description": "[Neon Savior](https://browndust2.miraheze.org/wiki/Angelica/Neon_Savior) is one of [Angelica's](https://browndust2.miraheze.org/wiki/Angelica) costumes. Used as [[DoT]] [[DPS]]."
+  },
+  {
+    "id": "neon-stalker-liatris",
+    "name": "Neon Stalker Liatris",
+    "category": "Costume",
+    "slang": ["Neon Lia", "Neon Liatris"],
+    "rare_slang": ["NS Lia", "NS Liatris", "Firechip Lia"],
+    "description": "[Neon Stalker](https://browndust2.miraheze.org/wiki/Liatris/Neon_Stalker) is one of [Liatris's](https://browndust2.miraheze.org/wiki/Liatris) costumes. Used as [[DoT]] [[DPS]]."
+  },
+  {
+    "id": "new-hire-nebris",
+    "name": "New Hire Nebris",
+    "category": "Costume",
+    "slang": ["NH Nebris", "Office Nebris"],
+    "description": "[New Hire](https://browndust2.miraheze.org/wiki/Nebris/New_Hire) is one of [Nebris's](https://browndust2.miraheze.org/wiki/Nebris) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "new-hire-seir",
+    "name": "New Hire Seir",
+    "category": "Costume",
+    "slang": ["NH Seir", "Office Seir"],
+    "description": "[New Hire](https://browndust2.miraheze.org/wiki/Seir/New_Hire) is one of [Seir's](https://browndust2.miraheze.org/wiki/Seir) costumes. Used as a Support."
+  },
+  {
+    "id": "night-of-betrayal-valze",
+    "name": "Night of Betrayal Valze",
+    "category": "Costume",
+    "slang": ["Base Valze"],
+    "rare_slang": ["NoB Valze"],
+    "description": "[Night of Betrayal](https://browndust2.miraheze.org/wiki/Valze/Night_of_Betrayal) is one of [Valze's](https://browndust2.miraheze.org/wiki/Valze) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "night-of-death-mamonir",
+    "name": "Night of Death Mamonir",
+    "category": "Costume",
+    "slang": ["NoD Mamo", "Base Mamo", "Base Mamonir"],
+    "description": "[Night of Death](https://browndust2.miraheze.org/wiki/Mamonir/Night_of_Death) is one of [Mamonir's](https://browndust2.miraheze.org/wiki/Mamonir) costumes. Primarily used as a [[Chainer]] and [[DPS]]."
+  },
+  {
+    "id": "night-of-jealousy-levia",
+    "name": "Night of Jealousy Levia",
+    "category": "Costume",
+    "slang": ["NoJ Levia", "Base Levia"],
+    "description": "[Night of Jealousy](https://browndust2.miraheze.org/wiki/Levia/Night_of_Jealousy) is one of [Levia's](https://browndust2.miraheze.org/wiki/Levia) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "nightmare-bunny-eclipse",
+    "name": "Nightmare Bunny Eclipse",
+    "category": "Costume",
+    "slang": ["Bunny Eclipse", "Beclipse"],
+    "rare_slang": ["NB Eclipse"],
+    "description": "[Nightmare Bunny](https://browndust2.miraheze.org/wiki/Eclipse/Nightmare_Bunny) is one of [Eclipse's](https://browndust2.miraheze.org/wiki/Eclipse) costumes. Used as a [[PvP]] [[DPS]]."
+  },
+  {
+    "id": "nuke",
+    "name": "Nuke",
+    "category": "Game Mechanics",
+    "rare_slang": ["Burst"],
+    "description": "Nuke *[Noun]* — The skill of a Costume that deals massive damage to the enemy all at once.\n\nNuke *[Verb]* — The process of dealing massive damage to the enemy all at once."
+  },
+  {
+    "id": "nuke-turn",
+    "name": "Nuke Turn",
+    "category": "Game Mechanics",
+    "slang": ["Burst Turn"],
+    "description": "The specific Turn during a battle where the player deals significantly more damage compared to the rest of the Turns, usually executed after preparing all necessary Buffs and Debuffs."
+  },
+  {
+    "id": "ocean-vanguard-luvencia",
+    "name": "Ocean Vanguard Luvencia",
+    "category": "Costume",
+    "rare_slang": ["OV Luv", "OV Luvencia", "Vanguard Luv", "Vanguard Luvencia", "Ocean Luv"],
+    "description": "[Ocean Vanguard](https://browndust2.miraheze.org/wiki/Luvencia/Ocean_Vanguard) is one of [Luvencia's](https://browndust2.miraheze.org/wiki/Luvencia) costumes. Used as a [[DPS]] and Self-Buffer."
+  },
+  {
+    "id": "olivier",
+    "name": "Olivier",
+    "category": "Character",
+    "slang": ["Oliver"],
+    "rare_slang": ["Olive", "Olive Oil", "Oli"],
+    "description": "[Olivier](https://browndust2.miraheze.org/wiki/Olivier) is a playable Light Character."
+  },
+  {
+    "id": "onsen-manager-liberta",
+    "name": "Onsen Manager Liberta",
+    "category": "Costume",
+    "slang": ["Onsen Liberta", "Onsen Lib", "OM Liberta"],
+    "rare_slang": ["OM Lib"],
+    "description": "[Onsen Manager](https://browndust2.miraheze.org/wiki/Liberta/Onsen_Manager) is one of [Liberta's](https://browndust2.miraheze.org/wiki/Liberta) costumes. Used as a Buffer."
+  },
+  {
+    "id": "onsen-practitioner-ventana",
+    "name": "Onsen Practitioner Ventana",
+    "category": "Costume",
+    "slang": ["Onsen Ventana", "Onsen Vent"],
+    "rare_slang": ["OP Ventana"],
+    "description": "[Onsen Practitioner](https://browndust2.miraheze.org/wiki/Ventana/Onsen_Practitioner) is one of [Ventana's](https://browndust2.miraheze.org/wiki/Ventana) costumes. Used as an Amplifier."
+  },
+  {
+    "id": "onsen-swordfighter-blade",
+    "name": "Onsen Swordfighter Blade",
+    "category": "Costume",
+    "slang": ["Onsen Blade"],
+    "rare_slang": ["Onsen Balde", "OS Blade"],
+    "description": "[Onsen Swordfighter](https://browndust2.miraheze.org/wiki/Blade/Onsen_Swordfighter) is one of [Blade's](https://browndust2.miraheze.org/wiki/Blade) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "overheat-levia",
+    "name": "Overheat Levia",
+    "category": "Costume",
+    "slang": ["OH Levia"],
+    "rare_slang": ["Cyberpunk Levia"],
+    "description": "[Overheat](https://browndust2.miraheze.org/wiki/Levia/Overheat) is one of [Levia's](https://browndust2.miraheze.org/wiki/Levia) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "peerless-javelin",
+    "name": "Peerless Javelin",
+    "category": "Gear",
+    "slang": ["Javelin"],
+    "rare_slang": ["ATK / ATK Weapon", "Double Flat ATK weapon"],
+    "description": "[Peerless Javelin](https://browndust2.miraheze.org/wiki/Peerless_Javelin) is a UR Craftable Weapon."
+  },
+  {
+    "id": "persona-of-slander",
+    "name": "Persona of Slander",
+    "category": "Character",
+    "slang": ["Persona", "Summon"],
+    "rare_slang": ["Light Blue Persona"],
+    "description": "Persona of Slander is a Summon Character from [Beach Vacation](https://browndust2.miraheze.org/wiki/Morpeah/Beach_Vacation) [Morpeah](https://browndust2.miraheze.org/wiki/Morpeah)."
+  },
+  {
+    "id": "persona-of-worship",
+    "name": "Persona of Worship",
+    "category": "Character",
+    "slang": ["Persona", "Summon"],
+    "description": "Persona of Worship is a Summon Character from [Beach Vacation](https://browndust2.miraheze.org/wiki/Morpeah/Beach_Vacation) [Morpeah](https://browndust2.miraheze.org/wiki/Morpeah)."
+  },
+  {
+    "id": "piercing-magic-bow-eleaneer",
+    "name": "Piercing Magic Bow Eleaneer",
+    "category": "Costume",
+    "rare_slang": ["Bow Eleaneer", "Bow Ele", "PMB Eleaneer"],
+    "description": "[Piercing Magic Bow](https://browndust2.miraheze.org/wiki/Eleaneer/Piercing_Magic_Bow) is one of [Eleaneer's](https://browndust2.miraheze.org/wiki/Eleaneer) costumes. Used as Dispel Costume."
+  },
+  {
+    "id": "player-vs-environment-content",
+    "name": "Player vs. Environment Content",
+    "category": "Content",
+    "slang": ["PvE"],
+    "description": "Player vs. Environment Content revolves around players fighting against environmental enemies."
+  },
+  {
+    "id": "player-vs-player-content",
+    "name": "Player vs. Player Content",
+    "category": "Content",
+    "slang": ["PvP"],
+    "description": "Player vs. Player Content revolves around players competing amongst each other directly. Consists of [Mirror Wars](https://botan14xd.github.io/BD2-Overview/content-packs/mirror-wars) and [Golden Colosseum](https://botan14xd.github.io/BD2-Overview/content-packs/gc/)."
+  },
+  {
+    "id": "pool-party-angelica",
+    "name": "Pool Party Angelica",
+    "category": "Costume",
+    "slang": ["PP Ange", "PP Angelica", "Pool Angelica", "Summer Angelica"],
+    "rare_slang": ["Pool Ange", "Summer Ange", "Beach Angelica", "Beach Ange"],
+    "description": "[Pool Party](https://browndust2.miraheze.org/wiki/Angelica/Pool_Party) is one of [Angelica's](https://browndust2.miraheze.org/wiki/Angelica) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "pool-party-gray",
+    "name": "Pool Party Gray",
+    "category": "Costume",
+    "slang": ["PP Gray", "Pool Gray", "Summer Gray"],
+    "rare_slang": ["Beach Gray"],
+    "description": "[Pool Party](https://browndust2.miraheze.org/wiki/Gray/Pool_Party) is one of [Gray's](https://browndust2.miraheze.org/wiki/Gray) costumes."
+  },
+  {
+    "id": "pool-party-justia",
+    "name": "Pool Party Justia",
+    "category": "Costume",
+    "slang": ["PP Justia", "Pool Justia"],
+    "rare_slang": ["Summer Justia", "Beach Justia"],
+    "description": "[Pool Party](https://browndust2.miraheze.org/wiki/Justia/Pool_Party) is one of [Justia's](https://browndust2.miraheze.org/wiki/Justia) costumes. Used as a [[Staller]]."
+  },
+  {
+    "id": "pool-party-lathel",
+    "name": "Pool Party Lathel",
+    "category": "Costume",
+    "slang": ["PP Lathel", "Pool Lathel"],
+    "rare_slang": ["Summer Lathel", "Beach Lathel"],
+    "description": "[Pool Party](https://browndust2.miraheze.org/wiki/Lathel/Pool_Party) is one of [Lathel's](https://browndust2.miraheze.org/wiki/Lathel) costumes. Primarily used as a low [[Chainer]] and Sub [[DPS]]."
+  },
+  {
+    "id": "pool-party-scheherazade",
+    "name": "Pool Party Scheherazade",
+    "category": "Costume",
+    "slang": ["PP Schera", "Pool Schera", "Summer Schera"],
+    "rare_slang": ["Pool Scheherazade", "Summer Scheherazade", "Beach Schera"],
+    "description": "[Pool Party](https://browndust2.miraheze.org/wiki/Scheherazade/Pool_Party) is one of [Scheherazade's](https://browndust2.miraheze.org/wiki/Scheherazade) costumes. Used as Dispel Costume."
+  },
+  {
+    "id": "poolside-fairy-refithea",
+    "name": "Poolside Fairy Refithea",
+    "category": "Costume",
+    "slang": ["PF Refi", "PP Refi", "Pool Refi", "Summer Refi"],
+    "rare_slang": ["Pool Refithea", "Summer Refithea", "Beach Refi"],
+    "description": "[Poolside Fairy](https://browndust2.miraheze.org/wiki/Refithea/Poolside_Fairy) is one of [Refithea's](https://browndust2.miraheze.org/wiki/Refithea) costumes. Used as a Buffer."
+  },
+  {
+    "id": "poolside-guardian-zenith",
+    "name": "Poolside Guardian Zenith",
+    "category": "Costume",
+    "slang": ["PG Zenith", "Pool Zenith", "Summer Zenith"],
+    "rare_slang": ["Beach Zenith"],
+    "description": "[Poolside Guardian](https://browndust2.miraheze.org/wiki/Zenith/Poolside_Guardian) is one of [Zenith's](https://browndust2.miraheze.org/wiki/Zenith) costumes. Used as a [[Chainer]] and Amplifier."
+  },
+  {
+    "id": "potential-liberation",
+    "name": "Potential Liberation",
+    "category": "Game Mechanics",
+    "slang": ["Pots"],
+    "rare_slang": ["Potlib", "Tree"],
+    "description": "[Potential Liberation](https://botan14xd.github.io/BD2-Overview/progression/potentials/) is a character progression feature offering a stats increase as well as direct skill enhancement."
+  },
+  {
+    "id": "powder-of-hope",
+    "name": "Powder of Hope",
+    "category": "Resource",
+    "slang": ["PoH", "Powder"],
+    "description": "[Powder of Hope](https://browndust2.miraheze.org/wiki/Powder_of_Hope) is a Resource which is mostly used for obtaining Costumes. Obtained from the Draw System.\n\nPowder *[Verb]* — to buy a Costume from [[Powder of Hope Shop]]."
+  },
+  {
+    "id": "powder-of-hope-shop",
+    "name": "Powder of Hope Shop",
+    "category": "Content",
+    "slang": ["PoH Shop"],
+    "rare_slang": ["PShop"],
+    "description": "[Powder of Hope Shop](https://browndust2.miraheze.org/wiki/Powder_of_Hope) is a Shop that uses [[Powder of Hope]] as currency."
+  },
+  {
+    "id": "pressure",
+    "name": "Pressure",
+    "category": "Game Mechanics",
+    "description": "Pressure is a Debuff that decreases Buff Efficiency. Refer to [Damage Formula](https://botan14xd.github.io/BD2-Overview/mechanics/damage-formula/#__tabbed_1_4) Page for more information."
+  },
+  {
+    "id": "priestess",
+    "name": "Priestess",
+    "category": "Character",
+    "slang": ["Priest"],
+    "description": "[Priestess](https://browndust2.miraheze.org/wiki/Priestess) is a playable Light Character."
+  },
+  {
+    "id": "prime-authority",
+    "name": "Prime Authority",
+    "category": "Gear",
+    "slang": ["Prime", "Flat ATK Glove"],
+    "rare_slang": ["ATK% / ATK Glove", "ATK / Flat ATK Glove", "PA"],
+    "description": "[Prime Authority](https://browndust2.miraheze.org/wiki/Prime_Authority) is a UR Craftable Glove."
+  },
+  {
+    "id": "promise-of-harmony",
+    "name": "Promise of Harmony",
+    "category": "Gear",
+    "rare_slang": ["CRate / HP% Accessory", "CRate / HP% Necklace", "CR / HP% Accessory", "CR / HP% Necklace"],
+    "description": "[Promise of Harmony](https://browndust2.miraheze.org/wiki/Promise_of_Harmony) is a UR Craftable Accessory."
+  },
+  {
+    "id": "promise-of-vengeance-lathel",
+    "name": "Promise of Vengeance Lathel",
+    "category": "Costume",
+    "slang": ["PoV Lathel", "Vengeance Lathel"],
+    "description": "[Promise of Vengeance](https://browndust2.miraheze.org/wiki/Lathel/Promise_of_Vengeance) is one of [Lathel's](https://browndust2.miraheze.org/wiki/Lathel) costumes. Primarily used as a [[DPS]]."
+  },
+  {
+    "id": "property",
+    "name": "Property",
+    "category": "Game Mechanics",
+    "slang": ["Prop", "Element"],
+    "description": "Property is one of the character's traits that increases damage dealt versus a weaker Property and reduces damage dealt versus a stronger one."
+  },
+  {
+    "id": "property-crystal",
+    "name": "Property Crystal",
+    "category": "Resource",
+    "slang": ["Water Crystal", "Fire Crystal", "Wind Crystal", "Light Crystal", "Dark Crystal"],
+    "keywords": ["crystals"],
+    "description": "Property Crystal is a collective term for the various elemental crystals (Water, Fire, Wind, Light, and Darkness) used for [Potential Liberation](https://botan14xd.github.io/BD2-Overview/progression/potentials/) of a Costume."
+  },
+  {
+    "id": "property-damage",
+    "name": "Property Damage",
+    "category": "Game Mechanics",
+    "slang": ["Prop Damage"],
+    "description": "Damage buffed with [[Property]] Advantage."
+  },
+  {
+    "id": "property-selective-draw-exchange-ticket",
+    "name": "Property Selective Draw Exchange Ticket",
+    "category": "Resource",
+    "slang": ["Property Ticket", "Prop Tix", "Proptix"],
+    "description": "[Property Selective Draw Exchange Ticket](https://browndust2.miraheze.org/wiki/Property_Selective_Draw_Exchange_Ticket) is a Resource that is used to obtain Costumes from a chosen [[Property]]."
+  },
+  {
+    "id": "prophetic-dream-darian",
+    "name": "Prophetic Dream Darian",
+    "category": "Costume",
+    "slang": ["Base Darian"],
+    "rare_slang": ["PD Darian"],
+    "description": "[Prophetic Dream](https://browndust2.miraheze.org/wiki/Darian/Prophetic_Dream) is one of [Darian's](https://browndust2.miraheze.org/wiki/Darian) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "pulls",
+    "name": "Pulls",
+    "category": "Resource",
+    "description": "Pulls are a collective term for [Draw Tickets](https://browndust2.miraheze.org/wiki/Draw_Ticket) and [Dia](https://browndust2.miraheze.org/wiki/Dia), used to obtain Costumes from Draw System."
+  },
+  {
+    "id": "pure-white-blessing-refithea",
+    "name": "Pure White Blessing Refithea",
+    "category": "Costume",
+    "slang": ["PWB Refi", "BRefi", "Bride Refi", "Bride Refithea"],
+    "rare_slang": ["PWB Refithea", "BRefithea"],
+    "description": "[Pure White Blessing](https://browndust2.miraheze.org/wiki/Refithea/Pure_White_Blessing) is one of [Refithea's](https://browndust2.miraheze.org/wiki/Refithea) costumes. Used as a Buffer."
+  },
+  {
+    "id": "queen-of-gluttis-granadair",
+    "name": "Queen of Gluttis Granadair",
+    "category": "Costume",
+    "slang": ["QoG Grana", "Base Grana", "QoG Granadair", "Base Granadair"],
+    "description": "[Queen of Gluttis](https://browndust2.miraheze.org/wiki/Granadair/Queen_of_Gluttis) is one of [Granadair's](https://browndust2.miraheze.org/wiki/Granadair) costumes. Used as a Buffer."
+  },
+  {
+    "id": "queen-of-signatures-michaela",
+    "name": "Queen of Signatures Michaela",
+    "category": "Costume",
+    "slang": ["QoS Michaela", "Office Michaela"],
+    "rare_slang": ["QoS Mich", "Office Mich"],
+    "description": "[Queen of Signatures](https://browndust2.miraheze.org/wiki/Michaela/Queen_of_Signatures) is one of [Michaela's](https://browndust2.miraheze.org/wiki/Michaela) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "rafina",
+    "name": "Rafina",
+    "category": "Character",
+    "slang": ["Raf"],
+    "description": "[Rafina](https://browndust2.miraheze.org/wiki/Rafina) is a playable Water Character."
+  },
+  {
+    "id": "rank-up-stars",
+    "name": "Rank-Up Stars",
+    "category": "Resource",
+    "slang": ["Stars"],
+    "description": "Stars are a collective term for the different tiers of Rank-Up Stars (ranging from ★1 to ★4) used to increase a character's maximum level cap."
+  },
+  {
+    "id": "rebellion",
+    "name": "Rebellion",
+    "category": "Gear",
+    "slang": ["CR Glove", "Crit Rate Glove", "Crit Glove"],
+    "rare_slang": ["CritRate Glove", "ATK / CR Glove", "ATK / CRate Glove"],
+    "description": "[Rebellion](https://browndust2.miraheze.org/wiki/Rebellion) is a UR Craftable Glove."
+  },
+  {
+    "id": "recommended-5-costume-selective-ticket",
+    "name": "Recommended ★5 Costume Selective Ticket",
+    "category": "Resource",
+    "slang": ["Rainbow Tix", "Rainbow Ticket", "Selective Ticket"],
+    "description": "[Recommended ★5 Costume Selective Ticket](https://browndust2.miraheze.org/wiki/Recommended_5-Star_Costume_Selective_Ticket) is a Resource allowing you to choose one Costume out of the suggested 12."
+  },
+  {
+    "id": "recruitment-contract",
+    "name": "Recruitment Contract",
+    "category": "Resource",
+    "slang": ["R. Contract", "Scroll"],
+    "keywords": ["Scrolls"],
+    "description": "Recruitment Contracts are a collective term for ★3, ★4 and ★5 Contracts, used for recruiting Costumes from the Pub."
+  },
+  {
+    "id": "red-riding-hood-rou",
+    "name": "Red Riding Hood Rou",
+    "category": "Costume",
+    "slang": ["RRH Rou", "Red Hat Rou"],
+    "rare_slang": ["Red Rou", "RR Rou", "RRou"],
+    "description": "[Red Riding Hood](https://browndust2.miraheze.org/wiki/Rou/Red_Riding_Hood) is one of [Rou's](https://browndust2.miraheze.org/wiki/Rou) costumes. Used as a Buffer."
+  },
+  {
+    "id": "refining-crystal",
+    "name": "Refining Crystal",
+    "category": "Resource",
+    "slang": ["RC"],
+    "rare_slang": ["Ref Crystal", "RCrystal"],
+    "keywords": ["crystals"],
+    "description": "[Refining Crystal](https://browndust2.miraheze.org/wiki/Refining_Crystal) is a Resource used to change Substats of the gear."
+  },
+  {
+    "id": "refining-powder",
+    "name": "Refining Powder",
+    "category": "Resource",
+    "slang": ["Powder"],
+    "description": "[Refining Powder](https://browndust2.miraheze.org/wiki/Refining_Powder) is a Resource used to upgrade Gear."
+  },
+  {
+    "id": "refining-stone",
+    "name": "Refining Stone",
+    "category": "Resource",
+    "slang": ["RS"],
+    "description": "[Refining Stone](https://browndust2.miraheze.org/wiki/Refining_Stone) is a Resource used to change Substats of the gear."
+  },
+  {
+    "id": "refithea",
+    "name": "Refithea",
+    "category": "Character",
+    "slang": ["Refi", "Ref"],
+    "description": "[Refithea](https://browndust2.miraheze.org/wiki/Refithea) is a playable Light Character."
+  },
+  {
+    "id": "ren-yamashiro",
+    "name": "Ren Yamashiro",
+    "category": "Character",
+    "slang": ["Ren"],
+    "description": "[Ren Yamashiro](https://browndust2.miraheze.org/wiki/Ren_Yamashiro) is a playable Light Character."
+  },
+  {
+    "id": "respected-master-roxy",
+    "name": "Respected Master Roxy",
+    "category": "Costume",
+    "slang": ["Base Roxy"],
+    "rare_slang": ["RM Roxy", "Master Roxy"],
+    "description": "[Respected Master](https://browndust2.miraheze.org/wiki/Roxy/Respected_Master) is one of [Roxy's](https://browndust2.miraheze.org/wiki/Roxy) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "retired-legend-olivier",
+    "name": "Retired Legend Olivier",
+    "category": "Costume",
+    "slang": ["RL Olivier"],
+    "rare_slang": ["Retired Olivier"],
+    "description": "[Retired Legend](https://browndust2.miraheze.org/wiki/Olivier/Retired_Legend) is one of [Olivier's](https://browndust2.miraheze.org/wiki/Olivier) costumes. Used as a Buffer and Chainer."
+  },
+  {
+    "id": "rigenette",
+    "name": "Rigenette",
+    "category": "Character",
+    "slang": ["Rigen"],
+    "description": "[Rigenette](https://browndust2.miraheze.org/wiki/Rigenette) is a playable Wind Character."
+  },
+  {
+    "id": "ring-of-fury",
+    "name": "Ring of Fury",
+    "category": "Gear",
+    "slang": ["CR Glove", "Crit Rate Glove", "Crit Glove"],
+    "rare_slang": ["CritRate Glove", "MATK / CR Glove", "MATK / CRate Glove", "RoF"],
+    "description": "[Ring of Fury](https://browndust2.miraheze.org/wiki/Ring_of_Fury) is a UR Craftable Glove."
+  },
+  {
+    "id": "ring-of-the-lake",
+    "name": "Ring of the Lake",
+    "category": "Gear",
+    "rare_slang": ["Flat HP Ring", "CDMG / HP Ring", "CritDMG / HP Ring"],
+    "description": "[Ring of the Lake](https://browndust2.miraheze.org/wiki/Ring_of_the_Lake) is a UR Craftable Accessory."
+  },
+  {
+    "id": "robin-hood-zenith",
+    "name": "Robin Hood Zenith",
+    "category": "Costume",
+    "slang": ["RH Zenith"],
+    "rare_slang": ["Robin Zenith", "Fairy Tale Zenith", "Hood Zenith"],
+    "description": "[Robin Hood](https://browndust2.miraheze.org/wiki/Zenith/Robin_Hood) is one of [Zenith's](https://browndust2.miraheze.org/wiki/Zenith) costumes. Used as a [[Chainer]] and Amplifier."
+  },
+  {
+    "id": "sacred-justia",
+    "name": "Sacred Justia",
+    "category": "Character",
+    "slang": ["Bustia", "SJustia"],
+    "rare_slang": ["Winged Justia"],
+    "description": "[Sacred Justia](https://browndust2.miraheze.org/wiki/Sacred_Justia) is a playable Light Character."
+  },
+  {
+    "id": "sage-of-blue-clouds-olstein",
+    "name": "Sage of Blue Clouds Olstein",
+    "category": "Costume",
+    "slang": ["Sage Olstein"],
+    "rare_slang": ["SoBC Olstein", "SBC Olstein"],
+    "description": "[Sage of Blue Clouds](https://browndust2.miraheze.org/wiki/Olstein/Sage_of_Blue_Clouds) is one of [Olstein's](https://browndust2.miraheze.org/wiki/Olstein) costumes."
+  },
+  {
+    "id": "savage-warrior-aquila",
+    "name": "Savage Warrior Aquila",
+    "category": "Costume",
+    "slang": ["Base Aquila"],
+    "description": "[Savage Warrior](https://browndust2.miraheze.org/wiki/Aquila/Savage_Warrior) is one of [Aquila's](https://browndust2.miraheze.org/wiki/Aquila) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "scale-of-the-sea-god",
+    "name": "Scale of the Sea God",
+    "category": "Gear",
+    "slang": ["Flat HP Armor"],
+    "rare_slang": ["DEF / Flat HP Armor", "DEF / HP Armor"],
+    "description": "[Scale of the Sea God](https://browndust2.miraheze.org/wiki/Scale_of_the_Sea_God) is a UR Craftable Armor."
+  },
+  {
+    "id": "scheherazade",
+    "name": "Scheherazade",
+    "category": "Character",
+    "slang": ["Schera", "Sche", "Schehe"],
+    "description": "[Scheherazade](https://browndust2.miraheze.org/wiki/Scheherazade) is a playable Water Character."
+  },
+  {
+    "id": "school-queen-emma",
+    "name": "School Queen Emma",
+    "category": "Costume",
+    "slang": ["School Emma"],
+    "rare_slang": ["SQ Emma", "Queen Emma"],
+    "description": "[School Queen](https://browndust2.miraheze.org/wiki/Emma/School_Queen) is one of [Emma's](https://browndust2.miraheze.org/wiki/Emma) costumes."
+  },
+  {
+    "id": "sealed-desires-aquila",
+    "name": "Sealed Desires Aquila",
+    "category": "Costume",
+    "slang": ["SD Aquila", "Halloween Aquila"],
+    "description": "[Sealed Desires](https://browndust2.miraheze.org/wiki/Aquila/Sealed_Desires) is one of [Aquila's](https://browndust2.miraheze.org/wiki/Aquila) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "selective-draw-ticket",
+    "name": "Selective Draw Ticket",
+    "category": "Resource",
+    "slang": ["Purple Tix", "Purple Tickets", "Selective Tix", "Selective Tickets"],
+    "rare_slang": ["Pink Tickets"],
+    "description": "[Selective Draw Ticket](https://browndust2.miraheze.org/wiki/Selective_Draw_Ticket) is a Resource used to obtain Costumes or Gear from specific Banners."
+  },
+  {
+    "id": "shackle-of-treachery",
+    "name": "Shackle of Treachery",
+    "category": "Gear",
+    "slang": ["Shackle", "MATK% Glove"],
+    "rare_slang": ["MATK% / MATK% Glove", "Double MATK% Glove", "SoT"],
+    "description": "[Shackle of Treachery](https://browndust2.miraheze.org/wiki/Shackle_of_Treachery) is a UR Craftable Glove."
+  },
+  {
+    "id": "shadow-bunny-eleaneer",
+    "name": "Shadow Bunny Eleaneer",
+    "category": "Costume",
+    "slang": ["Bunny Eleaneer"],
+    "rare_slang": ["Bunny Ele", "BEleaneer"],
+    "description": "[Shadow Bunny](https://browndust2.miraheze.org/wiki/Eleaneer/Shadow_Bunny) is one of [Eleaneer's](https://browndust2.miraheze.org/wiki/Eleaneer) costumes. Used as a Buffer."
+  },
+  {
+    "id": "shadowed-dream-sonya",
+    "name": "Shadowed Dream Sonya",
+    "category": "Costume",
+    "slang": ["Base Sonya"],
+    "rare_slang": ["SD Sonya"],
+    "description": "[Shadowed Dream](https://browndust2.miraheze.org/wiki/Sonya/Shadowed_Dream) is one of [Sonya's](https://browndust2.miraheze.org/wiki/Sonya) costumes. Used as an Amplifier and [[DPS]]."
+  },
+  {
+    "id": "shattered-dream-palette",
+    "name": "Shattered Dream Palette",
+    "category": "Costume",
+    "slang": ["Base Palette"],
+    "description": "[Shattered Dream](https://browndust2.miraheze.org/wiki/Palette/Shattered_Dream) is one of [Palette's](https://browndust2.miraheze.org/wiki/Palette) costumes. Used as a [[DPS]] and Support."
+  },
+  {
+    "id": "shrine-maiden-of-purification-granadair",
+    "name": "Shrine Maiden of Purification Granadair",
+    "category": "Costume",
+    "slang": ["Shrine Grana", "Shrine Granadair"],
+    "rare_slang": ["SMoP", "SMoP Grana", "SMoP Granadair"],
+    "description": "[Shrine Maiden of Purification](https://browndust2.miraheze.org/wiki/Granadair/Shrine_Maiden_of_Purification) is one of [Granadair's](https://browndust2.miraheze.org/wiki/Granadair) costumes. Used as a Buffer."
+  },
+  {
+    "id": "skill-points",
+    "name": "Skill Points",
+    "category": "Game Mechanics",
+    "slang": ["SP"],
+    "description": "Skill Points, used to activate Costume abilities."
+  },
+  {
+    "id": "slime",
+    "name": "Slime",
+    "category": "Resource",
+    "keywords": ["Slimes"],
+    "description": "Slimes are a collective term for Red, Blue, and Yellow Slimes, which are used as EXP consumables to level up Characters."
+  },
+  {
+    "id": "snow-white-ventana",
+    "name": "Snow White Ventana",
+    "category": "Costume",
+    "rare_slang": ["SW Ventana", "SW Vent", "Snow Ventana"],
+    "description": "[Snow White](https://browndust2.miraheze.org/wiki/Ventana/Snow_White) is one of [Ventana's](https://browndust2.miraheze.org/wiki/Ventana) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "solar-brilliance",
+    "name": "Solar Brilliance",
+    "category": "Gear",
+    "slang": ["Flat HP Helm"],
+    "rare_slang": ["MRES / Flat HP Helm", "MRES / HP Helm"],
+    "description": "[Solar Brilliance](https://browndust2.miraheze.org/wiki/Solar_Brilliance) is a UR Craftable Helmet."
+  },
+  {
+    "id": "sonya",
+    "name": "Sonya",
+    "category": "Character",
+    "slang": ["Tanya"],
+    "description": "[Sonya](https://browndust2.miraheze.org/wiki/Sonya) is a playable Darkness Character."
+  },
+  {
+    "id": "sp-generation",
+    "name": "SP Generation",
+    "category": "Game Mechanics",
+    "slang": ["SP Gen"],
+    "description": "The process of recovering [[SP]] to the team by a specific costume."
+  },
+  {
+    "id": "sp-generator",
+    "name": "SP Generator",
+    "category": "Game Mechanics",
+    "slang": ["SP Battery", "Battery"],
+    "rare_slang": ["SP Gen"],
+    "description": "An SP Generator is a costume that recovers [[SP]] to the team."
+  },
+  {
+    "id": "spark-of-rampage",
+    "name": "Spark of Rampage",
+    "category": "Resource",
+    "slang": ["Spark"],
+    "keywords": ["sparks"],
+    "description": "[Spark of Rampage](https://browndust2.miraheze.org/wiki/Spark_of_Rampage) is a Resource used to upgrade the [Burst](https://botan14xd.github.io/BD2-Overview/progression/burst/) of Costumes."
+  },
+  {
+    "id": "sr-exclusive-gear",
+    "name": "SR Exclusive Gear",
+    "category": "Gear",
+    "slang": ["SREX", "SR EX"],
+    "description": "SR [Exclusive Gear](https://botan14xd.github.io/BD2-Overview/progression/gear/#exclusive-gear) is a type of Gear that can be equipped only by a specific Character."
+  },
+  {
+    "id": "staller",
+    "name": "Staller",
+    "category": "Game Mechanics",
+    "description": "A Character or Costume whose job is to make the fight as long as possible, stalling it."
+  },
+  {
+    "id": "starlight-guardian-tyr",
+    "name": "Starlight Guardian Tyr",
+    "category": "Costume",
+    "slang": ["Base Tyr"],
+    "rare_slang": ["SG Tyr", "Guardian Tyr"],
+    "description": "[Starlight Guardian](https://browndust2.miraheze.org/wiki/Tyr/Starlight_Guardian) is one of [Tyr's](https://browndust2.miraheze.org/wiki/Tyr) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "stat-reduction",
+    "name": "Stat Reduction",
+    "category": "Game Mechanics",
+    "slang": ["Shred"],
+    "description": "Stat ([[ATK]], [[MATK]], [[DEF]], [[MRES]]) reduction, mostly by an Ability."
+  },
+  {
+    "id": "steel-engine-rafina",
+    "name": "Steel Engine Rafina",
+    "category": "Costume",
+    "slang": ["Base Rafina"],
+    "rare_slang": ["SE Raf", "SE Rafina"],
+    "description": "[Steel Engine](https://browndust2.miraheze.org/wiki/Rafina/Steel_Engine) is one of [Rafina's](https://browndust2.miraheze.org/wiki/Rafina) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "story-pack",
+    "name": "Story Pack",
+    "category": "Content",
+    "slang": ["Story", "Chapter", "Ch"],
+    "rare_slang": ["SP"],
+    "description": "Story Packs are a specific pack type, set in the original universe of the main story."
+  },
+  {
+    "id": "stray-cat-rou",
+    "name": "Stray Cat Rou",
+    "category": "Costume",
+    "rare_slang": ["SC Rou", "Half Anni Rou"],
+    "description": "[Stray Cat](https://browndust2.miraheze.org/wiki/Rou/Stray_Cat) is one of [Rou's](https://browndust2.miraheze.org/wiki/Rou) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "summer-vacation-dalvi",
+    "name": "Summer Vacation Dalvi",
+    "category": "Costume",
+    "slang": ["Summer Dalvi"],
+    "rare_slang": ["SV Dalvi", "Beach Dalvi", "Bikini Dalvi"],
+    "description": "[Summer Vacation](https://browndust2.miraheze.org/wiki/Dalvi/Summer_Vacation) is one of [Dalvi's](https://browndust2.miraheze.org/wiki/Dalvi) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "sunny-inn-hand-helena",
+    "name": "Sunny Inn Hand Helena",
+    "category": "Costume",
+    "slang": ["Sunny Helena"],
+    "rare_slang": ["Sunny Inn Helena", "SIH Helena"],
+    "description": "[Sunny Inn Hand](https://browndust2.miraheze.org/wiki/Helena/Sunny_Inn_Hand) is one of [Helena](https://browndust2.miraheze.org/wiki/Helena) costumes. Used as a Buffer."
+  },
+  {
+    "id": "sword-breaker-alec",
+    "name": "Sword Breaker Alec",
+    "category": "Costume",
+    "rare_slang": ["SB Alec"],
+    "description": "[Sword Breaker](https://browndust2.miraheze.org/wiki/Alec/Sword_Breaker) is one of [Alec's](https://browndust2.miraheze.org/wiki/Alec) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "sword-maiden",
+    "name": "Sword Maiden",
+    "category": "Character",
+    "slang": ["SM", "Maiden"],
+    "description": "[Sword Maiden](https://browndust2.miraheze.org/wiki/Sword_Maiden) is a playable Light Character."
+  },
+  {
+    "id": "sylvia",
+    "name": "Sylvia",
+    "category": "Character",
+    "slang": ["Sylv"],
+    "description": "[Sylvia](https://browndust2.miraheze.org/wiki/Sylvia) is a playable Water Character."
+  },
+  {
+    "id": "taros-tactical-manual",
+    "name": "Taros Tactical Manual",
+    "category": "Content",
+    "slang": ["TTM", "Tac Manual", "Taros Manual"],
+    "description": "Taros Tactical Manual is content focusing on completing battles created as puzzles."
+  },
+  {
+    "id": "tear-of-goddess",
+    "name": "Tear of Goddess",
+    "category": "Resource",
+    "slang": ["Tear", "ToG"],
+    "description": "[Tear of Goddess](https://browndust2.miraheze.org/wiki/Tear_of_Goddess) is a Resource used to upgrade [Potential Liberation](https://botan14xd.github.io/BD2-Overview/progression/potentials/) of a Costume."
+  },
+  {
+    "id": "tenka-izumo",
+    "name": "Tenka Izumo",
+    "category": "Character",
+    "slang": ["Tenka"],
+    "description": "[Tenka Izumo](https://browndust2.miraheze.org/wiki/Tenka_Izumo) is a playable Darkness Character."
+  },
+  {
+    "id": "teresse",
+    "name": "Teresse",
+    "category": "Character",
+    "slang": ["Teres", "Tere"],
+    "description": "[Teresse](https://browndust2.miraheze.org/wiki/Teresse) is a playable Water Character."
+  },
+  {
+    "id": "the-curse-celia",
+    "name": "The Curse Celia",
+    "category": "Costume",
+    "slang": ["Base Celia"],
+    "rare_slang": ["TC Celia", "CCelia"],
+    "description": "[The Curse](https://browndust2.miraheze.org/wiki/Celia/The_Curse) is one of [Celia's](https://browndust2.miraheze.org/wiki/Celia) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "the-destruction-alec",
+    "name": "The Destruction Alec",
+    "category": "Costume",
+    "rare_slang": ["TD Alec"],
+    "description": "[The Destruction](https://browndust2.miraheze.org/wiki/Alec/The_Destruction) is one of [Alec's](https://browndust2.miraheze.org/wiki/Alec) costumes. Used as a [[PvP]] Costume."
+  },
+  {
+    "id": "the-dimension-witch-eclipse",
+    "name": "The Dimension Witch Eclipse",
+    "category": "Costume",
+    "slang": ["Base Eclipse"],
+    "rare_slang": ["DW Eclipse", "TDW Eclipse"],
+    "description": "[The Dimension Witch](https://browndust2.miraheze.org/wiki/Eclipse/The_Dimension_Witch) is one of [Eclipse's](https://browndust2.miraheze.org/wiki/Eclipse) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "the-empress-of-the-ocean-rubia",
+    "name": "The Empress of the Ocean Rubia",
+    "category": "Costume",
+    "slang": ["Pirate Rubia", "Empress Rubia"],
+    "rare_slang": ["EO Rubia"],
+    "description": "[Empress of the Ocean](https://browndust2.miraheze.org/wiki/Rubia/Empress_of_the_Ocean) is one of [Rubia's](https://browndust2.miraheze.org/wiki/Rubia) costumes. Used as [[DEF]] Shredder and [[Chainer]]."
+  },
+  {
+    "id": "the-fallen-angelica",
+    "name": "The Fallen Angelica",
+    "category": "Costume",
+    "slang": ["Base Ange", "Base Angelica"],
+    "rare_slang": ["FAngelica", "TF Angelica"],
+    "description": "[The Fallen](https://browndust2.miraheze.org/wiki/Angelica/The_Fallen) is one of [Angelica's](https://browndust2.miraheze.org/wiki/Angelica) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "the-fiend-scholar-olstein",
+    "name": "The Fiend Scholar Olstein",
+    "category": "Costume",
+    "slang": ["Base Olstein"],
+    "rare_slang": ["Scholar Olstein", "FS Olstein"],
+    "description": "[The Fiend Scholar](https://browndust2.miraheze.org/wiki/Olstein/The_Fiend_Scholar) is one of [Olstein's](https://browndust2.miraheze.org/wiki/Olstein) costumes. Used as an [[SP Battery]] and Support."
+  },
+  {
+    "id": "the-gluttonous-refithea",
+    "name": "The Gluttonous Refithea",
+    "category": "Costume",
+    "slang": ["Base Refi", "Base Refithea"],
+    "rare_slang": ["TG Refi", "TG Refithea"],
+    "description": "[The Gluttonous](https://browndust2.miraheze.org/wiki/Refithea/The_Gluttonous) is one of [Refithea's](https://browndust2.miraheze.org/wiki/Refithea) costumes. Used as a Buffer."
+  },
+  {
+    "id": "the-lapis-witch-scheherazade",
+    "name": "The Lapis Witch Scheherazade",
+    "category": "Costume",
+    "slang": ["LW Scheherazade", "LW Schera", "Base Schera"],
+    "description": "[The Lapis Witch](https://browndust2.miraheze.org/wiki/Scheherazade/The_Lapis_Witch) is one of [Scheherazade's](https://browndust2.miraheze.org/wiki/Scheherazade) costumes. Primarily used as a Dispel costume."
+  },
+  {
+    "id": "the-magic-school-professor-scheherazade",
+    "name": "The Magic School Professor Scheherazade",
+    "category": "Costume",
+    "slang": ["Prof Schera", "Professor Schera"],
+    "rare_slang": ["MSP Schera", "Prof Scheherazade"],
+    "description": "[Magic School Professor](https://browndust2.miraheze.org/wiki/Scheherazade/Magic_School_Professor) is one of [Scheherazade's](https://browndust2.miraheze.org/wiki/Scheherazade) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "the-sharpshooter-of-the-mist-gray",
+    "name": "The Sharpshooter of the Mist Gray",
+    "category": "Costume",
+    "slang": ["Base Gray"],
+    "rare_slang": ["Sharpshooter Gray", "Mist Gray"],
+    "description": "[The Sharpshooter of the Mist](https://browndust2.miraheze.org/wiki/Gray/The_Sharpshooter_of_the_Mist) is one of [Gray's](https://browndust2.miraheze.org/wiki/Gray) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "the-soul-wager",
+    "name": "The Soul Wager",
+    "category": "Content",
+    "slang": ["Soul Wager"],
+    "rare_slang": ["TSW", "SW"],
+    "description": "[The Soul Wager](https://botan14xd.github.io/BD2-Overview/content-packs/soul-wager/) is an auto battler inventory management Content Pack."
+  },
+  {
+    "id": "the-sword-queen-sylvia",
+    "name": "The Sword Queen Sylvia",
+    "category": "Costume",
+    "slang": ["TSQ Sylvia", "SQ Sylvia"],
+    "rare_slang": ["SQ Sylv"],
+    "description": "[The Sword Queen](https://browndust2.miraheze.org/wiki/Sylvia/The_Sword_Queen) is one of [Sylvia's](https://browndust2.miraheze.org/wiki/Sylvia) costumes. Used as a Self-Buffer and [[DPS]]."
+  },
+  {
+    "id": "the-void-granhildr",
+    "name": "The Void Granhildr",
+    "category": "Costume",
+    "slang": ["Base Gran", "Base Granhildr"],
+    "rare_slang": ["TV Granhildr"],
+    "description": "[The Void](https://browndust2.miraheze.org/wiki/Granhildr/The_Void) is one of [Granhildr's](https://browndust2.miraheze.org/wiki/Granhildr) costumes. Used as a [[PvP]] Tank."
+  },
+  {
+    "id": "thorn-of-the-desert-rubia",
+    "name": "Thorn of the Desert Rubia",
+    "category": "Costume",
+    "slang": ["Base Rubia"],
+    "rare_slang": ["Thorn Rubia", "Desert Rubia"],
+    "description": "[Thorn of the Desert](https://browndust2.miraheze.org/wiki/Rubia/Thorn_of_the_Desert) is one of [Rubia's](https://browndust2.miraheze.org/wiki/Rubia) costumes. Used as [[DoT]] [[DPS]]."
+  },
+  {
+    "id": "top-idol-helena",
+    "name": "Top Idol Helena",
+    "category": "Costume",
+    "slang": ["Base Helena"],
+    "rare_slang": ["TI Helena"],
+    "description": "[Top Idol](https://browndust2.miraheze.org/wiki/Helena/Top_Idol) is one of [Helena's](https://browndust2.miraheze.org/wiki/Helena) costumes. Used as a Support."
+  },
+  {
+    "id": "tower-of-desire",
+    "name": "Tower of Desire",
+    "category": "Content",
+    "slang": ["ToD", "Desire"],
+    "description": "[Tower of Desire](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle#tower-of-desire) is one of the towers inside the [Evil Castle](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle), offering one-time clear content."
+  },
+  {
+    "id": "tower-of-jealousy",
+    "name": "Tower of Jealousy",
+    "category": "Content",
+    "slang": ["ToJ", "Jealousy"],
+    "description": "[Tower of Jealousy](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle#tower-of-jealousy) is one of the towers inside the [Evil Castle](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle), offering one-time clear content."
+  },
+  {
+    "id": "tower-of-pride",
+    "name": "Tower of Pride",
+    "category": "Content",
+    "slang": ["ToP", "Pride"],
+    "description": "[Tower of Pride](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle#tower-of-pride) is one of the towers inside the [Evil Castle](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle), offering one-time clear content."
+  },
+  {
+    "id": "tower-of-salvation",
+    "name": "Tower of Salvation",
+    "category": "Content",
+    "slang": ["ToS", "Salvation", "Roguelike"],
+    "description": "[Tower of Salvation](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle#tower-of-salvation) is one of the towers inside the [Evil Castle](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle), offering repetitive rogue-like content."
+  },
+  {
+    "id": "tower-of-wrath",
+    "name": "Tower of Wrath",
+    "category": "Content",
+    "slang": ["ToW", "Wrath"],
+    "description": "[Tower of Wrath](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle#tower-of-wrath) is one of the towers inside the [Evil Castle](https://botan14xd.github.io/BD2-Overview/content-packs/evil-castle), offering one-time clear content."
+  },
+  {
+    "id": "track-and-field-captain-levia",
+    "name": "Track and Field Captain Levia",
+    "category": "Costume",
+    "slang": ["TnF Levia", "Track Levia"],
+    "rare_slang": ["Sport Levia", "Field Levia"],
+    "description": "[Track and Field Captain](https://browndust2.miraheze.org/wiki/Levia/Track_and_Field_Captain) is one of [Levia's](https://browndust2.miraheze.org/wiki/Levia) costumes. Used as an Amplifier."
+  },
+  {
+    "id": "track-and-field-team-loen",
+    "name": "Track and Field Team Loen",
+    "category": "Costume",
+    "slang": ["Track Loen", "TnF Loen", "Sports Loen"],
+    "description": "[Track and Field Team](https://browndust2.miraheze.org/wiki/Loen/Track_and_Field_Team) is one of [Loen's](https://browndust2.miraheze.org/wiki/Loen) costumes. Used as a Self-Buff Costume and [[DPS]]."
+  },
+  {
+    "id": "travel-gods-friend",
+    "name": "Travel God's Friend",
+    "category": "Gear",
+    "slang": ["Staff", "MATK/CDMG Weapon"],
+    "rare_slang": ["CDMG Staff", "TGF", "UR Staff"],
+    "description": "[Travel God's Friend](https://browndust2.miraheze.org/wiki/Travel_God's_Friend) is a UR Craftable Weapon."
+  },
+  {
+    "id": "tricky-lover-dalvi",
+    "name": "Tricky Lover Dalvi",
+    "category": "Costume",
+    "rare_slang": ["TL Dalvi"],
+    "description": "[Tricky Lover](https://browndust2.miraheze.org/wiki/Dalvi/Tricky_Lover) is one of [Dalvi's](https://browndust2.miraheze.org/wiki/Dalvi) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "undefeated-glory",
+    "name": "Undefeated Glory",
+    "category": "Gear",
+    "slang": ["Flat HP Helm"],
+    "rare_slang": ["DEF / Flat HP Helm", "DEF / HP Helm"],
+    "description": "[Undefeated Glory](https://browndust2.miraheze.org/wiki/Undefeated_Glory) is a UR Craftable Helmet."
+  },
+  {
+    "id": "unraveling-mummy-nekyndalia",
+    "name": "Unraveling Mummy Nekyndalia",
+    "category": "Costume",
+    "slang": ["Mummy Neky"],
+    "rare_slang": ["Mummy Nekyn", "Halloween Neky"],
+    "description": "[Unraveling Mummy](https://browndust2.miraheze.org/wiki/Nekyndalia/Unraveling_Mummy) is one of [Nekyndalia's](https://browndust2.miraheze.org/wiki/Nekyndalia) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "ur-exclusive-gear",
+    "name": "UR Exclusive Gear",
+    "category": "Gear",
+    "slang": ["UREX", "UR EX", "Signature Weapon"],
+    "rare_slang": ["Signature Gear", "Signa"],
+    "description": "UR [Exclusive Gear](https://botan14xd.github.io/BD2-Overview/progression/gear/#exclusive-gear) is a type of Gear that can be equipped only by a specific Character."
+  },
+  {
+    "id": "vanguard-gray",
+    "name": "Vanguard Gray",
+    "category": "Costume",
+    "rare_slang": ["Van Gray"],
+    "description": "[Vanguard](https://browndust2.miraheze.org/wiki/Gray/Vanguard) is one of [Gray's](https://browndust2.miraheze.org/wiki/Gray) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "vault",
+    "name": "Vault",
+    "category": "Game Mechanics",
+    "slang": ["Skip"],
+    "description": "Vault is one of two possible targeting options for a Character. It targets the second Character in a Column if possible."
+  },
+  {
+    "id": "venaka",
+    "name": "Venaka",
+    "category": "Character",
+    "rare_slang": ["Vena"],
+    "description": "[Venaka](https://browndust2.miraheze.org/wiki/Venaka) is a playable Wind Character."
+  },
+  {
+    "id": "venomous-touch",
+    "name": "Venomous Touch",
+    "category": "Gear",
+    "slang": ["VT", "CDMG / CDMG Ring"],
+    "rare_slang": ["Double CDMG Accessory", "CDMG / CDMG Necklace", "Venom Touch"],
+    "description": "[Venomous Touch](https://browndust2.miraheze.org/wiki/Venomous_Touch) is a UR Craftable Accessory."
+  },
+  {
+    "id": "ventana",
+    "name": "Ventana",
+    "category": "Character",
+    "slang": ["Vent"],
+    "rare_slang": ["Tanya", "Vena"],
+    "description": "[Ventana](https://browndust2.miraheze.org/wiki/Ventana) is a playable Light Character."
+  },
+  {
+    "id": "very-front",
+    "name": "Very Front",
+    "category": "Game Mechanics",
+    "rare_slang": ["VF"],
+    "description": "Very Front is one of two possible targeting options for a Character. It targets the first Character in a Column."
+  },
+  {
+    "id": "violent-student-kry",
+    "name": "Violent Student Kry",
+    "category": "Costume",
+    "slang": ["School Kry"],
+    "rare_slang": ["VS Kry"],
+    "description": "[Violent Student](https://browndust2.miraheze.org/wiki/Kry/Violent_Student) is one of [Kry's](https://browndust2.miraheze.org/wiki/Kry) costumes. Used as a Knockback Costume."
+  },
+  {
+    "id": "vulnerability",
+    "name": "Vulnerability",
+    "category": "Game Mechanics",
+    "slang": ["Vuln", "Amp"],
+    "description": "Vulnerability is a debuff that increases incoming damage."
+  },
+  {
+    "id": "warmth-of-the-brazier",
+    "name": "Warmth of the Brazier",
+    "category": "Gear",
+    "rare_slang": ["CRate Accessory", "CR / CR Necklace", "CRate Necklace", "Double CR Necklace"],
+    "description": "[Warmth of the Brazier](https://browndust2.miraheze.org/wiki/Warmth_of_the_Brazier) is a UR Craftable Accessory."
+  },
+  {
+    "id": "water-park-queen-wilhelmina",
+    "name": "Water Park Queen Wilhelmina",
+    "category": "Costume",
+    "slang": ["Summer Wilhelmina"],
+    "rare_slang": ["WPQ Wilhelmina", "WP Wilhelmina", "WPQ Wilh"],
+    "description": "[Water Park Queen](https://browndust2.miraheze.org/wiki/Wilhelmina/Water_Park_Queen) is one of [Wilhelmina's](https://browndust2.miraheze.org/wiki/Wilhelmina) costumes. Used as a [[Chainer]]."
+  },
+  {
+    "id": "weak-point",
+    "name": "Weak Point",
+    "category": "Game Mechanics",
+    "description": "Weak Point is a Boss Tile in Fiend Hunter and Guild Raid that receives increased damage."
+  },
+  {
+    "id": "white-cat-rou",
+    "name": "White Cat Rou",
+    "category": "Costume",
+    "slang": ["Base Rou"],
+    "rare_slang": ["WC Rou"],
+    "description": "[White Cat](https://browndust2.miraheze.org/wiki/Rou/White_Cat) is one of [Rou's](https://browndust2.miraheze.org/wiki/Rou) costumes."
+  },
+  {
+    "id": "white-reaper-justia",
+    "name": "White Reaper Justia",
+    "category": "Costume",
+    "slang": ["WR Justia", "Base Justia"],
+    "description": "[White Reaper](https://browndust2.miraheze.org/wiki/Justia/White_Reaper) is one of [Justia's](https://browndust2.miraheze.org/wiki/Justia) costumes. Used as a [[DPS]]."
+  },
+  {
+    "id": "whitebolt-yuri",
+    "name": "Whitebolt Yuri",
+    "category": "Costume",
+    "slang": ["WB Yuri"],
+    "description": "[Whitebolt](https://browndust2.miraheze.org/wiki/Yuri/Whitebolt) is one of [Yuri's](https://browndust2.miraheze.org/wiki/Yuri) costumes."
+  },
+  {
+    "id": "wild-dog-luvencia",
+    "name": "Wild Dog Luvencia",
+    "category": "Costume",
+    "slang": ["WD Luvencia"],
+    "rare_slang": ["WD Luven"],
+    "description": "[Wild Dog](https://browndust2.miraheze.org/wiki/Luvencia/Wild_Dog) is one of [Luvencia's](https://browndust2.miraheze.org/wiki/Luvencia) costumes. Used as a [[Chainer]] and [[DPS]]."
+  },
+  {
+    "id": "wilhelmina",
+    "name": "Wilhelmina",
+    "category": "Character",
+    "slang": ["Wilh"],
+    "description": "[Wilhelmina](https://browndust2.miraheze.org/wiki/Wilhelmina) is a playable Water Character."
+  },
+  {
+    "id": "wind-dancer-venaka",
+    "name": "Wind Dancer Venaka",
+    "category": "Costume",
+    "slang": ["WD Venaka", "Dancer Venaka"],
+    "description": "[Wind Dancer](https://browndust2.miraheze.org/wiki/Venaka/Wind_Dancer) is one of [Venaka's](https://browndust2.miraheze.org/wiki/Venaka) costumes. Used as an Amplifier."
+  },
+  {
+    "id": "young-lady-blade",
+    "name": "Young Lady Blade",
+    "category": "Costume",
+    "slang": ["Young Blade", "YBlade", "YL Blade"],
+    "description": "[Young Lady](https://browndust2.miraheze.org/wiki/Blade/Young_Lady) is one of [Blade's](https://browndust2.miraheze.org/wiki/Blade) costumes. Used as a [[DPS]] and Amplifier."
+  },
+  {
+    "id": "your-very-own-cat-eris",
+    "name": "Your Very Own Cat Eris",
+    "category": "Costume",
+    "slang": ["Cat Eris"],
+    "rare_slang": ["YVOC Eris"],
+    "description": "[Your Very Own Cat](https://browndust2.miraheze.org/wiki/Eris/Your_Very_Own_Cat) is one of [Eris's](https://browndust2.miraheze.org/wiki/Eris) costumes. Used as an Amplifier."
+  },
+  {
+    "id": "yozakura",
+    "name": "Yozakura",
+    "category": "Character",
+    "slang": ["Yoza"],
+    "description": "[Yozakura](https://browndust2.miraheze.org/wiki/Yozakura) is a playable Wind Character."
+  },
+  {
+    "id": "zenith",
+    "name": "Zenith",
+    "category": "Character",
+    "slang": ["Zen"],
+    "description": "[Zenith](https://browndust2.miraheze.org/wiki/Zenith) is a playable Wind Character."
+  }
+]
