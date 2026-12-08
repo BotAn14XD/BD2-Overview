@@ -101,7 +101,7 @@ extra_css:
   - stylesheets/interactions.css
   - stylesheets/winter.css
   - stylesheets/packages.css
-  - stylesheets/gear-presets.css
+  #- stylesheets/gear-presets.css
   - assets/katex/katex.min.css
 extra_javascript:
   - javascripts/main.js
@@ -118,12 +118,12 @@ extra_javascript:
   - javascripts/winter.js
   - path: javascripts/interactions.mjs
     type: module
-  - path: javascripts/gear-presets.mjs
-    type: module
-  - path: javascripts/gear-engine.mjs
-    type: module
-  - path: javascripts/gear-render.mjs
-    type: module
+  #- path: javascripts/gear-presets.mjs
+  #  type: module
+  #- path: javascripts/gear-engine.mjs
+  #  type: module
+  #- path: javascripts/gear-render.mjs
+  #  type: module
   - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js
 plugins:
   - search
