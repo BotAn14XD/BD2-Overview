@@ -7,7 +7,7 @@ hero: assets/images/site-assets/index-pc-nav-40.avif
 icon: material/shield
 
 ---
-![Territory Defense](../assets/images/site-assets/index-pc-nav-20.avif){: .card-header-img fetchpriority=high loading=eager }
+![Territory Defense](../assets/images/site-assets/index-pc-nav-40.avif){: .card-header-img fetchpriority=high loading=eager }
 # Territory Defense {: .sr-only }
 
 Territory Defense is a minigame in the [Fantasia Territory](territory.md) Pack.
