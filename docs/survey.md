@@ -1,6 +1,6 @@
 ---
 
-description:
+description: Help shape future guides, tools, and improvements for the BD2 Tactical Compendium.
 comments: false
 image: assets/images/site-assets/survey-banner.png
 icon: material/poll
@@ -10,145 +10,109 @@ robots: noindex
 ![Survey](assets/images/site-assets/index-pc-nav-22.avif){: .card-header-img }
 # Survey {: .sr-only }
 
-
+Takes ~30 seconds. Your answers directly decide which tools, presets, and guides get built next.
 
 <form id="custom-survey">
-  
-<p>What is your nickname? (Optional)</p>
-<textarea name="nickname" rows="1" placeholder="Your nickname..."></textarea>
+
+<p><b>1. How long have you been playing Brown Dust II?</b></p>
+<label class="survey-choice-box"><input type="radio" name="experience" value="Brand New (< 1 month)" required>Brand New (&lt; 1 month)</label>
+<label class="survey-choice-box"><input type="radio" name="experience" value="Early Game (1–3 months)">Early Game (1–3 months)</label>
+<label class="survey-choice-box"><input type="radio" name="experience" value="Midgame (3-12 months)">Midgame (3-12 months)</label>
+<label class="survey-choice-box"><input type="radio" name="experience" value="Veteran (1+ year)">Veteran (1+ year)</label>
 
 <hr>
 
-<p>Where did you first hear about the Compendium?</p>
-<label class="survey-choice-box"><input type="radio" name="source" value="Discord" required>Discord</label>
-<label class="survey-choice-box"><input type="radio" name="source" value="Web Search">Web Search</label>
+<p><b>2. Where did you first find the Compendium?</b></p>
+<label class="survey-choice-box"><input type="radio" name="source" value="Web Search" required>Web Search (Google, etc.)</label>
 <label class="survey-choice-box"><input type="radio" name="source" value="Reddit">Reddit</label>
-<label class="survey-choice-box"><input type="radio" name="source" value="Souseha's Database">Souseha's Database</label>
+<label class="survey-choice-box"><input type="radio" name="source" value="Discord">Discord</label>
 <label class="survey-choice-box"><input type="radio" name="source" value="Miraheze Wiki">Miraheze Wiki</label>
+<label class="survey-choice-box"><input type="radio" name="source" value="Souseha's Database">Souseha's Database</label>
 <label class="survey-choice-box">
-<div class="survey-choice-other-wrapper">
+  <div class="survey-choice-other-wrapper">
     <input type="radio" name="source" value="Other" id="other-radio-source">
     <span>Other:</span>
-    <input type="text" id="other-text-source" placeholder="Please specify..." disabled>
-</div>
+    <input type="text" id="other-text-source" placeholder="Banner site, friend, etc..." disabled>
+  </div>
 </label>
 
 <hr>
 
-<p>Rate the quality and usefulness of the Compendium's content.</p>
-<span class="subtext-label">(5 — Excellent, 1 — Very poor)</span>
+<p><b>3. What did you come here for today?</b> <span class="subtext-label">(Select all that apply)</span></p>
+<label class="survey-choice-box"><input type="checkbox" name="purpose" value="New Player / Progression Advice">New Player / Progression Advice</label>
+<label class="survey-choice-box"><input type="checkbox" name="purpose" value="Gearing & Crafting">Gearing &amp; Crafting</label>
+<label class="survey-choice-box"><input type="checkbox" name="purpose" value="Interactive Tools (Team Evaluator / FH Calc / Shop)">Interactive Tools (Team Evaluator / FH Calc / Shop)</label>
+<label class="survey-choice-box"><input type="checkbox" name="purpose" value="Combat Mechanics & Damage Formula">Combat Mechanics &amp; Damage Formula</label>
+<label class="survey-choice-box"><input type="checkbox" name="purpose" value="Game Modes / Content Packs / Rapport">Game Modes / Content Packs / Rapport</label>
+
+<hr>
+
+<p><b>4. Overall, how helpful is the Compendium?</b></p>
+<span class="subtext-label">(5 — Essential resource, 1 — Not helpful)</span>
 <div class="rating-row">
-<label class="rating-cell"><input type="radio" name="content" value="5" required>5</label>
-<label class="rating-cell"><input type="radio" name="content" value="4">4</label>
-<label class="rating-cell"><input type="radio" name="content" value="3">3</label>
-<label class="rating-cell"><input type="radio" name="content" value="2">2</label>
-<label class="rating-cell"><input type="radio" name="content" value="1">1</label>
+  <label class="rating-cell"><input type="radio" name="overall_rating" value="5" required>5</label>
+  <label class="rating-cell"><input type="radio" name="overall_rating" value="4">4</label>
+  <label class="rating-cell"><input type="radio" name="overall_rating" value="3">3</label>
+  <label class="rating-cell"><input type="radio" name="overall_rating" value="2">2</label>
+  <label class="rating-cell"><input type="radio" name="overall_rating" value="1">1</label>
 </div>
 
-<p>Do you have any suggestions or thoughts regarding our content? (Optional)</p>
-<textarea name="content_thoughts" rows="3" placeholder="Share your feedback on guides, mechanics write-ups, etc..."></textarea>
+<hr>
+
+<p><b>5. Did anything slow you down or feel confusing?</b> <span class="subtext-label">(Select all that apply)</span></p>
+<label class="survey-choice-box"><input type="checkbox" name="friction" value="Nothing — found what I needed easily">Nothing — found what I needed easily</label>
+<label class="survey-choice-box"><input type="checkbox" name="friction" value="Hard to find a page in the sidebar / navigation">Hard to find a page in the sidebar / navigation</label>
+<label class="survey-choice-box"><input type="checkbox" name="friction" value="Too much text / needed a quick TL;DR or preset">Too much text / needed a quick TL;DR or preset</label>
+<label class="survey-choice-box"><input type="checkbox" name="friction" value="Needed specific character / team recommendations">Needed specific character / team recommendations</label>
+<label class="survey-choice-box"><input type="checkbox" name="friction" value="An interactive tool was confusing to use">An interactive tool was confusing to use</label>
+<label class="survey-choice-box"><input type="checkbox" name="friction" value="Mobile layout / readability issue">Mobile layout / readability issue</label>
 
 <hr>
 
-<p>How easy is it to navigate and find information on the Compendium?</p>
-<span class="subtext-label">(5 — Very easy, 1 — Very frustrating)</span>
-<div class="rating-row">
-<label class="rating-cell"><input type="radio" name="accessibility" value="5" required>5</label>
-<label class="rating-cell"><input type="radio" name="accessibility" value="4">4</label>
-<label class="rating-cell"><input type="radio" name="accessibility" value="3">3</label>
-<label class="rating-cell"><input type="radio" name="accessibility" value="2">2</label>
-<label class="rating-cell"><input type="radio" name="accessibility" value="1">1</label>
-</div>
-
-<p>Do you have any suggestions or thoughts regarding the navigation? (Optional)</p>
-<textarea name="accessibility_thoughts" rows="3" placeholder="Share your feedback regarding navigation..."></textarea>
+<p><b>6. Which upcoming addition would help you the most?</b> <span class="subtext-label">(Pick up to 2)</span></p>
+<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Character Gear Presets">Character Gear Presets</label>
+<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Costume Dupe Breakpoints">Costume Dupe Breakpoints</label>
+<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Starter / Budget Team Comps for Fiend Hunt & Content">Starter / Budget Team Comps for Fiend Hunt &amp; Content</label>
+<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Interactive Fated Guest Guide">Interactive Fated Guest Guide</label>
+<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Remaining Game Mode Guides (Mirror Wars, Path, etc.)">Remaining Game Mode Guides (Path of Adventure, Glupy Diner etc.)</label>
 
 <hr>
 
-<p>How comfortable is the Compendium to read? (Font size, contrast, colors, mobile layout)</p>
-<span class="subtext-label">(5 — Perfect, 1 — Hard on the eyes)</span>
-<div class="rating-row">
-  <label class="rating-cell"><input type="radio" name="readability" value="5" required>5</label>
-  <label class="rating-cell"><input type="radio" name="readability" value="4">4</label>
-  <label class="rating-cell"><input type="radio" name="readability" value="3">3</label>
-  <label class="rating-cell"><input type="radio" name="readability" value="2">2</label>
-  <label class="rating-cell"><input type="radio" name="readability" value="1">1</label>
-</div>
-
-<p>Do you have any suggestions or thoughts regarding the visual readability? (Optional)</p>
-<textarea name="readability_thoughts" rows="3" placeholder="Share your feedback regarding visual readability..."></textarea>
+<p><b>7. Are you in our Discord server?</b> <span class="subtext-label">(Great place for quick team help, bug reports, and updates)</span></p>
+<label class="survey-choice-box"><input type="radio" name="discord_member" value="Yes, already in it">Yes, already in it</label>
+<label class="survey-choice-box"><input type="radio" name="discord_member" value="Didn't know there was one">Didn't know there was one</label>
+<label class="survey-choice-box"><input type="radio" name="discord_member" value="Not interested / Don't use Discord">Not interested / Don't use Discord</label>
 
 <hr>
 
-<p>Rate the quality of the Compendium's <b>text</b>.</p>
-<span class="subtext-label">(5 — Excellent, 1 — Very poor)</span>
-<div class="rating-row">
-<label class="rating-cell"><input type="radio" name="text" value="5" required>5</label>
-<label class="rating-cell"><input type="radio" name="text" value="4">4</label>
-<label class="rating-cell"><input type="radio" name="text" value="3">3</label>
-<label class="rating-cell"><input type="radio" name="text" value="2">2</label>
-<label class="rating-cell"><input type="radio" name="text" value="1">1</label>
-</div>
-
-<p>Do you have any suggestions or thoughts regarding the quality of the text? (Optional)</p>
-<textarea name="text_thoughts" rows="3" placeholder="Share your feedback regarding the text quality..."></textarea>
-
-<hr>
-
-<p>Name <b>one</b> Article that is, in your opinion, the best. (Optional)</p>
-<textarea name="best_article" rows="1" placeholder="Gear System..."></textarea>
-
-<p>Name <b>one</b> Article that is, in your opinion, the worst. (Optional)</p>
-<textarea name="worst_article" rows="1" placeholder="Mirror Wars..."></textarea>
-
-<p>Name <b>one</b> Topic / Article that is missing and you want to see the most. (Optional)</p>
-<textarea name="awaiting_stuff" rows="1" placeholder="The Soul Wager..."></textarea>
-
-<!--
-<hr>
-
-<p>Do you support the introduction of unobtrusive ads?</p>
-<label class="survey-choice-box"><input type="radio" name="ads" value="Yes" required>Yes</label>
-<label class="survey-choice-box"><input type="radio" name="ads" value="No">No</label>
-<label class="survey-choice-box"><input type="radio" name="ads" value="No Preference">No Preference / Whatever</label>
-
-<p>If there were a Patreon subscription, would you pay for it, and if yes, is there anything you would like to have as a "reward" for a subscription?</p>
-
-<label class="survey-choice-box">
-<div class="survey-choice-other-wrapper">
-    <input type="radio" name="patreon" value="Other" id="other-radio-patreon" required>
-    <span>Yes:</span>
-    <input type="text" id="other-text-patreon" placeholder="Please specify..." disabled>
-</div></label>
-<label class="survey-choice-box"><input type="radio" name="patreon" value="No">No</label>
-<label class="survey-choice-box"><input type="radio" name="patreon" value="Not Interested">Not Interested</label>-->
-
-<hr>
-
-<p>Is there anything else you'd like to share with us? (Optional)</p>
-<textarea name="feedback_long" rows="5" placeholder="General comments, feature requests, or bugs..."></textarea>
+<p><b>8. Anything specific you'd like to see, fix, or ask?</b> <span class="subtext-label">(Optional)</span></p>
+<textarea name="feedback_long" rows="4" placeholder="Specific pages that felt confusing, bugs, missing topics, or general thoughts..."></textarea>
 
 <hr style="border-top-style: dashed;">
 
 <button type="submit" id="submit-btn">Submit Survey</button>
-
 <div id="status-message"></div>
 
 </form>
-
 
 <script>
   const form = document.getElementById('custom-survey');
   const btn = document.getElementById('submit-btn');
   const statusMessage = document.getElementById('status-message');
-
   const scriptURL = 'https://script.google.com/macros/s/AKfycbx8DsS4WqvX63SSJB6S1c0hVZxUIhtDRunLWOwsqXRmmozifC1zluuyb5PUXQ70Y6EB/exec';
 
+  // Cap Question 6 ("wishlist") at 2 selections
   form.addEventListener('change', (e) => {
-    if (e.target.type === 'radio') {
-      const groupName = e.target.name; 
-      const otherTextInput = document.getElementById(`other-text-${groupName}`);
+    if (e.target.name === 'wishlist') {
+      const checked = form.querySelectorAll('input[name="wishlist"]:checked');
+      if (checked.length > 2) {
+        e.target.checked = false;
+      }
+    }
 
+    if (e.target.type === 'radio') {
+      const groupName = e.target.name;
+      const otherTextInput = document.getElementById(`other-text-${groupName}`);
       if (otherTextInput) {
         if (e.target.value === 'Other') {
           otherTextInput.disabled = false;
@@ -162,37 +126,50 @@ robots: noindex
       }
     }
   });
+
   form.addEventListener('submit', e => {
     e.preventDefault();
     btn.disabled = true;
     btn.textContent = "Submitting...";
+
     const formData = new FormData(form);
+
+    // Join multi-select checkboxes into comma-separated strings for Google Sheets
+    ['purpose', 'friction', 'wishlist'].forEach(field => {
+      const values = formData.getAll(field);
+      formData.delete(field);
+      formData.set(field, values.join(', '));
+    });
+
     const allOtherInputs = form.querySelectorAll('input[id^="other-text-"]');
     allOtherInputs.forEach(input => {
       const groupName = input.id.replace('other-text-', '');
       if (formData.get(groupName) === 'Other') {
-        formData.set(groupName, input.value); 
+        formData.set(groupName, input.value);
       }
       input.disabled = true;
     });
 
     fetch(scriptURL, { method: 'POST', body: formData })
-      .then(response => {
+      .then(() => {
         statusMessage.className = 'status-success';
-        statusMessage.style.color = "#4ade80"; 
-        statusMessage.textContent = "Survey submitted successfully!";
-        
+        statusMessage.style.color = "#4ade80";
+        statusMessage.innerHTML = `
+          Survey submitted successfully! Thank you for the feedback.<br>
+          <span style="color: var(--md-default-fg-color--light); font-size: 0.9em;">
+            Want to ask questions, discuss builds, or share more feedback? 
+            <a href="https://discord.gg/tays83ew3N" target="_blank" rel="noopener">Join our Discord server →</a>
+          </span>
+        `;
         form.reset();
-        btn.disabled = false;
-        btn.textContent = "Submit Survey";
       })
       .catch(error => {
         console.error('Error!', error.message);
-
         statusMessage.className = 'status-error';
-        statusMessage.style.color = "#f87171"; 
+        statusMessage.style.color = "#f87171";
         statusMessage.textContent = "There was an error submitting the survey.";
-        
+      })
+      .finally(() => {
         btn.disabled = false;
         btn.textContent = "Submit Survey";
       });

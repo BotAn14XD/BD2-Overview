@@ -23,6 +23,7 @@
             * [The Soul Wager](content-packs/soul-wager.md)
         * Life Sim Content Packs
             * [Fantasia Territory](life-sim/territory.md)
+            * [Territory Defense](life-sim/territory.md)
         * [Fiend Hunter](content/fh.md)
         * [Guild Raid](content/raid.md)
         * [Rapport](content/rapport.md)

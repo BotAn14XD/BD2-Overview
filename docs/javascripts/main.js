@@ -1,5 +1,6 @@
 function manageSurveyBanner() {
-    if (localStorage.getItem("surveyBannerClosed") !== "true") {
+    localStorage.removeItem("surveyBannerClosed");
+    if (localStorage.getItem("surveyBannerClosed_v2") !== "true") {
         let bannerWrapper = document.querySelector(".md-banner");
         let innerBar = document.getElementById("survey-announce-bar");
 
@@ -20,7 +21,7 @@ function closeSurveyBar() {
     if (bannerWrapper) {
         bannerWrapper.style.display = "none";
     }
-    localStorage.setItem("surveyBannerClosed", "true");
+    localStorage.setItem("surveyBannerClosed_v2", "true");
 }
 
 document.addEventListener("DOMContentLoaded", function() {
@@ -208,7 +209,9 @@ document.addEventListener(
     { path: "/misc/p2w-calc/", label: "NEW",     until: "2027-12-17" },
     { path: "/misc/team-evaluator/", label: "UPDATED", until: "2027-12-17" },
     { path: "/content/rapport/", label: "UPDATED", until: "2027-12-10" },
-    { path: "/misc/fh-calc/", label: "UPDATED", until: "2027-12-10" }
+    { path: "/misc/fh-calc/", label: "UPDATED", until: "2027-12-10" },
+    { path: "/life-sim/territory-defense/", label: "NEW", until: "2026-12-17" },
+    { path: "/survey/", label:"UPDATED", until: "2026-12-17" }
   ];
   function apply() {
     var today = new Date().toISOString().slice(0, 10);

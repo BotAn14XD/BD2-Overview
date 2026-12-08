@@ -74,11 +74,6 @@
   "label": "Armor",
   "mono": true
  },
- "ATK": {
-  "path": "assets/images/gear-system/icons/icon_stats_physical_l.avif",
-  "label": "ATK",
-  "mono": true
- },
  "Aurum_Coin": {
   "path": "assets/images/icons/icon_resource170001_326.avif",
   "label": "Aurum Coin",
@@ -139,16 +134,6 @@
   "label": "Costumes",
   "mono": true
  },
- "CritDMG": {
-  "path": "assets/images/gear-system/icons/icon_stats_criticalhit_l.avif",
-  "label": "Critical DMG",
-  "mono": true
- },
- "CritRate": {
-  "path": "assets/images/gear-system/icons/icon_stats_critical_l.avif",
-  "label": "Critical Rate",
-  "mono": true
- },
  "Crown_of_Galaxy": {
   "path": "assets/images/gear-system/icons/icon_equipment4406_72.avif",
   "label": "Crown of Galaxy",
@@ -183,11 +168,6 @@
   "path": "assets/images/icons/icon_resource180001_349.avif",
   "label": "Deco Coin",
   "mono": false
- },
- "DEF": {
-  "path": "assets/images/gear-system/icons/icon_stats_physicaldef_l.avif",
-  "label": "DEF",
-  "mono": true
  },
  "Demons_Forbidden_Book": {
   "path": "assets/images/gear-system/icons/icon_equipment4106_66.avif",
@@ -339,11 +319,6 @@
   "label": "Helmet",
   "mono": true
  },
- "HP": {
-  "path": "assets/images/gear-system/icons/icon_stats_hp_l.avif",
-  "label": "HP",
-  "mono": true
- },
  "Invulnerable_Armor": {
   "path": "assets/images/gear-system/icons/icon_equipment4301_73.avif",
   "label": "Invulnerable Armor",
@@ -419,11 +394,6 @@
   "label": "Magical Damage Type",
   "mono": true
  },
- "MATK": {
-  "path": "assets/images/gear-system/icons/icon_stats_magical_l.avif",
-  "label": "MATK",
-  "mono": true
- },
  "Medal_of_the_Fighting_Spirit": {
   "path": "assets/images/icons/Medals of the Fighting Spirit.avif",
   "label": "Medal of the Fighting Spirit",
@@ -433,11 +403,6 @@
   "path": "assets/images/icons/Mercenary_Alliance_Deed.avif",
   "label": "Mercenary Alliance Deed",
   "mono": false
- },
- "MRES": {
-  "path": "assets/images/gear-system/icons/icon_stats_magicaldef_l.avif",
-  "label": "Magic RES",
-  "mono": true
  },
  "N_Grade": {
   "path": "assets/images/gear-system/icons/N_Grade.avif",
@@ -572,6 +537,11 @@
  "Rock": {
   "path": "assets/images/territory/icons/icon_life_item_consumption_001.avif",
   "label": "Rock",
+  "mono": false
+ },
+ "Rune_Crystal": {
+  "path": "assets/images/icons/icon_resource90100_434.avif",
+  "label": "Rune Crystal",
   "mono": false
  },
  "Scale_of_the_Sea_God": {
@@ -910,9 +880,9 @@
   "mono": false
  },
  "Lifesteal": {
-  "path": "assets/images/soul-wager/icons/icon_tag_003.avif",
+  "path": "assets/images/icons/stats/icon_avataraction_lifesteal.avif",
   "label": "Lifesteal",
-  "mono": false
+  "mono": true
  },
  "Focus": {
   "path": "assets/images/soul-wager/icons/icon_tag_004.avif",
@@ -1038,5 +1008,110 @@
   "path": "assets/images/icons/upgrades/upgrade_5.avif",
   "label": "+5",
   "mono": false
+ },
+ "HP": {
+  "path": "assets/images/icons/stats/icon_stats_hp_l.avif",
+  "label": "HP",
+  "mono": true
+ },
+ "ATK": {
+  "path": "assets/images/icons/stats/icon_stats_physical_l.avif",
+  "label": "ATK",
+  "mono": true
+ },
+ "MATK": {
+  "path": "assets/images/icons/stats/icon_stats_magical_l.avif",
+  "label": "MATK",
+  "mono": true
+ },
+ "DEF": {
+  "path": "assets/images/icons/stats/icon_stats_physicaldef_l.avif",
+  "label": "DEF",
+  "mono": true
+ },
+ "MRES": {
+  "path": "assets/images/icons/stats/icon_stats_magicaldef_l.avif",
+  "label": "Magic RES",
+  "mono": true
+ },
+ "CritDMG": {
+  "path": "assets/images/icons/stats/icon_stats_criticalhit_l.avif",
+  "label": "Critical DMG",
+  "mono": true
+ },
+ "CritRate": {
+  "path": "assets/images/icons/stats/icon_stats_critical_l.avif",
+  "label": "Critical Rate",
+  "mono": true
+ },
+ "MoveSpeed": {
+  "path": "assets/images/icons/stats/icon_stats_agi_l.avif",
+  "label": "Move Speed",
+  "mono": true
+ },
+ "Stamina": {
+  "path": "assets/images/icons/stats/icon_avatarfishing_stamina.avif",
+  "label": "Stamina",
+  "mono": true
+ },
+ "AttackSPD": {
+  "path": "assets/images/icons/stats/icon_avataraction_attackspeed.avif",
+  "label": "Attack SPD",
+  "mono": true
+ },
+ "HPRecovery": {
+  "path": "assets/images/icons/stats/icon_stats_hp_fixed_l.avif",
+  "label": "HP Recovery",
+  "mono": true
+ },
+ "CDR": {
+  "path": "assets/images/icons/stats/icon_avataraction_cooltimedown.avif",
+  "label": "CDR",
+  "mono": true
+ },
+ "BonusDMGtoFiends": {
+  "path": "assets/images/icons/stats/icon_avataraction_monsterdamage.avif",
+  "label": "Bonus DMG to Fiends",
+  "mono": true
+ },
+ "BonusDMGtoBosses": {
+  "path": "assets/images/icons/stats/icon_avataraction_bossdamage.avif",
+  "label": "Bonus DMG to Bosses",
+  "mono": true
+ },
+ "DEFPEN": {
+  "path": "assets/images/icons/stats/icon_avataraction_defensepenetration.avif",
+  "label": "DEF PEN",
+  "mono": true
+ },
+ "MagicPEN": {
+  "path": "assets/images/icons/stats/icon_avataraction_magicpenetration.avif",
+  "label": "Magic PEN",
+  "mono": true
+ },
+ "StaminaRecovery": {
+  "path": "assets/images/icons/stats/icon_avatarfishing_stamina_heal.avif",
+  "label": "Stamina Recovery",
+  "mono": true
+ },
+ "Bra": {
+  "path": "assets/images/icons/misc/icon_avataraction_bra.avif",
+  "label": "Bra",
+  "mono": true
+ },
+ "Panties": {
+  "path": "assets/images/icons/misc/icon_avataraction_panty.avif",
+  "label": "Panties",
+  "mono": true
+ },
+ "Stockings": {
+  "path": "assets/images/icons/misc/icon_avataraction_stockings.avif",
+  "label": "Stockings",
+  "mono": true
+ },
+ "AllTypes": {
+  "path": "assets/images/icons/stats/icon_avataraction_alltype.avif",
+  "label": "All Damage Types",
+  "mono": true
  }
 }

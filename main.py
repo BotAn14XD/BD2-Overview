@@ -131,13 +131,13 @@ def define_env(env):
 
 
     def format_stat_line(text, prefix):
-        text = text.replace("{{ATK}}", f'<img src="{prefix}assets/images/gear-system/icons/icon_stats_physical_l.avif" class="icon mono" alt="ATK">')
-        text = text.replace("{{MATK}}", f'<img src="{prefix}assets/images/gear-system/icons/icon_stats_magical_l.avif" class="icon mono" alt="MATK">')
-        text = text.replace("{{DEF}}", f'<img src="{prefix}assets/images/gear-system/icons/icon_stats_physicaldef_l.avif" class="icon mono" alt="DEF">')
-        text = text.replace("{{MRES}}", f'<img src="{prefix}assets/images/gear-system/icons/icon_stats_magicaldef_l.avif" class="icon mono" alt="MRES">')
-        text = text.replace("{{HP}}", f'<img src="{prefix}assets/images/gear-system/icons/icon_stats_hp_l.avif" class="icon mono" alt="HP">')
-        text = text.replace("{{CritDMG}}", f'<img src="{prefix}assets/images/gear-system/icons/icon_stats_criticalhit_l.avif" class="icon mono" alt="Critical DMG">')
-        text = text.replace("{{CritRate}}", f'<img src="{prefix}assets/images/gear-system/icons/icon_stats_critical_l.avif" class="icon mono" alt="Critical Rate">')
+        text = text.replace("{{ATK}}", f'<img src="{prefix}assets/images/icons/stats/icon_stats_physical_l.avif" class="icon mono" alt="ATK">')
+        text = text.replace("{{MATK}}", f'<img src="{prefix}assets/images/icons/stats/icon_stats_magical_l.avif" class="icon mono" alt="MATK">')
+        text = text.replace("{{DEF}}", f'<img src="{prefix}assets/images/icons/stats/icon_stats_physicaldef_l.avif" class="icon mono" alt="DEF">')
+        text = text.replace("{{MRES}}", f'<img src="{prefix}assets/images/icons/stats/icon_stats_magicaldef_l.avif" class="icon mono" alt="MRES">')
+        text = text.replace("{{HP}}", f'<img src="{prefix}assets/images/icons/stats/icon_stats_hp_l.avif" class="icon mono" alt="HP">')
+        text = text.replace("{{CritDMG}}", f'<img src="{prefix}assets/images/icons/stats/icon_stats_criticalhit_l.avif" class="icon mono" alt="Critical DMG">')
+        text = text.replace("{{CritRate}}", f'<img src="{prefix}assets/images/icons/stats/icon_stats_critical_l.avif" class="icon mono" alt="Critical Rate">')
         return text
 
     @env.macro
