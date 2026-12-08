@@ -59,6 +59,7 @@ nav:
             - 'The Soul Wager': content-packs/soul-wager.md
         - 'Life Sim Content Packs':
             - 'Fantasia Territory': life-sim/territory.md
+            - 'Territory Defense': life-sim/territory-defense.md
           # - 'Glupy Diner': life-sim/diner.md
         - 'Fiend Hunter': content/fh.md
         - 'Guild Raid': content/raid.md
@@ -68,6 +69,7 @@ nav:
     - 'Miscellaneous':
         - 'Fiend Hunter Calculator': misc/fh-calc.md
         - 'Game Slang': misc/slang.md
+       # - 'Gear Presets': misc/gear-presets.md
         - 'Team Evaluator': misc/team-evaluator.md
     - 'Common Questions': FAQ.md
     - 'New Player Guide': new.md
@@ -99,6 +101,7 @@ extra_css:
   - stylesheets/interactions.css
   - stylesheets/winter.css
   - stylesheets/packages.css
+  #- stylesheets/gear-presets.css
   - assets/katex/katex.min.css
 extra_javascript:
   - javascripts/main.js
@@ -115,6 +118,12 @@ extra_javascript:
   - javascripts/winter.js
   - path: javascripts/interactions.mjs
     type: module
+  #- path: javascripts/gear-presets.mjs
+  #  type: module
+  #- path: javascripts/gear-engine.mjs
+  #  type: module
+  #- path: javascripts/gear-render.mjs
+  #  type: module
   - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js
 plugins:
   - search

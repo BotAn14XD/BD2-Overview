@@ -138,7 +138,6 @@ icon: material/frequently-asked-questions
     * Using Coupon Codes
     * Completing [Evil Castle](content-packs/evil-castle.md)
     * Completing Character Packs
-    * Completing Event Packs    
     * Collecting Chests in Battle Zones in Packs
     * Reaching Lvl 10 in Fiend Hunter
     * Event Shop

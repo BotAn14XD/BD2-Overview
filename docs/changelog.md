@@ -10,6 +10,23 @@ icon: material/clock
 
 # Changelog {: .sr-only }
 
+## Minor Update — 08.12.2026
+
+### New {: .yellow }
+
+- **Territory Defense**: brief overview of the new gamemode.
+
+### Updated {: .magenta }
+
+- **Survey**: reworked survey to collect better information.
+- **Battle System**: updated Borrow System specifications.
+- **FAQ & Slang**: modified / removed "Event Packs" term.
+
+### Fixed {: .orange }
+
+- Wrong MEGA 10x Package cost
+- Wrong Story Pack 9 name in Progression checklist
+
 ## 3.5 Anniversary Update — 03.12.2026
 
 ### New {: .yellow }

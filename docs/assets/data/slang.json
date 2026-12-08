@@ -691,7 +691,7 @@
     "name": "Event Pack",
     "category": "Content",
     "rare_slang": ["Epack"],
-    "description": "Event Packs are a specific pack type, set in an alternate universe separate from the main story."
+    "description": "Event Packs were a specific pack type, set in an alternate universe separate from the main story. Were moved to Character Packs."
   },
   {
     "id": "evil-castle",

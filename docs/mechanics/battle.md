@@ -312,8 +312,8 @@ In battle, you can obtain a lot of information about your units and enemies. Mor
     !!! example ""
         * Borrow is limited to **3 borrows per day <u>per friend</u>**. That means if you have maximum friends (30), you can borrow up to 90 times per day.
         * **Borrow is available in:**
-            * Normal Difficulty, Hard Difficulty, NPC Quests of Story Packs
-            * Hard Difficulty of Character & Event Packs          
+            * Normal Difficulty, Hard Difficulty, Very Hard Difficulty, NPC Quests of Story & Master Packs
+            * Hard and Very Hard Difficulties of Character Packs          
             * Normal & Challenge Battles in Season Events
             * Hunting Grounds & [Path of Adventure Content Pack](../content-packs/path-of-adventure.md) battles.
         * You cannot have two of the same character on a team.
