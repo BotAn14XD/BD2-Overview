@@ -1,14 +1,44 @@
 ---
 comments: false
-image: assets/images/site-assets/changelog-banner.png
-hero: assets/images/site-assets/index-pc-nav-39.avif
+image: assets/images/site-assets/banners/changelog-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-39.avif
 icon: material/clock
 
 ---
 
-![Changelog](assets/images/site-assets/index-pc-nav-39.avif){: .card-header-img fetchpriority=high loading=eager }
+![Changelog](assets/images/site-assets/index-pc-nav/index-pc-nav-39.avif){: .card-header-img fetchpriority=high loading=eager }
 
 # Changelog {: .sr-only }
+
+## Routine Update — 17.12.2026
+
+![Routine Update](assets/images/site-assets/changelog/changelog-ast-1.avif){: .card-header-img }
+
+### New {: .yellow }
+
+- **Gear Presets**: gear builds suggestions for individual Characters.
+- **Costume Picker**: unified picker for Costumes / Characters for the tools website-wide (current & upcoming)
+- **Collapsible ToC / Nav** (PC): pages now can take more space on the screen, improving readability.
+
+### Updated {: .magenta }
+
+- **Team Evaluator**: added Dominant Santa Valze & small visual redesign.
+- **Fiend Hunter Calculator**: added new boss, Mass-Produced Santaroid.
+- **Rapport Talks**: now includes Miracle Violet Palette and Dominant Santa Valze.
+- **Package Value Calculator**: now includes new packages.
+- **Last Night**: updated supports picture.
+- **Mirror Wars & Golden Colosseum**: added Background Battle Feature description.
+- **FAQ**: updated questions about clients and censorship.
+- **Taros Tactical Manual**: removed links to retired content creator.
+- **Soul Wager**: updated prices of characters & added warning label for the strategy.
+- **Burst**: added Dominant Santa Valze and White Cat Rou.
+- **Gear Page**: added infographic explaining Gear System & added links to Gear Presets.
+- **Misc → Tools & Utility**: renamed section in navigation bar & sitemap for better depiction of content inside.
+
+### Fixed {: .orange }
+
+- Weekly Play Package naming.
+- Wrong year for update badges.
 
 ## Minor Update — 08.12.2026
 

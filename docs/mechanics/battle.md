@@ -1,11 +1,11 @@
 ---
 description: Brown Dust II Battle System Overview
 comments: true
-hero: assets/images/site-assets/index-pc-nav-2.avif
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-2.avif
 icon: material/sword
 
 ---
-![Battle System](../assets/images/site-assets/index-pc-nav-2.avif){: .card-header-img fetchpriority=high loading=eager }
+![Battle System](../assets/images/site-assets/index-pc-nav/index-pc-nav-2.avif){: .card-header-img fetchpriority=high loading=eager }
 # Battle System {: .sr-only }
 
 Brown Dust II is a turn-based strategy in which you can position your characters, as well as choose characters' skills to defeat the enemies.
@@ -310,7 +310,7 @@ In battle, you can obtain a lot of information about your units and enemies. Mor
     ??? image "Image Guide" 
         ![Friend Support Replace Guide](../assets/images/battle-system/friend_support_guide.avif)
     !!! example ""
-        * Borrow is limited to **3 borrows per day <u>per friend</u>**. That means if you have maximum friends (30), you can borrow up to 90 times per day.
+        * Borrow is limited to **3 borrows per day <u>per friend</u>**. That means if you have maximum friends (60), you can borrow up to 180 times per day.
         * **Borrow is available in:**
             * Normal Difficulty, Hard Difficulty, Very Hard Difficulty, NPC Quests of Story & Master Packs
             * Hard and Very Hard Difficulties of Character Packs          

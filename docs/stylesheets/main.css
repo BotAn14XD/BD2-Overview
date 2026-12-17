@@ -1115,6 +1115,9 @@ select.share-btn option {
    item/gear icons are left untouched. Dark mode: no change. */
 [data-md-color-scheme="default"] .icon.mono { filter: invert(1); }
 
+[data-md-color-scheme="default"] .mono { filter: invert(1); }
+
+
 h1:empty,
 h1:has(> a.headerlink:only-child) {
     display: none !important;
@@ -1315,3 +1318,74 @@ a[data-badge]::after { content: attr(data-badge); margin-left: .5em; padding: 1p
 
 .md-typeset hr + h2 { margin-top: .64em; }
 .md-typeset hr + h3 { margin-top: .8em; }
+
+/* Desktop-only outer-edge sidebar collapse tabs */
+
+.bd2-sb-tab {
+  display: none;
+}
+
+@media screen and (min-width: 76.25em) {
+  .bd2-sb-tab {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 4;
+    display: grid;
+    place-items: center;
+    width: 1.35rem;
+    height: 3.5rem;
+    padding: 0;
+    border: 1px solid var(--md-default-fg-color--lighter, rgba(138, 147, 163, 0.35));
+    background: var(--md-code-bg-color, #14171d);
+    color: var(--md-default-fg-color);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0.8;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+    transition: opacity 0.15s, border-color 0.15s, background-color 0.15s;
+  }
+
+  .bd2-sb-tab:hover,
+  .bd2-sb-tab:focus-visible {
+    opacity: 1;
+    border-color: var(--md-default-fg-color--light);
+    background: var(--md-default-bg-color);
+  }
+
+  /* Left edge of screen */
+  .bd2-sb-tab--nav {
+    left: 0;
+    border-left: none;
+    border-radius: 0 0.4rem 0.4rem 0;
+  }
+
+  /* Right edge of screen */
+  .bd2-sb-tab--toc {
+    right: 0;
+    border-right: none;
+    border-radius: 0.4rem 0 0 0.4rem;
+  }
+
+/* Ensure [hidden] beats display: grid */
+  .bd2-sb-tab[hidden] {
+    display: none;
+  }
+
+  /* Collapsed states */
+  html[data-hide-nav="true"] .md-sidebar--primary {
+    display: none;
+  }
+  html[data-hide-nav="true"] .md-content {
+    padding-left: 1.6rem;
+  }
+
+  html[data-hide-toc="true"] .md-sidebar--secondary {
+    display: none;
+  }
+  html[data-hide-toc="true"] .md-main__inner:has(.md-sidebar--secondary:not([hidden])) .md-content {
+    padding-right: 1.6rem;
+  }
+}

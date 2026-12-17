@@ -66,10 +66,11 @@ nav:
         - 'Rapport': content/rapport.md
         - 'Season Events': content/events.md
         - 'Taros Tactical Manual': content/ttm.md
-    - 'Miscellaneous':
+    - 'Tools & Utilities':
+        #- 'Costumes Breakpoints': misc/costume-breakpoints.md
         - 'Fiend Hunter Calculator': misc/fh-calc.md
         - 'Game Slang': misc/slang.md
-       # - 'Gear Presets': misc/gear-presets.md
+        - 'Gear Presets': misc/gear-presets.md
         - 'Team Evaluator': misc/team-evaluator.md
     - 'Common Questions': FAQ.md
     - 'New Player Guide': new.md
@@ -96,12 +97,14 @@ extra_css:
   - stylesheets/checklists.css
   - stylesheets/print.css
   - stylesheets/fiend-hunter-bosses.css
+  - stylesheets/costume-picker.css
   - stylesheets/teambuild.css
   - stylesheets/supporters.css
   - stylesheets/interactions.css
   - stylesheets/winter.css
   - stylesheets/packages.css
-  #- stylesheets/gear-presets.css
+  - stylesheets/gear-presets.css
+  #- stylesheets/costume-breakpoints.css
   - assets/katex/katex.min.css
 extra_javascript:
   - javascripts/main.js
@@ -116,13 +119,19 @@ extra_javascript:
     type: module
   - javascripts/teambuild/teambuild.mjs
   - javascripts/winter.js
+  - path: javascripts/costume-picker.mjs
+    type: module
   - path: javascripts/interactions.mjs
     type: module
-  #- path: javascripts/gear-presets.mjs
+  - path: javascripts/gear-presets/gear-presets.mjs
+    type: module
+  - path: javascripts/gear-presets/gear-engine.mjs
+    type: module
+  - path: javascripts/gear-presets/gear-render.mjs
+    type: module
+  #- path: javascripts/breakpoints/costume-breakpoints.mjs
   #  type: module
-  #- path: javascripts/gear-engine.mjs
-  #  type: module
-  #- path: javascripts/gear-render.mjs
+  #- path: javascripts/breakpoints/breakpoints-engine.mjs
   #  type: module
   - https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js
 plugins:
@@ -193,7 +202,7 @@ markdown_extensions:
 
 extra:
   generator: false
-  social_image: assets/images/site-assets/banner.png
+  social_image: assets/images/site-assets/banners/banner.png
   analytics:
       provider: google
       property: G-K5ZWHH7K1V

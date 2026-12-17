@@ -1,12 +1,12 @@
 ---
 comments: true
-image: assets/images/site-assets/guild-raid-banner.png
-hero: assets/images/site-assets/index-pc-nav-35.avif
+image: assets/images/site-assets/banners/guild-raid-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-35.avif
 icon: material/robot
 
 ---
 
-![Guild Raid](../assets/images/site-assets/index-pc-nav-35.avif){: .card-header-img fetchpriority=high loading=eager }
+![Guild Raid](../assets/images/site-assets/index-pc-nav/index-pc-nav-35.avif){: .card-header-img fetchpriority=high loading=eager }
 # Guild Raid {: .sr-only }
 
 **Guild Raid** is seasonal content that revolves around defeating a Boss that grows stronger with each level. Defeating the Boss grants {{Mercenary_Alliance_Deed}} **Mercenary Alliance Deed** and other minor rewards, most notably {{Dia}} **Dia**.

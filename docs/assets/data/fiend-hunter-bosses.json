@@ -2235,5 +2235,58 @@
         "slope": "1.5"
       }
     }
+  },
+  {
+    "season": "86",
+    "seasonEvent": "Toire Expo",
+    "name": "Mass-Produced Santaroid",
+    "property": "Light",
+    "id": "9280",
+    "defaultCostumeID": "928000",
+    "dateStart": "2026-12-24",
+    "dateEnd": "2026-12-30",
+    "HP": {
+      "base": "10000",
+      "rate": "1",
+      "slope": "1.00"
+    },
+    "MATK": {
+      "base": "100",
+      "rate": "1",
+      "slope": "1"
+    },
+    "stages": {
+      "easy": {
+        "skipATKParamAddend": "TRUE",
+        "param": "2"
+      },
+      "normal": {
+        "param": "4"
+      },
+      "hard": {
+        "param": "7"
+      },
+      "veryHard": {
+        "param": "13"
+      },
+      "challenge": {
+        "flat": {
+          "HP": "9000000000000",
+          "MATK": "5000"
+        }
+      }
+    },
+    "paramAddend": {
+      "HP": {
+        "base": "8100",
+        "rate": "4000",
+        "slope": "2.9"
+      },
+      "MATK": {
+        "base": "100",
+        "rate": "3",
+        "slope": "1.5"
+      }
+    }
   }
 ]

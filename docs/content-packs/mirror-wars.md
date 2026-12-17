@@ -1,12 +1,12 @@
 ---
 comments: true
 description: Brown Dust II Mirror Wars Content Pack Overview and tips.
-Hero: assets/images/site-assets/index-pc-nav-8.avif
+Hero: assets/images/site-assets/index-pc-nav/index-pc-nav-8.avif
 icon: material/sword-cross
 
 ---
 
-![Mirror Wars](../assets/images/site-assets/index-pc-nav-8.avif){: .card-header-img fetchpriority=high loading=eager }
+![Mirror Wars](../assets/images/site-assets/index-pc-nav/index-pc-nav-8.avif){: .card-header-img fetchpriority=high loading=eager }
 # Mirror Wars {: .sr-only }
 
 Mirror Wars is the [PvP](../misc/slang.md?term=Player vs. Player Content) mode where you fight other players' defense teams.
@@ -71,7 +71,7 @@ Mirror Wars works differently than most of [PvE](../misc/slang.md?term=PvE).
     You cannot use your expensive "nuke" skills on Turn 1 like you do in Story / General Content.
 
 ??? example "Preemptive Costume Mechanic Explained"
-    Some costumes have the ability to be used preemptively. They are used on so-called **0th turn**, which will still take SP, leaving you with less SP for following turns. 
+    Some costumes have the ability to be used preemptively. They are used on so-called **0th turn**, which will still take SP, leaving you with less SP for following turns.
 
     !!! example ""
         For example, using maxed **Comeback Idol Granhildr** preemptively on defense will give your team 6 (Initial) - 5 (Costume Preemptive) + 6 (Turn 2 Gain) = 7 SP on Turn 2. 
@@ -97,6 +97,29 @@ Each fight costs entry tickets called **{{ Blood_Cocktail }} Blood Cocktails**
     
     ??? image "Image Guide"
         ![Blood Cocktails Consumption Guide](../assets/images/mirror-wars/cocktail_consumption.avif)
+
+!!! tip "Background Mode"
+
+    You can use an even more advanced version of Repeat Battle called Background Mode. This feature will perform battles as usual, with the exception that you can perform other actions in-game while battles are running. 
+
+    To activate Background Mode, press the corresponding button when heading to the battle.
+
+    ??? image "Image Guide"
+        ![Background Mode](../assets/images/mirror-wars/background-battle.avif)
+
+    Background Mode will run only if you keep your game running; upon closing, this feature will be stopped.
+
+    You can follow the progress from the Home Screen.
+
+    !!! image "Background Mode Indicator"
+        ![Background Mode Indicator](../assets/images/mirror-wars/bg-mode-indicator.avif)
+    
+    After Background Mode is finished, you can view the results of the fights as usual or by pressing the Background Mode button.
+
+    ??? image "Background Mode Results"
+        ![Background Mode Results](../assets/images/mirror-wars/bg-mode-results.avif)
+
+    You can cancel the Background Mode at any given time. 
 
 ---
 

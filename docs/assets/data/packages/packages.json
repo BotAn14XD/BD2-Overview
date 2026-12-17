@@ -7107,8 +7107,8 @@
   "windows": []
  },
  {
-  "id": "weekly_relay",
-  "name": "Weekly Relay",
+  "id": "weekly_play_relay",
+  "name": "Weekly Play Relay",
   "price_usd": 9.99,
   "purchase_limit": {
    "count": 1,
@@ -8217,6 +8217,150 @@
    {
     "start": "2026-12-03",
     "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "miracle_present_palette_special_skin",
+  "name": "Miracle Present Palette Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Miracle Violet Palette Special Skin - Miracle Present",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-17",
+    "end": "2027-01-13"
+   }
+  ]
+ },
+ {
+  "id": "ace_hunter_valze_special_skin",
+  "name": "Ace Hunter Valze Special Skin",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "label": "Dominant Santa Valze Special Skin - Ace Hunter",
+    "cosmetic": true
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-17",
+    "end": "2027-01-13"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_refinement_relay_package_1",
+  "name": "3.5th Anniversary! Refinement Relay Package 1",
+  "price_usd": 8.49,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 10
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1100
+   },
+   {
+    "item": "refining_powder",
+    "qty": 400000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-17",
+    "end": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_refinement_relay_package_2",
+  "name": "3.5th Anniversary! Refinement Relay Package 2",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 20
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 2200
+   },
+   {
+    "item": "refining_powder",
+    "qty": 800000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-17",
+    "end": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_refinement_relay_package_3",
+  "name": "3.5th Anniversary! Refinement Relay Package 3",
+  "price_usd": 42.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 55
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 5500
+   },
+   {
+    "item": "refining_powder",
+    "qty": 2000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-17",
+    "end": "2026-12-30"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_selective_20_100_season_pass",
+  "name": "3.5th Anniversary Selective 20+100 Season Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "selective_draw_ticket",
+    "qty": 100
+   },
+   {
+    "item": "refining_powder",
+    "qty": 300000
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 1200
+   },
+   {
+    "item": "ancient_crystal",
+    "qty": 150
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-17",
+    "end": "2027-01-13"
    }
   ]
  }

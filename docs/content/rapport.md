@@ -2,12 +2,12 @@
 
 description: Learn how the Rapport system works in Brown Dust 2 — Diner Talks, Gifts, Costume leveling, Personal Story episodes, and the account-wide Rapport Buff to Crit Rate.
 comments: true
-image: assets/images/site-assets/rapport-banner.png
-hero: assets/images/site-assets/index-pc-nav-23.avif
+image: assets/images/site-assets/banners/rapport-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-23.avif
 icon: material/heart
 
 ---
-![Rapport](../assets/images/site-assets/index-pc-nav-23.avif){: .card-header-img fetchpriority=high loading=eager }
+![Rapport](../assets/images/site-assets/index-pc-nav/index-pc-nav-23.avif){: .card-header-img fetchpriority=high loading=eager }
 # Rapport {: .sr-only }
 
 Rapport is a system where you interact with specific Costumes via visual novel-style 'Diner Talks,' unlocking personal character stories and a global account buff that permanently boosts your team's Crit Rate.

@@ -2,14 +2,14 @@
 
 description: A comprehensive guide to the Gear and Crafting systems in Brown Dust 2. Master gear progression, including grades, tiers, upgrade levels, and refinement scores. Learn expert strategies for substat rerolling, Alchemy material farming, and optimizing builds for all DPS and support character types.
 comments: true
-image: assets/images/site-assets/gear-system-banner.png
-hero: assets/images/site-assets/index-pc-nav-4.avif
+image: assets/images/site-assets/banners/gear-system-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-4.avif
 icon: material/magic-staff
 
 
 ---
 
-![Gear System](../assets/images/site-assets/index-pc-nav-4.avif){: .card-header-img fetchpriority=high loading=eager}
+![Gear System](../assets/images/site-assets/index-pc-nav/index-pc-nav-4.avif){: .card-header-img fetchpriority=high loading=eager}
 # Gear System {: .sr-only }
 
 The Gear System is an important character progression system. It increases a character's stats, improving damage output or improving sustain on the battlefield.
@@ -21,6 +21,7 @@ The Gear System is an important character progression system. It increases a cha
     * Options (substats) can be rerolled using {{Refining_Stone}} **Refining Stones** or {{Refining_Crystal}} **Refining Crystals**, with an option to lock specific stats.
     * Prioritize **offensive gear** (Weapons, Gloves, Accessories) and upgrade your **Crafting Ability** to **Legendary** before crafting UR Gear.
     * **Jump straight to the [Crafting Guide](#crafting-guide) or [Gearing Guide](#gearing-guide)** if you are searching for ones.
+    * **Want builds for specific characters? Check [Gear Presets](../misc/gear-presets.md) instead.**
 
 There are **5 gear slots** available for your characters: {{Weapon}} **Weapon**, {{Armor}} **Armor**, {{Helmet}} **Helmet**, {{Accessory}} **Accessory**, and {{Gloves}} **Gloves**.
 
@@ -240,7 +241,11 @@ To do the reroll, press the **Option Refinement** button. After that, you're giv
 
     ---
     
-    Another unlock after +9 is **Options**, aka **substats**. They give extra stats which are rerollable into desired ones. Their values are fixed and depend only on gear **Grade** and **Tier**. Values **do not** depend on **Gear Score** in any way. 
+    Another unlock after +9 is **Options**, aka **substats**. They give extra stats which are rerollable into desired ones. Their values are fixed and depend only on gear **Grade** and **Tier**. Values **do not** depend on **Gear Score** in any way.
+
+!!! image "Image Summary"
+    ![Image Gear System Summary](../assets/images/gear-system/gear-simple.avif)
+    
 ---
 
 ## Special Gear
@@ -515,45 +520,44 @@ As was mentioned above, offensive gear is <u>**mostly**</u> {{Weapon}} **Weapon*
 
 The whole crafting guide essentially comes down to your current needs. Here's an example of what your progression can look like as a player who never touched crafting:
 
-!!! example "Crafting Guide"
-    1. Use the code **WAITING4LEGEND** to obtain {{UR_Grade}} {{III}} {{ gear("Venomous Touch", "III") }}.
-    2. Craft {{N_Grade}} or {{R_Grade}} Gear to upgrade [**Ability Skill**](#crafting-gear).
-    3. Once you upgrade Crafting Ability to Legendary, obtain {{UR_Grade}} {{III}} {{Weapon}} **Weapon** and {{UR_Grade}} {{III}} {{Gloves}} **Gloves** for your Main DPS.
-    
-        !!! question "How do I decide what exactly to craft?"
-            Decide by the team you're running. A proper team utilizes either {{Physical}} **Physical**{.yellow} or {{Magical}} **Magical**{.magenta} Damage type.
+1. Use the code **WAITING4LEGEND** to obtain {{UR_Grade}} {{III}} {{ gear("Venomous Touch", "III") }}.
+2. Craft {{N_Grade}} or {{R_Grade}} Gear to upgrade [**Ability Skill**](#crafting-gear).
+3. Once you upgrade Crafting Ability to Legendary, obtain {{UR_Grade}} {{III}} {{Weapon}} **Weapon** and {{UR_Grade}} {{III}} {{Gloves}} **Gloves** for your Main DPS.
 
-            * If you utilize both damage types, it is better to ask for help in [**Discord**](https://discord.gg/pHtsuymd3c), since it's most likely not a good one. 
+    ??? question "How do I decide what Weapon and Gloves to craft?"
+        Decide by the team you're running. A proper team utilizes either {{Physical}} **Physical**{.yellow} or {{Magical}} **Magical**{.magenta} Damage type.
 
-            ---
+        If you utilize both damage types, it is better to ask for help in [**Discord**](https://discord.gg/pHtsuymd3c), since it's most likely not a good one. 
 
-            When it comes down to the {{Weapon}} **Weapon**, it means crafting {{ gear("Evil Dragon's Blade", "III") }} for the {{Physical}} **Physical**{.yellow} DPS and {{ gear("Travel God's Friend", "III") }} for the {{Magical}} **Magical**{.magenta} one.
-            
-            They are slightly better for early game but lose to {{ gear("Peerless Javelin") }} / {{ gear("Demon's Forbidden Book") }} or {{ gear("Hammer of Thunder") }} / {{ gear("Eye of the Destroyer") }} as the game goes on. Therefore, you can aim to get 1 or 2 {{IV}} {{ gear("Evil Dragon's Blade") }} / {{ gear("Travel God's Friend") }} at most and then move towards {{IV}} {{ gear("Hammer of Thunder") }} / {{ gear("Eye of the Destroyer") }}.
+        ---
 
-            ---
+        When it comes down to the {{Weapon}} **Weapon**, it means crafting {{ gear("Evil Dragon's Blade", "III") }} for the {{Physical}} **Physical**{.yellow} DPS and {{ gear("Travel God's Friend", "III") }} for the {{Magical}} **Magical**{.magenta} one.
+        
+        They are slightly better for early game but lose to {{ gear("Peerless Javelin") }} / {{ gear("Demon's Forbidden Book") }} or {{ gear("Hammer of Thunder") }} / {{ gear("Eye of the Destroyer") }} as the game goes on. Therefore, you can aim to get 1 or 2 {{IV}} {{ gear("Evil Dragon's Blade") }} / {{ gear("Travel God's Friend") }} at most and then move towards {{IV}} {{ gear("Hammer of Thunder") }} / {{ gear("Eye of the Destroyer") }}.
 
-            For {{Gloves}} **Gloves**, you should craft {{ gear("God-King's Silver Arm", "III") }} / {{ gear("Prime Authority", "III") }} for the {{Physical}} **Physical**{.yellow} DPS and {{ gear("Dragon Scales Protection", "III") }} / {{ gear("Shackle of Treachery", "III") }} for the **Magical**{.magenta} one.
+        ---
 
-            * {{ gear("God-King's Silver Arm") }} and {{ gear("Shackle of Treachery") }} are **generally better** for a **new player** and are still used for some DPS in late game, while {{ gear("Prime Authority") }} and {{ gear("Dragon Scales Protection") }} are used more in the **late game**, but could be **less powerful at the start**. 
-            
-            Either way, you will use **both glove types**, so it is **up to you what to choose**.
+        For {{Gloves}} **Gloves**, you should craft {{ gear("God-King's Silver Arm", "III") }} / {{ gear("Prime Authority", "III") }} for the {{Physical}} **Physical**{.yellow} DPS and {{ gear("Dragon Scales Protection", "III") }} / {{ gear("Shackle of Treachery", "III") }} for the **Magical**{.magenta} one.
 
-    4. Craft one more {{UR_Grade}} {{III}} {{ gear("Venomous Touch", "III") }}, {{Weapon}} **Weapon** and {{Gloves}} **Gloves** for the second DPS of the team.
-    5. Move on to crafting one or two sets of the {{UR_Grade}} {{IV}} offensive gear, following the same pattern as in the 4th point, starting from {{ gear("Venomous Touch") }}.
-    6. Craft 2 {{UR_Grade}} {{III}} {{Armor}} **Armor** and {{Helmet}} **Helmet** pieces each. 
+        * {{ gear("God-King's Silver Arm") }} and {{ gear("Shackle of Treachery") }} are **generally better** for a **new player** and are still used for some DPS in late game, while {{ gear("Prime Authority") }} and {{ gear("Dragon Scales Protection") }} are used more in the **late game**, but could be **less powerful at the start**. 
+        
+        Either way, you will use **both glove types**, so it is **up to you what to choose**.
 
-        !!! question "What {{Armor}} Armor and {{Helmet}} Helmet should I craft?"
-            Generally speaking, armor usage depends on the enemy. 
-            
-            That means crafting {{ gear("Invulnerable Armor", "III") }}, {{ gear("Helm of Carnage", "III") }} or {{ gear("Fiend Guard", "III") }} and {{ gear("Radiant Wisdom", "III") }} sets. 
+4. Craft one more {{UR_Grade}} {{III}} {{ gear("Venomous Touch", "III") }}, {{Weapon}} **Weapon** and {{Gloves}} **Gloves** for the second DPS of the team.
+5. Move on to crafting one or two sets of the {{UR_Grade}} {{IV}} offensive gear, following the same pattern as in the 4th point, starting from {{ gear("Venomous Touch") }}.
+6. Craft 2 {{UR_Grade}} {{III}} {{Armor}} **Armor** and {{Helmet}} **Helmet** pieces each. 
 
-           The rest of the armor types are more niche, so it's not really worth investing in them as a new player.
+    ??? question "What {{Armor}} Armor and {{Helmet}} Helmet should I craft?"
+        Generally speaking, armor usage depends on the enemy. 
+        
+        That means crafting {{ gear("Invulnerable Armor", "III") }}, {{ gear("Helm of Carnage", "III") }} or {{ gear("Fiend Guard", "III") }} and {{ gear("Radiant Wisdom", "III") }} sets. 
 
-    7. Craft {{UR_Grade}} {{IV}} Gear of the opposite Damage type for the second team.
-    8. Craft whatever you feel necessary. 
-        * {{Accessory}} **Accessory**, in particular {{ gear("Venomous Touch") }}, should be the highest priority overall, followed by {{Gloves}} **Gloves**, then {{Weapon}} **Weapon** and {{Armor}} **Armor**.
-            * Note that {{Weapon}} **Weapons** take less priority later in the game due to being mostly replaced by **Exclusive Gear**, so you will not need that much of it compared to {{Gloves}} **Gloves**. On the contrary, {{Armor}} **Armor** and {{Helmet}} **Helmets** are required in large numbers when it comes down to 3 teams in **Fiend Hunter** on great difficulty levels.
+        The rest of the armor types are more niche, so it's not really worth investing in them as a new player.
+
+7. Craft {{UR_Grade}} {{IV}} Gear of the opposite Damage type for the second team.
+8. Craft whatever you feel necessary. 
+    * {{Accessory}} **Accessory**, in particular {{ gear("Venomous Touch") }}, should be the highest priority overall, followed by {{Gloves}} **Gloves**, then {{Weapon}} **Weapon** and {{Armor}} **Armor**.
+    * Note that {{Weapon}} **Weapons** take less priority later in the game due to being mostly replaced by **Exclusive Gear**, so you will not need that much of it compared to {{Gloves}} **Gloves**. On the contrary, {{Armor}} **Armor** and {{Helmet}} **Helmets** are required in large numbers when it comes down to 3 teams in **Fiend Hunter** on great difficulty levels.
 
 ---
 
@@ -687,12 +691,19 @@ For all of these types, the build you want is different.
 
     {{ATK}} **ATK%**{.yellow} and {{MATK}} **MATK%**{.magenta} are usually preferred over flat {{ATK}} **ATK**{.yellow} / {{MATK}} **MATK**{.magenta} stat gain, at least for Options. There are very rare cases that you also use flat stats, but they are extremely rare so it is not worth worrying about.
 
+!!! tip ""
+
+    **Still have hard time figuring gears for a specific Character? Check [Gear Presets](../misc/gear-presets.md)!**
+
+    {{ redirect_btn('misc/gear-presets/', 'Specific Character Builds', '#4caf50') }}
+
 ---
 
-## Gear Calculator 
+## Gear Calculator
+
 To use the Gear Calculator, use [Souseha's Database](https://browndust2-wiki.souseha.com/en/option-calculator).
 
-This calculator is made to calculate the most efficient Options (substats), although it can somewhat work for general gear as well. 
+This calculator is made to calculate the most efficient Options (substats), although it can somewhat work for general gear as well.
 
 ![Gear Calculator](../assets/images/gear-system/gear_calc.avif)
 

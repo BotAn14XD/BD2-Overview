@@ -206,12 +206,10 @@ document.addEventListener(
 
 (function () {
   var NAV_BADGES = [
-    { path: "/misc/p2w-calc/", label: "NEW",     until: "2027-12-17" },
-    { path: "/misc/team-evaluator/", label: "UPDATED", until: "2027-12-17" },
-    { path: "/content/rapport/", label: "UPDATED", until: "2027-12-10" },
-    { path: "/misc/fh-calc/", label: "UPDATED", until: "2027-12-10" },
-    { path: "/life-sim/territory-defense/", label: "NEW", until: "2026-12-17" },
-    { path: "/survey/", label:"UPDATED", until: "2026-12-17" }
+    { path: "/misc/p2w-calc/", label: "UPDATED",     until: "2026-12-20" },
+    { path: "/content/rapport/", label: "UPDATED", until: "2026-12-20" },
+    { path: "/misc/fh-calc/", label: "UPDATED", until: "2026-12-20" },
+    { path: "/misc/gear-presets/", label: "NEW", until: "2026-12-30" }
   ];
   function apply() {
     var today = new Date().toISOString().slice(0, 10);
@@ -225,4 +223,69 @@ document.addEventListener(
   }
   if (typeof document$ !== "undefined") document$.subscribe(apply);
   else document.addEventListener("DOMContentLoaded", apply);
+})();
+
+(() => {
+  const KEY_NAV = "bd2-hide-nav";
+  const KEY_TOC = "bd2-hide-toc";
+  const root = document.documentElement;
+
+  if (localStorage.getItem(KEY_NAV) === "true") root.dataset.hideNav = "true";
+  if (localStorage.getItem(KEY_TOC) === "true") root.dataset.hideToc = "true";
+
+  function setupSidebarToggles() {
+    if (document.querySelector(".bd2-sb-tab")) return;
+
+    const navBtn = document.createElement("button");
+    navBtn.type = "button";
+    navBtn.className = "bd2-sb-tab bd2-sb-tab--nav";
+    navBtn.setAttribute("aria-label", "Toggle navigation sidebar");
+
+    const tocBtn = document.createElement("button");
+    tocBtn.type = "button";
+    tocBtn.className = "bd2-sb-tab bd2-sb-tab--toc";
+    tocBtn.setAttribute("aria-label", "Toggle table of contents");
+
+    const updateState = () => {
+      const navHidden = root.dataset.hideNav === "true";
+      const tocHidden = root.dataset.hideToc === "true";
+
+      navBtn.textContent = navHidden ? "›" : "‹";
+      navBtn.title = navHidden ? "Show navigation" : "Hide navigation";
+
+      const toc = document.querySelector(".md-sidebar--secondary");
+      const hasToc = Boolean(toc && !toc.hidden && toc.querySelector(".md-nav__list > li"));
+      root.dataset.hasToc = String(hasToc);
+      tocBtn.hidden = !hasToc;
+      tocBtn.textContent = tocHidden ? "‹" : "›";
+      tocBtn.title = tocHidden ? "Show table of contents" : "Hide table of contents";
+    };
+
+    navBtn.addEventListener("click", () => {
+      const next = root.dataset.hideNav !== "true";
+      root.dataset.hideNav = String(next);
+      localStorage.setItem(KEY_NAV, String(next));
+      updateState();
+    });
+
+    tocBtn.addEventListener("click", () => {
+      const next = root.dataset.hideToc !== "true";
+      root.dataset.hideToc = String(next);
+      localStorage.setItem(KEY_TOC, String(next));
+      updateState();
+    });
+
+    document.body.append(navBtn, tocBtn);
+    updateState();
+
+    if (typeof document$ !== "undefined") {
+      document$.subscribe(updateState);
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setupSidebarToggles);
+  } else {
+    setupSidebarToggles();
+  }
 })();

@@ -10,7 +10,7 @@ icon: material/frequently-asked-questions
 
 ---
 
-![Commonly Asked Questions](assets/images/site-assets/index-pc-nav-1.avif){: .card-header-img }
+![Commonly Asked Questions](assets/images/site-assets/index-pc-nav/index-pc-nav-1.avif){: .card-header-img }
 # FAQ {: .sr-only }
 
 ## Gacha, Summons & Economy
@@ -167,7 +167,7 @@ icon: material/frequently-asked-questions
 
 ??? question "What to buy from Event Shop? {{ share_btn('eshop') }}"
     ![Event Shop Recommendations](assets/images/season-event/eshop_prio.avif)
-    {{ redirect_btn('content/events/', 'Learn more about Season Event', '#4caf50') }} 
+    {{ redirect_btn('content/events/', 'Learn more about Season Event', '#4caf50') }}
 
 ## Battle & Mechanics
 
@@ -294,7 +294,7 @@ icon: material/frequently-asked-questions
 ## Technical & Community
 
 ??? q-tc "How can I play the game on PC? {{ share_btn('pc') }}"
-    **You can download the client using [this link](https://pc.bd2.pmang.cloud/browndust2starter/starter/update/BD2StarterSetup.exe)**.
+    **You can download the client using [official Website](https://www.browndust2.com/en-us/)**.
 
 ??? q-tc "My characters appear to be black(ened). How do I fix it? {{ share_btn('censor') }}"
     This happens because **Silhouette Mode** is enabled. It uses silhouettes instead of sprites and disables animations. 
@@ -303,9 +303,20 @@ icon: material/frequently-asked-questions
     ??? image "Image Guide"
         ![Silhouette Mode Removal Brown Dust 2](assets/images/faq/censor.avif)
 
+??? q-tc "Are there different game versions? Which one do I want? {{ share_btn('versions') }}"
+    There are few game versions.
+    
+    * Standalone version (PC). It is more explicit (downloadable from official website, but requiring age verification), however, original voicecast is not available in this version, which includes most of the content as of now.
+
+    * Store versions (such as Google Play or App Store) (Mobile & PC) feature less explicit content (sprites), but require no additional verifications.
+
+    Regardless of the version, local law censorship applies whenever it is necessary.
+
 ??? q-tc "Is there censorship in this game? {{ share_btn('censorship') }}"
-    * One active form of censorship is for German citizens. There, a *few* game sprites have altered appearance, as well as some **Ability cutscenes**, **Medical Club Teresse Fated Guest**, and **Slap Pop Pop! Minigame** were removed.
-    * Another active form of censorship is for Korean citizens, where **Shattered Dream Palette** and **Retired Legend Olivier** cutscenes were modified, as well as **Retired Legend Olivier Fated Guest** was modified as well.
+    * You could treat [Store versions](#versions) as censored version. Nonetheless, same countries require modification of some aspects of the game. 
+
+    * For German citizens, *few* game sprites have altered appearance, as well as some **Ability cutscenes**. Additionally, , **Medical Club Teresse Fated Guest** and **Slap Pop Pop! Minigame** are removed. Launching the game with changed IP bypasses the modifications.
+    * For Korean citizens, where **Shattered Dream Palette** and **Retired Legend Olivier** cutscenes were modified, as well as **Retired Legend Olivier Fated Guest** was modified as well. Launching the game with changed IP bypasses the modifications.
     * The game is not legally accessible in **Vietnam** and **Netherlands**, but there are workarounds to download the game from there.
     
 ??? q-tc "How to display my own collection when asking for a team build? {{ share_btn('box') }}"

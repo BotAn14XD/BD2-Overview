@@ -1,12 +1,12 @@
 ---
 description: Brown Dust II Last Night Overview, Strategy and Tips
 comments: true
-hero: assets/images/site-assets/index-pc-nav-32.avif
-image: assets/images/site-assets/ln-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-32.avif
+image: assets/images/site-assets/banners/ln-banner.png
 icon: fontawesome/solid/dragon
 ---
 
-![Last Night](../assets/images/site-assets/index-pc-nav-32.avif){: .card-header-img fetchpriority=high loading=eager }
+![Last Night](../assets/images/site-assets/index-pc-nav/index-pc-nav-32.avif){: .card-header-img fetchpriority=high loading=eager }
 # Last Night {: .sr-only }
 
 Last Night is a [PvE](../misc/slang.md?term=PvE) mode where you are tasked with dealing as much damage to the boss called Seeker of Extinction (Seeker of the End, Atraxus) as possible.

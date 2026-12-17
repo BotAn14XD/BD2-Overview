@@ -1,13 +1,15 @@
 ---
 description: A utility tool that displays Brown Dust II Fiend Hunter Boss stats for every Stage, plus the archived Level stats and daily threshold damage of earlier Bosses.
 comments: true
-image: assets/images/site-assets/fh-calc-banner.png
-hero: assets/images/site-assets/index-pc-nav-29.avif
+image: assets/images/site-assets/banners/fh-calc-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-29.avif
 icon: material/calculator-variant
+hide:
+  - toc
 
 ---
 
-![Fiend Hunter Calculator](../assets/images/site-assets/index-pc-nav-29.avif){: .card-header-img fetchpriority=high loading=eager }
+![Fiend Hunter Calculator](../assets/images/site-assets/index-pc-nav/index-pc-nav-29.avif){: .card-header-img fetchpriority=high loading=eager }
 # Fiend Hunter Calculator {: .sr-only }
 
 !!! info "Stages and Archive"

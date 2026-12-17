@@ -5205,6 +5205,350 @@
           "wrong": "Magical Girls should be perfect."
         }
       ]
+    },
+    {
+      "id": "dominant-santa-valze",
+      "costume": "Dominant Santa Valze",
+      "character": "Valze",
+      "drinks": [
+        { "name": "Fragrant Whiskey", "icon": "assets/images/rapport/icons/icon_resource190004_398_3.avif" },
+        { "name": "Special Drink", "icon": "assets/images/rapport/icons/icon_resource190007_401_2.avif"}
+      ],
+      "encounters": [
+        {
+          "n": 1,
+          "intro": [
+            "After taking a sip of whiskey, Valze asks...",
+            "My men tend to burn out after a project with a big workload.",
+            "Most of them seem to lose their drive and spend their time idling away afterwards...",
+            "As their employer, how would you suggest I handle this?"
+          ],
+          "correct": "Give special rewards to your top performers.",
+          "wrong": "Snap them out of it with a stern warning."
+        },
+        {
+          "n": 2,
+          "intro": [
+            "Valze shows me the paperwork for Toire Company's assessment tests and says...",
+            "Toire Company has several assessment tests designed to assess the abilities of prospective employees.",
+            "For example, there's one where a candidate must solve 100 advanced business management problems...",
+            "But the fastest, surest way in is to last five minutes in a sparring match with me.",
+            "If you had to pick one... which would it be?"
+          ],
+          "correct": "Last five minutes in a sparring match with you.",
+          "wrong": "Solve 100 advanced business management problems."
+        },
+        {
+          "n": 3,
+          "intro": [
+            "Valze fiddles with her Santa outfit.",
+            "I wore this to the job fair the other day. For some reason, applications to the company surged and the job seekers at the event seemed far more enthusiastic.",
+            "And so I've decided to keep it on all hiring season...",
+            "But I feel it doesn't quite suit me... Perhaps it's because I rarely wear this sort of thing.",
+            "What do you think?"
+          ],
+          "correct": "I think it looks really good on you.",
+          "wrong": "It's not a great look for you."
+        },
+        {
+          "n": 4,
+          "intro": [
+            "Valze stares at me intently.",
+            "Suppose there's something you want. Something you'd do <i>anything</i> to get...",
+            "...but no amount of money or fame can buy it.",
+            "What would you do?"
+          ],
+          "correct": "I'd do whatever it takes to get it.",
+          "wrong": "I'd probably give up if it seemed hopeless."
+        },
+        {
+          "n": 5,
+          "intro": [
+            "After taking a sip of whiskey, Valze asks...",
+            "You run a restaurant yourself, so you must know that competence is what matters most when hiring.",
+            "What would you say is...",
+            "...the second most important quality in a candidate?"
+          ],
+          "correct": "Potential for growth.",
+          "wrong": "Looks."
+        },
+        {
+          "n": 6,
+          "intro": [
+            "After taking a sip of whiskey, Valze asks...",
+            "Most companies spoke of ideals and dreams at the job fair.",
+            "Personally, I think being upfront about the actual terms of the company would resonate more with applicants...",
+            "If you had to hold an info session for your restaurant, how would <i>you</i> proceed?"
+          ],
+          "correct": "Give them a speech with practical information.",
+          "wrong": "Give them an inspiring speech about ideals."
+        },
+        {
+          "n": 7,
+          "intro": [
+            "Valze lets out a small sigh.",
+            "There are occasionally those who ask strange favors of me in return for good performance.",
+            "Some have even brought me a whip and asked me to hit them with it...",
+            "Do you think I should indulge such requests?"
+          ],
+          "correct": "If that's what the employees want, for sure.",
+          "wrong": "You should say no to weird requests like that."
+        },
+        {
+          "n": 8,
+          "intro": [
+            "Toying with her whiskey glass, Valze asks...",
+            "I recently heard other companies have been running all sorts of events for their employees.",
+            "So I'm thinking Toire Company should hold its event... with surprise gift bags for everyone. It'd help shake off the stiff atmosphere...",
+            "You wouldn't happen to have some good ideas, would you?"
+          ],
+          "correct": "A daily essentials kit.",
+          "wrong": "A cute doll."
+        },
+        {
+          "n": 9,
+          "intro": [
+            "Toying with her whiskey glass, Valze asks...",
+            "A number of companies have been holding events to cultivate a friendlier image.",
+            "I myself plan to spend tomorrow attending a few... as reference for future events at Toire.",
+            "My employees would normally accompany me, but they all happen to be occupied at the moment.",
+            "If you're free tomorrow... would you care to join me?"
+          ],
+          "correct": "I should be free once I take care of everything at the restaurant.",
+          "wrong": "I guess I'll close the restaurant tomorrow."
+        },
+        {
+          "n": 10,
+          "intro": [
+            "After taking a sip of whiskey, Valze asks...",
+            "Any group needs a leader who can keep its members in line.",
+            "What quality do you believe matters most in a leader?"
+          ],
+          "correct": "A commanding presence.",
+          "wrong": "A willingness to be accepting and open-minded."
+        },
+        {
+          "n": 11,
+          "intro": [
+            "With a slight tilt of her whiskey glass, Valze asks...",
+            "Toire rewards employees for outstanding performance.",
+            "And such employees may ask for whatever they desire...",
+            "If <i>you</i> could ask me for any reward... what would you ask for?"
+          ],
+          "correct": "Your secrets on how to run a company.",
+          "wrong": "A head pat."
+        },
+        {
+          "n": 12,
+          "intro": [
+            "With a slight tilt of her whiskey glass, Valze asks...",
+            "I know this is an unusual question coming from me...",
+            "...but what constitutes a \"good boss\" for you?"
+          ],
+          "correct": "Someone who can help their staff grow in practical ways.",
+          "wrong": "Someone who supports their staff's hopes and dreams."
+        },
+        {
+          "n": 13,
+          "intro": [
+            "Valze stares at me intently.",
+            "It's never been my intention...",
+            "...but people often tell me that I look intimidating. Some even apologize just for meeting my gaze.",
+            "Do you find me intimidating as well?"
+          ],
+          "correct": "Not at all.",
+          "wrong": "A little."
+        },
+        {
+          "n": 14,
+          "intro": [
+            "Valze looks over the bottles on display.",
+            "That one's known as one of the strongest whiskeys in the world.",
+            "I've heard a single glass is enough to knock a person out..."
+          ],
+          "correct": "Quietly pour her a glass",
+          "wrong": "Quietly put the bottle away"
+        },
+        {
+          "n": 15,
+          "intro": [
+            "With a slight tilt of her whiskey glass, Valze asks...",
+            "I spotted a number of promising candidates at the job fair...",
+            "...but it turned out they were applying to rival companies.",
+            "Tell me, what do you think is the best way to win over such people?"
+          ],
+          "correct": "A higher salary.",
+          "wrong": "An appeal to their emotions."
+        }
+      ]
+    },
+    {
+      "id": "miracle-violet-palette",
+      "costume": "Miracle Violet Palette",
+      "character": "Palette",
+      "drinks": [
+        { "name": "Cold Beer", "icon": "assets/images/rapport/icons/icon_resource190002_396_3.avif" },
+        { "name": "Special Drink", "icon": "assets/images/rapport/icons/icon_resource190007_401_2.avif"}
+      ],
+      "encounters": [
+        {
+          "n": 1,
+          "intro": [
+            "Palette says she's wanted to be a magical girl ever since she was little.",
+            "I've always looked up to magical girls. The ones I saw on TV left such a huge impression on me... and I wanted to be just like them.",
+            "C-Can you guess what it was about magical girls that made me admire them so much...?"
+          ],
+          "correct": "How they can dazzle crowds.",
+          "wrong": "The power to defeat monsters."
+        },
+        {
+          "n": 2,
+          "intro": [
+            "Palette beams as she shows me a draft of the magical girl fan comic she's been working on as a hobby.",
+            "Th-This one also stars my favorite character... Pink Diamond. I went with one of the classics... a fight against a s-slime tentacle monster.",
+            "And since this is my 100th comic... I-I put extra work into the art this time!"
+          ],
+          "correct": "You really love Pink Diamond, don't you?",
+          "wrong": "Maybe you should let another magical girl star in the next one."
+        },
+        {
+          "n": 3,
+          "intro": [
+            "Palette tells me she designed and made her magical girl costume herself.",
+            "Th-There are plenty of cute ready-made costumes these days... but I usually make my own.",
+            "The store-bought ones don't really show off my figure... and they feel so restrictive. I-I guess I'm just more comfortable wearing something that's exactly my style...",
+            "Master, wh-what do you think of the costume I made...?"
+          ],
+          "correct": "It's definitely going to turn some heads.",
+          "wrong": "(It's so daring I don't even know where to look.)"
+        },
+        {
+          "n": 4,
+          "intro": [
+            "Palette is sprawled over the table today, looking like all the energy has been sucked right out of her.",
+            "Th-The gardening job I did today was exhausting... My back hurts from pulling weeds... And the client kept micromanaging me too...",
+            "<i>Sigh...</i> I-I just wanna get compliments... without all this hard work... I hate getting nagged..."
+          ],
+          "correct": "Console her",
+          "wrong": "Tell her she needs to grow up"
+        },
+        {
+          "n": 5,
+          "intro": [
+            "While chatting with Palette about food, I start to wonder what she likes to eat, so I ask her.",
+            "H-Hamburger steak! I love being able to take a big bite and just munch away... Hehehe!",
+            "I usually just have one big meal a day... so I like stuff that's easy to eat and really filling.",
+            "I've always dreamed of eating a gigantic hamburger steak someday... C-Could you make one for me if I come by the restaurant tomorrow?"
+          ],
+          "correct": "I'll make you an extra-large one.",
+          "wrong": "Sorry, but I have to stick to the proper portion size."
+        },
+        {
+          "n": 6,
+          "intro": [
+            "Palette shows me a magical girl figure still sealed in its box.",
+            "I-I finally got one! The new limited-edition Pink Diamond figure!",
+            "Just look at all this detail! A famous sculptor hand-sculpted the prototype out of Sculpey! And it's got butterfly joints, so you can recreate all of Pink Diamond's signature poses!",
+            "I bought one to keep sealed, one to display, one as a backup, one to recruit new fans, and one to give away... so most of my paycheck is gone, but they're worth every penny!"
+          ],
+          "correct": "Looks like you got a really good one. I can't spot a single paint flaw.",
+          "wrong": "I don't really follow all the technical jargon."
+        },
+        {
+          "n": 7,
+          "intro": [
+            "Palette seems to hate leaving the house on her days off.",
+            "I mean, if it's for something important or a magical girl event, that's different... B-But going out when I don't even need to...? Come on...",
+            "Y-You agree, right, Master?"
+          ],
+          "correct": "I'd rather stay cooped up at home too.",
+          "wrong": "I get restless if I stay home all day."
+        },
+        {
+          "n": 8,
+          "intro": [
+            "The alcohol seems to be getting to Palette. Her eyes well up as she tells me about something that upset her today.",
+            "I-I was having lunch with Liberta when this kid at the next table suddenly yelled, \"I've never seen a lady that tall before!\"",
+            "H-How tall do I look to you, Master...? I don't look... <i>that</i> tall, do I?"
+          ],
+          "correct": "About 170 cm?",
+          "wrong": "181 cm?"
+        },
+        {
+          "n": 9,
+          "intro": [
+            "Palette seems deeply attached to the magical girl agency where she works.",
+            "I-It was my first job interview. I was so nervous I thought for sure I wouldn't make the cut... but the boss must've seen something in me, because somehow I got hired.",
+            "Then once I actually started working there... the job was exhausting, and I never got to do anything that felt very magical girl-like. I even left for another job for a while...",
+            "But now... I don't want to work anywhere else. N-Not even a little. Kn-know why?"
+          ],
+          "correct": "You've gotten attached to your coworkers.",
+          "wrong": "Because the pay is good."
+        },
+        {
+          "n": 10,
+          "intro": [
+            "While flipping through the program for a magical girl-only event, Palette suddenly freezes when she reaches the list of artist booths.",
+            "W-Wait, I know this art style!",
+            "Th-This artist used to be huge in the fan comic scene before suddenly disappearing... and they're back! With a Pink Diamond doujinshi, no less!",
+            "I-I want to meet them and get an autograph in person... Wh-What should I have them sign?"
+          ],
+          "correct": "Have them sign a copy of their comic.",
+          "wrong": "Have them sign your body."
+        },
+        {
+          "n": 11,
+          "intro": [
+            "Palette approaches me, looking even more timid than usual.",
+            "Wh-Whenever I transform into a magical girl, I get lots of attention... but somehow, it never feels like enough.",
+            "So I thought I'd make a costume that stands out even more... I just can't decide what kind of design would work best."
+          ],
+          "correct": "Something bolder and more distinctive than what you wear now.",
+          "wrong": "Something trendy with more mainstream appeal."
+        },
+        {
+          "n": 12,
+          "intro": [
+            "Palette fidgets with her fingers for a while before finally asking in a cautious voice...",
+            "Okay, disclaimer. This isn't actually about me or anything. It's just a big what-if, but...",
+            "...hypothetically speaking, what if I got into a hobby that was exciting... but also a little... unusual? Wh-What would you do, Master?"
+          ],
+          "correct": "I'd let you have at it until you got tired of it.",
+          "wrong": "I'd give you a good scolding and set you straight."
+        },
+        {
+          "n": 13,
+          "intro": [
+            "Looking thoroughly drunk and a little dazed, Palette turns to me with a question.",
+            "Th-This isn't about me, okay...? It's about... a friend of mine.",
+            "She recently hit it off with this person who shares a lot of her interests... but she's been so desperate to get closer that she's started doing a few... <i>things</i>.",
+            "Like using soap that smells like that person... or forcing herself to drink their favorite drink even when she doesn't like the taste...",
+            "Don't you think that's kinda creepy...? I mean, it'd probably make the other person really uncomfortable... right?"
+          ],
+          "correct": "Not at all.",
+          "wrong": "Maybe a little."
+        },
+        {
+          "n": 14,
+          "intro": [
+            "A little tipsy, Palette lets out a tiny hiccup before turning to me with a question.",
+            "L-Let's say you came up with a dish by accident, and it turned out so good that it'd be a waste not to share it with everyone...",
+            "But it looked so weird that you just knew people would be put off before they even gave it a chance... Wh-What would you do?"
+          ],
+          "correct": "I'd still try to convince them to try it.",
+          "wrong": "I'd just keep it to myself and enjoy it in private."
+        },
+        {
+          "n": 15,
+          "intro": [
+            "Palette is scribbling something in her notebook and sneaking glances at me, when she suddenly shows me a character wearing a sheer swimsuit.",
+            "Th-This is a rough sketch for a new costume I've been working on... What do you think, Master?",
+            "I showed it to the boss and Liberta, and they both hated it... S-So I just wanted to know if it's really that awful..."
+          ],
+          "correct": "Looks liberating.",
+          "wrong": "Honestly, it doesn't do anything for me."
+        }
+      ]
     }
   ]
 }

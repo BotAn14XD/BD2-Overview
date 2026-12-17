@@ -2,13 +2,15 @@
 
 description: A comprehensive guide on spending money on (P2W) Packages. Search specific Packages, filter by necessary resource, date or efficiency.
 comments: true
-image: assets/images/site-assets/p2w-calc-banner.png
-hero: assets/images/site-assets/index-pc-nav-38.avif
+image: assets/images/site-assets/banners/p2w-calc-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-38.avif
 icon: fontawesome/solid/dollar
-
+hide:
+  - toc
+  
 ---
 
-![P2W Packs Calc](../assets/images/site-assets/index-pc-nav-38.avif){: .card-header-img fetchpriority=high loading=eager}
+![P2W Packs Calc](../assets/images/site-assets/index-pc-nav/index-pc-nav-38.avif){: .card-header-img fetchpriority=high loading=eager}
 # Package Value Calculator {: .sr-only }
 
 Package Value Calculator is a tool designed for spenders to use money on (P2W) Packages more efficiently.

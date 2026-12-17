@@ -1,3 +1,16 @@
+/* Team Builder — aligned with Gear Finder & Costume Breakpoints Material theme palette */
+#bd2-checker {
+  --bd-input-bg: var(--md-code-bg-color, #14171d);
+  --bd-input-border: var(--md-default-fg-color--lightest, rgba(255, 255, 255, 0.14));
+  --bd-btn-hover-border: var(--md-accent-fg-color, #5c9ce6);
+  --bd-emphasis: var(--md-default-fg-color, #e6e8ee);
+  --bd-muted: var(--md-default-fg-color--light, #9aa3b2);
+  --bd-gold: #e0a526;
+  --bd-accent-blue: #4a9eff;
+  --bd-teal: #3aa6a0;
+  --bd-error: #e05c5c;
+  --bd-focus: var(--md-accent-fg-color, #5c9ce6);
+}
 
 #bd2-checker .slots {
   display: grid;
@@ -18,11 +31,11 @@
   box-sizing: border-box;
   padding: 0.5rem 0.6rem;
   font-size: 0.95rem;
-  border-radius: 4px;
+  border-radius: 6px;
   border: 1px solid var(--bd-input-border);
   background-color: var(--bd-input-bg);
   color: var(--bd-emphasis);
-  transition: border-color 0.2s ease-in-out;
+  transition: border-color 0.15s ease;
 }
 
 #bd2-checker .unit-input::placeholder {
@@ -30,49 +43,62 @@
 }
 
 #bd2-checker .unit-input:focus-visible {
-  outline: 2px solid var(--bd-focus, #7db4ff);
+  outline: 2px solid var(--bd-focus);
   outline-offset: 2px;
   border-color: var(--bd-btn-hover-border);
 }
 
 #bd2-checker .controls {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.6rem;
   margin-bottom: 1.5rem;
 }
 
-
+/* Evaluation results */
 #bd2-checker .result {
-  padding: 0.6rem 0.8rem;
-  margin-bottom: 0.5rem;
-  border-radius: 4px;
-  border-left: 4px solid;
+  padding: 0.65rem 0.85rem;
+  margin-bottom: 0.55rem;
+  border: 1px solid var(--bd-input-border);
+  border-left: 3px solid;
+  border-radius: 8px;
+  background-color: var(--bd-input-bg);
   color: var(--bd-emphasis);
+  font-size: 0.86rem;
+  line-height: 1.4;
 }
 
 #bd2-checker .result.error {
-  background: color-mix(in srgb, #ef8383 15%, transparent);
-  border-color: #ef8383;
+  background: color-mix(in srgb, var(--bd-error) 12%, var(--bd-input-bg));
+  border-left-color: var(--bd-error);
 }
-#bd2-checker .result.error .tag { color: #ef8383; }
+#bd2-checker .result.error .tag { color: var(--bd-error); }
 
 #bd2-checker .result.warning {
-  background: color-mix(in srgb, var(--bd-gold) 15%, transparent);
-  border-color: var(--bd-gold);
+  background: color-mix(in srgb, var(--bd-gold) 12%, var(--bd-input-bg));
+  border-left-color: var(--bd-gold);
 }
 #bd2-checker .result.warning .tag { color: var(--bd-gold); }
 
 #bd2-checker .result.advice {
-  background: color-mix(in srgb, var(--bd-accent-blue) 15%, transparent);
-  border-color: var(--bd-accent-blue);
+  background: color-mix(in srgb, var(--bd-accent-blue) 12%, var(--bd-input-bg));
+  border-left-color: var(--bd-accent-blue);
 }
 #bd2-checker .result.advice .tag { color: var(--bd-accent-blue); }
 
+#bd2-checker .result.success {
+  background: color-mix(in srgb, var(--bd-teal) 12%, var(--bd-input-bg));
+  border-left-color: var(--bd-teal);
+}
+#bd2-checker .result.success .tag,
+#bd2-checker .result.success .badge { color: var(--bd-teal); }
+
 #bd2-checker .tag {
-  font-weight: bold;
+  font-weight: 700;
   text-transform: uppercase;
   font-size: 0.7rem;
-  margin-right: 0.4rem;
+  letter-spacing: 0.04em;
+  margin-right: 0.45rem;
 }
 
 #bd2-checker .empty-msg {
@@ -91,7 +117,7 @@
 
 #bd2-checker .cell {
   border: 1px solid var(--bd-input-border);
-  border-radius: 6px;
+  border-radius: 10px;
   background-color: var(--bd-input-bg);
   overflow: hidden;
   display: flex;
@@ -99,13 +125,20 @@
   height: 100%;
   padding-bottom: 0.5rem;
   position: relative;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
 }
 
 #bd2-checker .cell::before {
   content: attr(data-slot);
-  position: absolute; top: 5px; left: 5px; z-index: 2;
-  font-size: 0.7rem; font-weight: 700; opacity: 0.8;
-  color: white;
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  z-index: 2;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.85);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75);
 }
 
 #bd2-checker .cell:hover,
@@ -121,13 +154,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: color-mix(in srgb, var(--bd-input-border) 25%, transparent);
+  background: radial-gradient(
+    circle at 50% 35%,
+    color-mix(in srgb, var(--bd-btn-hover-border) 14%, var(--bd-input-bg)),
+    var(--bd-input-bg) 78%
+  );
 }
 
 #bd2-checker .cell-image-wrap img {
   width: 100%;
   height: 100%;
+  max-width: none;
   object-fit: cover;
+  object-position: center top;
   display: block;
 }
 
@@ -141,16 +180,15 @@
   position: absolute;
   bottom: 6px;
   right: 6px;
-  left: auto;
   padding: 2px 7px;
   font-size: 0.72rem;
   font-weight: 800;
   line-height: 1.2;
-  color: var(--bd-accent-blue, #7db4ff);
-  background: rgba(10, 16, 26, 0.88);
-  border: 1px solid color-mix(in srgb, var(--bd-accent-blue, #7db4ff) 50%, transparent);
-  border-radius: 4px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+  color: var(--bd-accent-blue);
+  background: color-mix(in srgb, var(--md-default-bg-color, #101319) 88%, transparent);
+  border: 1px solid color-mix(in srgb, var(--bd-accent-blue) 45%, transparent);
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(4px);
   pointer-events: none;
   z-index: 2;
@@ -172,25 +210,25 @@
   -webkit-user-select: none;
   border: 1px solid var(--bd-input-border);
   border-radius: 4px;
-  background-color: color-mix(in srgb, var(--bd-input-border) 25%, transparent);
+  background-color: color-mix(in srgb, var(--bd-emphasis) 5%, transparent);
   color: var(--bd-muted);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   padding: 0;
-  transition: all 0.15s ease;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
 }
 
 #bd2-checker .cell-drag-handle svg {
   fill: currentColor;
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 #bd2-checker .cell-drag-handle:hover,
 #bd2-checker .cell-drag-handle:focus-visible {
-  border-color: var(--bd-gold, #ffd700);
-  color: var(--bd-gold, #ffd700);
-  background-color: color-mix(in srgb, var(--bd-gold, #ffd700) 15%, transparent);
+  border-color: var(--bd-gold);
+  color: var(--bd-gold);
+  background-color: color-mix(in srgb, var(--bd-gold) 15%, transparent);
   outline: none;
 }
 
@@ -203,7 +241,7 @@
 }
 
 #bd2-checker .cell.drag-over {
-  outline: 2px dashed var(--bd-gold, #ffd700);
+  outline: 2px dashed var(--bd-gold);
   outline-offset: -2px;
 }
 
@@ -214,161 +252,39 @@
   pointer-events: none;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
   transform: scale(1.03);
-  border-radius: 6px;
+  border-radius: 10px;
 }
 
 #bd2-checker .cell-name {
   padding: 0.4rem 0.35rem 0.25rem;
   font-size: 0.75rem;
-  font-weight: bold;
+  font-weight: 700;
   line-height: 1.25;
   color: var(--bd-emphasis);
   display: flex;
   align-items: flex-start;
   justify-content: center;
   text-align: center;
+  text-wrap: balance;
   flex-grow: 1;
   min-height: 2.6rem;
 }
 
 #bd2-checker .cell-name.empty {
   color: var(--bd-muted);
+  font-weight: 500;
   font-style: italic;
-}
-
-/* --- Picker modal ---------------------------------------------------- */
-
-#bd2-checker .picker-backdrop {
-  position: fixed;
-  inset: 0;
-  background: color-mix(in srgb, black 55%, transparent);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 1000;
-}
-
-#bd2-checker .picker-backdrop[hidden] {
-  display: none;
-}
-
-#bd2-checker .picker-panel {
-  background-color: var(--bd-input-bg);
-  border: 1px solid var(--bd-input-border);
-  border-radius: 8px;
-  padding: 1rem;
-  width: min(600px, 90vw);
-  max-height: 80vh;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-#bd2-checker .picker-search {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 0.55rem 0.7rem;
-  font-size: 1rem;
-  border-radius: 4px;
-  border: 1px solid var(--bd-input-border);
-  background-color: var(--bd-input-bg);
-  color: var(--bd-emphasis);
-}
-
-#bd2-checker .picker-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
-  gap: 0.5rem;
-  overflow-y: auto;
-}
-
-#bd2-checker .picker-item {
-  cursor: pointer;
-  border: 1px solid transparent;
-  border-radius: 6px;
-  padding: 0.25rem;
-  text-align: center;
-  background: none;
-  color: inherit;
-  font: inherit;
-}
-
-#bd2-checker .picker-item:hover,
-#bd2-checker .picker-item:focus-visible {
-  border-color: var(--bd-btn-hover-border);
-  outline: none;
-}
-
-#bd2-checker .picker-item img,
-#bd2-checker .picker-item-noimg {
-  width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--bd-muted);
-  font-size: 1.4rem;
-  background-color: color-mix(in srgb, var(--bd-input-border) 25%, transparent);
-}
-
-#bd2-checker .picker-item-name {
-  font-size: 0.7rem;
-  margin-top: 0.25rem;
-  color: var(--bd-emphasis);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-#bd2-checker .picker-empty {
-  color: var(--bd-muted);
-  font-style: italic;
-  padding: 1rem;
-  text-align: center;
-}
-
-/* --- Cell reorder arrows --------------------------------------------- */
-
-#bd2-checker .cell-arrows {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0.35rem 0.3rem 0.15rem;
-}
-
-#bd2-checker .cell-arrow {
-  cursor: pointer;
-  border: 1px solid var(--bd-input-border);
-  border-radius: 3px;
-  background-color: var(--bd-input-bg);
-  color: var(--bd-emphasis);
-  font-size: 0.65rem;
-  line-height: 1;
-  padding: 0.15rem 0.4rem;
-}
-
-#bd2-checker .cell-arrow:hover:not(:disabled),
-#bd2-checker .cell-arrow:focus-visible {
-  border-color: var(--bd-btn-hover-border);
-  outline: none;
-}
-
-#bd2-checker .cell-arrow:disabled {
-  opacity: 0.3;
-  cursor: default;
 }
 
 #bd2-checker .version-badge {
   font-size: 0.65rem;
-  font-weight: 600;
+  font-weight: 700;
   vertical-align: middle;
-  padding: 0.2rem 0.5rem;
+  padding: 0.15rem 0.5rem;
   border-radius: 999px;
-  background: color-mix(in srgb, var(--bd-gold, #ffd700) 20%, transparent);
-  color: var(--bd-gold, #ffd700);
-  border: 1px solid color-mix(in srgb, var(--bd-gold, #ffd700) 40%, transparent);
+  background: color-mix(in srgb, var(--bd-gold) 18%, transparent);
+  color: var(--bd-gold);
+  border: 1px solid color-mix(in srgb, var(--bd-gold) 45%, transparent);
 }
 
 #bd2-checker .tool-notes {
@@ -391,6 +307,7 @@
 }
 
 /* --- Dupe Trigger & Popover Menu ------------------------------------ */
+
 #bd2-checker .cell-dupe-wrap {
   position: absolute;
   top: 5px;
@@ -399,22 +316,22 @@
 }
 
 #bd2-checker .cell-dupe-trigger {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   padding: 0;
   border-radius: 6px;
-  background: rgba(14, 22, 33, 0.75);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: color-mix(in srgb, var(--md-default-bg-color, #101319) 82%, transparent);
+  border: 1px solid var(--bd-input-border);
+  backdrop-filter: blur(4px);
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: border-color 0.12s ease, background-color 0.12s ease;
+  transition: border-color 0.12s ease;
 }
 
-/* Hover: highlight border only (no scaling) */
 #bd2-checker .cell-dupe-trigger:hover {
-  border-color: var(--bd-gold, #ffd700);
+  border-color: var(--bd-gold);
 }
 
 #bd2-checker .cell-dupe-img {
@@ -427,70 +344,15 @@
 #bd2-checker .cell-dupe-menu {
   position: absolute;
   top: calc(100% + 4px);
-  left: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  padding: 0;
-  background: rgba(14, 22, 33, 0.95);
-  border: 1px solid var(--bd-input-border);
-  border-radius: 6px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
-  backdrop-filter: blur(6px);
-  z-index: 20;
-  overflow: hidden;
-}
-
-#bd2-checker .cell-dupe-menu[hidden] {
-  display: none;
-}
-
-#bd2-checker .cell-dupe-item {
-  width: 32px;
-  height: 32px;
-  padding: 0;
-  box-sizing: border-box;
-  border: 1px solid transparent;
-  border-radius: 5px;
-  background: transparent;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: background-color 0.12s ease, border-color 0.12s ease;
-}
-
-#bd2-checker .cell-dupe-item:hover {
-  background-color: rgba(255, 255, 255, 0.15);
-  border-color: rgba(255, 255, 255, 0.3);
-}
-
-#bd2-checker .cell-dupe-item.active {
-  background-color: color-mix(in srgb, var(--bd-gold, #ffd700) 25%, transparent);
-  border-color: var(--bd-gold, #ffd700);
-}
-
-#bd2-checker .cell-dupe-item img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-  pointer-events: none;
-}
-
-/* Vertical popover flyout */
-#bd2-checker .cell-dupe-menu {
-  position: absolute;
-  top: calc(100% + 4px);
-  left: 0;
+  right: 0;
   display: flex;
   flex-direction: column;
   gap: 3px;
   padding: 4px;
-  background: rgba(14, 22, 33, 0.95);
+  background: color-mix(in srgb, var(--md-default-bg-color, #101319) 95%, transparent);
   border: 1px solid var(--bd-input-border);
-  border-radius: 6px;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+  border-radius: 7px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(6px);
   z-index: 20;
 }
@@ -499,7 +361,6 @@
   display: none;
 }
 
-/* Individual upgrade icon item inside menu */
 #bd2-checker .cell-dupe-item {
   width: 28px;
   height: 28px;
@@ -511,17 +372,17 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background-color 0.12s ease, transform 0.1s ease;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
 }
 
 #bd2-checker .cell-dupe-item:hover {
-  background-color: rgba(255, 255, 255, 0.12);
-  transform: scale(1.12);
+  background-color: color-mix(in srgb, var(--bd-emphasis) 12%, transparent);
+  border-color: var(--bd-input-border);
 }
 
 #bd2-checker .cell-dupe-item.active {
-  background-color: color-mix(in srgb, var(--bd-gold, #ffd700) 25%, transparent);
-  border-color: var(--bd-gold, #ffd700);
+  background-color: color-mix(in srgb, var(--bd-gold) 22%, transparent);
+  border-color: var(--bd-gold);
 }
 
 #bd2-checker .cell-dupe-item img {
@@ -531,16 +392,7 @@
   pointer-events: none;
 }
 
-/* Potential toggles list (Top-Right) */
-#bd2-checker .cell-potentials {
-  position: absolute;
-  top: 4px;
-  right: 4px;
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  z-index: 2;
-}
+/* --- Potential Toggles ---------------------------------------------- */
 
 #bd2-checker .cell-potentials-row {
   min-height: 32px;
@@ -549,89 +401,40 @@
   justify-content: center;
   gap: 8px;
   padding: 0 0.25rem;
-  margin-top: auto; 
+  margin-top: auto;
 }
 
 #bd2-checker .cell-pot-btn {
   width: 30px;
   height: 30px;
   padding: 2px;
-  border-radius: 10%;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(14, 22, 33, 0.85);
+  border-radius: 6px;
+  border: 1px solid var(--bd-input-border);
+  background: color-mix(in srgb, var(--md-default-bg-color, #101319) 85%, transparent);
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  opacity: 0.4;
+  opacity: 0.42;
   filter: grayscale(100%);
-  transition: opacity 0.15s ease, filter 0.15s ease, transform 0.1s ease, border-color 0.15s ease;
+  transition: opacity 0.15s ease, filter 0.15s ease, border-color 0.15s ease;
 }
 
 #bd2-checker .cell-pot-btn:hover {
-  transform: scale(1.15);
-  opacity: 0.75;
-  border-color: rgba(255, 255, 255, 0.5);
+  opacity: 0.8;
+  border-color: var(--bd-muted);
 }
 
 #bd2-checker .cell-pot-btn.active {
   opacity: 1;
-  filter: grayscale(0%) drop-shadow(0 0 5px var(--bd-gold, #ffd700));
-  border-color: var(--bd-gold, #ffd700);
+  filter: grayscale(0%) drop-shadow(0 0 4px color-mix(in srgb, var(--bd-gold) 70%, transparent));
+  border-color: var(--bd-gold);
 }
 
 #bd2-checker .cell-pot-btn img {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  border-radius: 10%;
+  border-radius: 4px;
   pointer-events: none;
-}
-
-/* Fallback text if an icon image is missing */
-#bd2-checker .pot-fallback-text {
-  font-size: 0.55rem;
-  font-weight: bold;
-  color: var(--bd-gold, #ffd700);
-  line-height: 1;
-  pointer-events: none;
-}
-
-#bd2-checker .picker-item.is-disabled {
-  opacity: 0.35;
-  filter: grayscale(100%);
-  cursor: not-allowed;
-  position: relative;
-}
-
-#bd2-checker .picker-item.is-disabled:hover {
-  border-color: transparent;
-}
-
-#bd2-checker .picker-item-badge {
-  position: absolute;
-  top: 6px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(0, 0, 0, 0.85);
-  color: var(--bd-muted);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  font-size: 0.6rem;
-  font-weight: 700;
-  padding: 1px 4px;
-  border-radius: 3px;
-  white-space: nowrap;
-  pointer-events: none;
-}
-
-.result.success {
-  background: rgba(34, 197, 94, 0.12);
-  border-left: 4px solid #22c55e;
-  color: #e2e8f0;
-}
-
-.result.success .badge {
-  background-color: #22c55e;
-  color: #0f172a;
-  font-weight: 700;
 }

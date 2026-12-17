@@ -2,12 +2,12 @@
 
 description: A comprehensive beginner guide for Brown Dust 2 covering Infinite Draw pick, Selective Ticket priorities, starter team compositions, daily farming loops, and key progression milestones.
 comments: true
-image: assets/images/site-assets/new-banner.png
-hero: assets/images/site-assets/index-pc-nav-27.avif
+image: assets/images/site-assets/banners/new-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-27.avif
 icon: material/book
 ---
 
-![New Player Page](./assets/images/site-assets/index-pc-nav-27.avif){: .card-header-img fetchpriority=high loading=eager }
+![New Player Page](./assets/images/site-assets/index-pc-nav/index-pc-nav-27.avif){: .card-header-img fetchpriority=high loading=eager }
 # New Player Page {: .sr-only }
 
 Welcome to **Brown Dust 2**!

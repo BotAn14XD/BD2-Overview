@@ -75,6 +75,10 @@ const ELEMENT_ICON_MAP = {
 };
 
 
+import { formatName } from "../costume-picker.mjs";
+
+
+
 // ---------------------------------------------------------------------
 //  Helpers
 // ---------------------------------------------------------------------
@@ -220,11 +224,12 @@ const validityRules = [
     },
     fire: (duplicates) => duplicates.length > 0,
     message: (duplicates, ctx) =>
-      duplicates.map((units) =>
-        ctx.mode.uniqueBy === "id"
+      duplicates.map((units) => {
+        const charLabel = units[0].characterName || formatName(units[0].character) || units[0].name;
+        return ctx.mode.uniqueBy === "id"
           ? `<strong>${units[0].name}</strong> is on your team ${units.length} times. Each costume can only be used once.`
-          : `Your team has multiple costumes of <strong>${units[0].character || units[0].name}</strong> (${names(units)}). You cannot use different costumes of the same character in the same team.`
-      )
+          : `Your team has multiple costumes of <strong>${charLabel}</strong> (${names(units)}). You cannot use different costumes of the same character in the same team.`;
+      })
   }
 ];
 

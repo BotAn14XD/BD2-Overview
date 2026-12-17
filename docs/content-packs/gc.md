@@ -2,13 +2,13 @@
 
 description: A comprehensive strategic guide to the Golden Colosseum in Brown Dust 2. Learn the colosseum rules, blessings, team compositions, and more.
 comments: true
-image: assets/images/site-assets/gc-banner.png
-hero: assets/images/site-assets/index-pc-nav-25.avif
+image: assets/images/site-assets/banners/gc-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-25.avif
 icon: material/sword-cross
 
 ---
 
-![Golden Colosseum](../assets/images/site-assets/index-pc-nav-25.avif){: .card-header-img fetchpriority=high loading=eager }
+![Golden Colosseum](../assets/images/site-assets/index-pc-nav/index-pc-nav-25.avif){: .card-header-img fetchpriority=high loading=eager }
 # Golden Colosseum {: .sr-only }
 
 **Golden Colosseum** is a weekly seasonal [PvP](../misc/slang.md?term=PvP) content.
@@ -29,18 +29,41 @@ To fight, you set up a **team** and **Blessings** tailored to the active season'
 
 Each battle, you spend 1 battle attempt. You are given **100 base attempts** per week. You can purchase up to **3 refills** (100 attempts each) for **10 {{Dia}} Dia** per refill, capping out at **400 attempts for 30 {{Dia}} Dia total** per season.
 
-Similarly to [Mirror Wars](./mirror-wars.md), the battles are automatic and do not require an active input from a player.
+As in [Mirror Wars](./mirror-wars.md), the battles are automatic and do not require an active input from a player.
 
 Winning against the opponent grants Points, and losing decreases Points, correspondingly. Unlike the Mirror Wars, though, losing in **Defense** does **not** affect your points; only your offense matters.
 
 !!! tip "Repeat Battle"
 
-    To save your time, you can use **Repeat Battle** feature. It will automatically start the battles and skip them after first Costume's Action until the set number of attempts is exhausted.
+    To save your time, you can use the **Repeat Battle** feature. It will automatically start the battles and skip them after the first Costume's Action until the set number of attempts is exhausted.
 
     To activate it, press **Repeat Battle** at the bottom right corner of the Golden Colosseum Menu.
 
     ??? image "Image Guide"
         ![Repeat Battle Guide](../assets/images/golden-colosseum/repeat-battle.avif)
+
+!!! tip "Background Mode"
+
+    You can use an even more advanced version of Repeat Battle called Background Mode. This feature will perform battles as usual, with the exception that you can perform other actions in-game while battles are running. 
+
+    To activate Background Mode, press the corresponding button when heading to the battle.
+
+    ??? image "Image Guide"
+        ![Background Mode](../assets/images/golden-colosseum/background-battle.avif)
+
+    Background Mode will run only if you keep your game running; upon closing, this feature will be stopped.
+
+    You can follow the progress from the Home Screen.
+
+    !!! image "Background Mode Indicator"
+        ![Background Mode Indicator](../assets/images/golden-colosseum/bg-mode-indicator.avif)
+    
+    After Background Mode is finished, you can view the results of the fights as usual or by pressing the Background Mode button.
+
+    ??? image "Background Mode Results"
+        ![Background Mode Results](../assets/images/golden-colosseum/bg-mode-results.avif)
+
+    You can cancel the Background Mode at any given time. 
 
 ---
 
@@ -127,7 +150,7 @@ To check the Rules of current and previous Seasons, press the corresponding menu
             </tr>
             <tr>
                 <td><strong>Cost</strong></td>
-                <td>160 <span class="yellow">(Rotates)</span><br>The total amount of points you can allocate for your team.</td>
+                <td>160 <span class="yellow">(Rotates)</span><br>The total number of points you can allocate for your team.</td>
             </tr>
             <tr>
                 <td><strong>Refill Limit</strong></td>
@@ -151,7 +174,7 @@ To check the Rules of current and previous Seasons, press the corresponding menu
             </tr>
             <tr>
                 <td><strong>Turn Progression</strong></td>
-                <td>All Characters <span class="yellow">(Consistent)</span><br>Determines when the turn ends.<br>Character represents end of the turn after each action.<br>All represents end of the turn after every action on the field.</td>
+                <td>All Characters <span class="yellow">(Consistent)</span><br>Determines when the turn ends.<br>Character represents the end of the turn after each action.<br>All represents the end of the turn after every action on the field.</td>
             </tr>
             <tr>
                 <td><strong>Cooldown</strong></td>
@@ -193,7 +216,7 @@ To check the Rules of current and previous Seasons, press the corresponding menu
 
 ### "Consistent" Rules
 
-While parameters labeled as <span class="yellow">(Consistent)</span> can technically be altered by developers in future seasons, they have remained stable defaults throughout 47 seasons:
+While parameters labeled as <span class="yellow">(Consistent)</span> can technically be altered by developers in future seasons, they have remained stable defaults throughout every season:
 
 * **Initiative:** You cannot choose whether you go first or second; initiative is decided randomly at the start of battle.
 * **Action Flow:** Units alternate turns individually based on placement order.<br>(`Player Costume 1 → Enemy Costume 1 → Player Costume 2 → Enemy Costume 2...`) (if you go first).

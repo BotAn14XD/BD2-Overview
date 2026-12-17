@@ -2,12 +2,12 @@
 
 description: A beginner-friendly guide and interactive checklist for Brown Dust II daily, weekly, and seasonal routines.
 comments: true
-image: assets/images/site-assets/checklists-banner.png
-hero: assets/images/site-assets/index-pc-nav-28.avif
+image: assets/images/site-assets/banners/checklists-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-28.avif
 icon: octicons/checklist-24
 ---
 
-![Game Routine Checklists](./assets/images/site-assets/index-pc-nav-28.avif){: .card-header-img fetchpriority=high loading=eager }
+![Game Routine Checklists](./assets/images/site-assets/index-pc-nav/index-pc-nav-28.avif){: .card-header-img fetchpriority=high loading=eager }
 # Game Routine Checklists {: .sr-only }
 
 This checklist helps you track Brown Dust II **Daily**, **Weekly**, **Biweekly**, **Seasonal**, and **Monthly** resets.

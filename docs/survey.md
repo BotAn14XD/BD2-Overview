@@ -2,12 +2,12 @@
 
 description: Help shape future guides, tools, and improvements for the BD2 Tactical Compendium.
 comments: false
-image: assets/images/site-assets/survey-banner.png
+image: assets/images/site-assets/banners/survey-banner.png
 icon: material/poll
 robots: noindex
 
 ---
-![Survey](assets/images/site-assets/index-pc-nav-22.avif){: .card-header-img }
+![Survey](assets/images/site-assets/index-pc-nav/index-pc-nav-22.avif){: .card-header-img }
 # Survey {: .sr-only }
 
 Takes ~30 seconds. Your answers directly decide which tools, presets, and guides get built next.
@@ -70,7 +70,7 @@ Takes ~30 seconds. Your answers directly decide which tools, presets, and guides
 <hr>
 
 <p><b>6. Which upcoming addition would help you the most?</b> <span class="subtext-label">(Pick up to 2)</span></p>
-<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Character Gear Presets">Character Gear Presets</label>
+<!--<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Character Gear Presets">Character Gear Presets</label>-->
 <label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Costume Dupe Breakpoints">Costume Dupe Breakpoints</label>
 <label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Starter / Budget Team Comps for Fiend Hunt & Content">Starter / Budget Team Comps for Fiend Hunt &amp; Content</label>
 <label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Interactive Fated Guest Guide">Interactive Fated Guest Guide</label>

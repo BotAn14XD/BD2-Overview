@@ -2,12 +2,12 @@
 
 description: Complete guide to the Territory Defense minigame in Brown Dust II, covering characters, Naughtifacts, stage bosses, and furniture buffs.
 comments: true
-image: assets/images/site-assets/territory-defense-banner.png
-hero: assets/images/site-assets/index-pc-nav-40.avif
+image: assets/images/site-assets/banners/territory-defense-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-40.avif
 icon: material/shield
 
 ---
-![Territory Defense](../assets/images/site-assets/index-pc-nav-40.avif){: .card-header-img fetchpriority=high loading=eager }
+![Territory Defense](../assets/images/site-assets/index-pc-nav/index-pc-nav-40.avif){: .card-header-img fetchpriority=high loading=eager }
 # Territory Defense {: .sr-only }
 
 Territory Defense is a minigame in the [Fantasia Territory](territory.md) Pack.

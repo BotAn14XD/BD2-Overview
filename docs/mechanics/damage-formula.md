@@ -1,11 +1,11 @@
 ---
 comments: true
-hero: assets/images/site-assets/index-pc-nav-3.avif
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-3.avif
 icon: material/calculator
 
 ---
 
-![Damage Formula](../assets/images/site-assets/index-pc-nav-3.avif){: .card-header-img fetchpriority=high loading=eager }
+![Damage Formula](../assets/images/site-assets/index-pc-nav/index-pc-nav-3.avif){: .card-header-img fetchpriority=high loading=eager }
 # Damage Formula {: .sr-only }
 
 !!! abstract "TL;DR"

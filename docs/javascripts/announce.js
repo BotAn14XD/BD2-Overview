@@ -1,14 +1,14 @@
 (function () {
   var CFG = {
-    id: "2026-12-anniversary",    // change this to show a new announcement again
+    id: "2026-12-routine-update",    // change this to show a new announcement again
     from: "",                    // optional first day it may show, "YYYY-MM-DD" (local date of the visitor)
-    until: "2026-12-10",                   // optional LAST day it shows, "YYYY-MM-DD". After that it never appears, whatever the visitor did
+    until: "2026-12-20",                   // optional LAST day it shows, "YYYY-MM-DD". After that it never appears, whatever the visitor did
     mode: "modal",               // "modal": centered, dims the page; "toast": card in the corner that doesn't block the page
     mobileMode: "toast",         // mode used on phones (width <= 600px); "" = same as mode
     delay: 1500,                 // ms after the first page load
-    title: "3.5th Anniversary Update",
-    text: "P2W Packages Calculator, Team Evaluator v2.0, a Code System guide and more.",
-    image: "assets/images/site-assets/anniversary-update-banner.png",                   // optional banner, path relative to the site root, e.g. "assets/images/announce.png"
+    title: "Routine Update & Gear Presets Page!",
+    text: "Gear Presets (Builds) Page, Rapport Update, various fixes and more!",
+    image: "assets/images/site-assets/routine-update.png",                   // optional banner, path relative to the site root, e.g. "assets/images/announce.png"
     link: "changelog/",          // relative to the site root
     linkLabel: "See what's new",
     rememberLabel: "Don't show this again",
