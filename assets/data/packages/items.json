@@ -1,0 +1,171 @@
+{
+ "draw_ticket": {
+  "name": "Draw Ticket",
+  "value": 200.0,
+  "icon": "Draw_Ticket"
+ },
+ "selective_draw_ticket": {
+  "name": "Selective Draw Ticket",
+  "value": 184.078,
+  "icon": "Selective_Draw_Ticket"
+ },
+ "free_dia": {
+  "name": "Free Dia",
+  "value": 1.0,
+  "icon": "Dia"
+ },
+ "paid_dia": { 
+  "name": "Paid Dia",
+  "value": 2.666666667,
+  "icon": "Dia",
+  "usd": 0.0069223
+},
+ "tear_of_goddess": {
+  "name": "Tear of Goddess",
+  "value": 400.0,
+  "highlight": true,
+  "icon": "Tear_of_Goddess"
+ },
+ "gold": {
+  "name": "Gold",
+  "value": 0.0002,
+  "abbr": true,
+  "icon": "Gold"
+ },
+ "cooked_rice": {
+  "name": "Cooked Rice",
+  "value": 2.833333333,
+  "icon": "Cooked_Rice"
+ },
+ "torch": {
+  "name": "Torch",
+  "value": 2.833333333,
+  "icon": "Torch"
+ },
+ "refining_powder": {
+  "name": "Refining Powder",
+  "value": 0.03,
+  "abbr": true,
+  "icon": "Refining_Powder"
+ },
+ "ancient_crystal": {
+  "name": "Ancient Crystal",
+  "value": 7.5,
+  "icon": "Ancient_Crystal"
+ },
+ "refining_crystal": {
+  "name": "Refining Crystal",
+  "value": 0.3,
+  "icon": "Refining_Crystal"
+ },
+ "star4_r_contract": {
+  "name": "★4 R. Contract",
+  "value": 666.666667,
+  "icon": "S4_R_Contract"
+ },
+ "star5_r_contract": {
+  "name": "★5 R. Contract",
+  "value": 6666.666667,
+  "icon": "S5_R_Contract"
+ },
+ "deco_coin": {
+  "name": "Deco Coin",
+  "value": 1.0,
+  "icon": "Deco_Coin"
+ },
+ "ability_pill": {
+  "name": "Ability Pill",
+  "value": 0.0,
+  "icon": "Ability_Pill"
+ },
+ "awakening_elixir": {
+  "name": "Awakening Elixir",
+  "value": 5.0,
+  "icon": "Awakening_Elixir"
+ },
+ "potential_liberation_support_set": {
+  "name": "Potential Liberation Support Set",
+  "value": 10200.0
+ },
+ "awakening_support_set": {
+  "name": "Awakening Support Set",
+  "value": 13300.0
+ },
+ "level_growth_support_set": {
+  "name": "Level Growth Support Set",
+  "value": 3525.0
+ },
+ "venomous_touch_craft_material_chest": {
+  "name": "Venomous Touch Craft Material Chest",
+  "value": 100.0
+ },
+ "recommended_star5_costume_selective_ticket": {
+  "name": "Recommended ★5 Costume Selective Ticket",
+  "value": 6666.666667,
+  "icon": "Recommended_S5_Selective_Tickets"
+ },
+ "ur_physical_iii_set": {
+  "name": "UR Physical III Set",
+  "value": 1500.0
+ },
+ "ur_magic_iii_set": {
+  "name": "UR Magic III Set",
+  "value": 1500.0
+ },
+ "ur_legendary_iv_communal_gear_0_random_box": {
+  "name": "UR Legendary (IV) Communal Gear +0 Random Box",
+  "value": 750.0
+ },
+ "ur_legendary_gear_chest": {
+  "name": "UR Legendary Gear Chest",
+  "value": 3750.0
+ },
+ "iv_gear_set_physical": {
+  "name": "IV Gear Set (Physical)",
+  "value": 3750.0
+ },
+ "iv_gear_set_magic": {
+  "name": "IV Gear Set (Magic)",
+  "value": 3750.0
+ },
+ "essence_of_strength": {
+  "name": "Essence of Strength",
+  "value": 2.0,
+  "icon": "Essence_of_Strength"
+ },
+ "essence_of_perseverance": {
+  "name": "Essence of Perseverance",
+  "value": 2.0,
+  "icon": "Essence_of_Perseverance"
+ },
+ "essence_of_life": {
+  "name": "Essence of Life",
+  "value": 2.0,
+  "icon": "Essence_of_Life"
+ },
+ "spark_of_rampage": {
+  "name": "Spark of Rampage",
+  "value": 90.0,
+  "highlight": true,
+  "icon": "Spark_of_Rampage"
+ },
+ "engraving_scroll": {
+  "name": "Engraving Scroll",
+  "value": 10.0,
+  "icon": "Engraving_Scroll"
+ },
+ "3rd_anniversary_costume_selective_ticket": {
+  "name": "3rd Anniversary Costume Selective Ticket",
+  "value": 6666.666667,
+  "icon": "Third_Anniversary_S5_Costume_Draw_Ticket"
+ },
+ "costume_select_ticket": {
+  "name": "Costume Select Ticket",
+  "value": 6666.666667
+ },
+ "school_track_and_field_club_set": {
+  "name": "School Track and Field Club Set",
+  "value": null,
+  "cosmetic": true
+ }
+}
