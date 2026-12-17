@@ -2,12 +2,12 @@
 
 description: A technical guide to the Brown Dust 2 Burst System. Includes detailed information on skill enhancement costs, unlock requirements, and optimal usage strategies for high-level play
 comments: true
-image: assets/images/site-assets/burst-system-banner.png
-hero: assets/images/site-assets/index-pc-nav-6.avif
+image: assets/images/site-assets/banners/burst-system-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-6.avif
 icon: simple/sparkpost
 
 ---
-![Burst System](../assets/images/site-assets/index-pc-nav-6.avif){: .card-header-img fetchpriority=high loading=eager }
+![Burst System](../assets/images/site-assets/index-pc-nav/index-pc-nav-6.avif){: .card-header-img fetchpriority=high loading=eager }
 # Burst System {: .sr-only }
 
 The Burst System is one of the costume upgrading systems.<br>**It allows you to spend more SP to activate the ability in exchange for having the ability enhanced.**
@@ -211,6 +211,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Bikini Agent Sylvia** **Bursts 1,3**{.yellow}
     * **Ame-no-Mitori Tenka Izumo** **Burst 1**{.magenta}
     * **Starlight Guardian Tyr** **Bursts 1-2**{.yellow}
+    * **Dominant Santa Valze** **Bursts 1-2**{.yellow}
     * **Night of Betrayal Valze** **Bursts 1-2**{.yellow}
     * **Cheers to Victory Venaka** **Bursts 1-3**{.yellow}
     * **DJ Venaka** **Burst 1**{.yellow}
@@ -246,6 +247,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Magical Violet Palette** **Bursts 2-3**{.yellow}
     * **Steel Engine Rafina** **Burst 3**{.yellow}
     * **Lord of the Cosmos Ren Yamashiro** **Bursts 2-3**{.magenta}
+    * **White Cat Rou** **Bursts 1-3**{.yellow}
     * **Thorn of the Desert Rubia** **Burst 2**{.yellow}
     * **Pure Santa Sacred Justia** **Burst 3**{.yellow}
     * **Reclaimed Destiny Sacred Justia** **Bursts 2-3**{.yellow}
@@ -255,6 +257,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Bikini Agent Sylvia** **Burst 2**{.yellow}
     * **Ame-no-Mitori Tenka Izumo** **Bursts 2-3**{.magenta}
     * **Starlight Guardian Tyr** **Burst 3**{.yellow}
+    * **Dominant Santa Valze** **Burst 3**{.yellow}
     * **Night of Betrayal Valze** **Burst 3**{.yellow}
     * **DJ Venaka** **Bursts 2-3**{.yellow}
     * **Snow White Ventana** **Burst 2**{.yellow}

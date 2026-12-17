@@ -2,12 +2,12 @@
 
 description: A technical guide to the Brown Dust 2 Territory management mode. Includes detailed information on resource generation, skill scaling formulas, building priorities, and optimization strategies for cooking and recruitment.
 comments: true
-image: assets/images/site-assets/territory-banner.png
-hero: assets/images/site-assets/index-pc-nav-20.avif
+image: assets/images/site-assets/banners/territory-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-20.avif
 icon: material/terrain
 
 ---
-![Territory](../assets/images/site-assets/index-pc-nav-20.avif){: .card-header-img fetchpriority=high loading=eager }
+![Territory](../assets/images/site-assets/index-pc-nav/index-pc-nav-20.avif){: .card-header-img fetchpriority=high loading=eager }
 # Territory {: .sr-only }
 
 Territory is a cozy management mode where players gather resources through farming, logging, and mining to build, landscape, and customize their own town while populating it with character residents.
@@ -1055,10 +1055,23 @@ To gather earned resources, press **Business Management** in the main menu.
 ??? image "Image Guide"
     ![Collecting Resources from Helpers](../assets/images/territory/helper-idle.avif)
 
+## Territory Defense
+
+Territory Defense is a minigame inside Territory. It is mostly isolated minigame that does not impact Territory progress, except awarding few furniture pieces.
+
+It is a sort of stage-based RPG minigame.
+
+!!! image "Territory Defense"
+    ![Territory Defense](../assets/images/territory/territory-defense/territory-battle.avif)
+
+To learn more about Territory Defense, check the [corresponding article](territory-defense.md).
+
+{{ redirect_btn('life-sim/territory-defense/', 'Learn more about Territory Defense', '#4caf50') }}
+
 ## Related Links
 
 * [Territory Codex | Brown Dust II Database by <u>Souseha</u>](https://browndust2-db.souseha.com/en/territory)
-
+* [Territory Defense](territory-defense.md)
 <!--{{ territory_table() }}
 
 {{ crop_table() }}

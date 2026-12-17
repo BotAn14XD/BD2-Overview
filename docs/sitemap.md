@@ -23,14 +23,15 @@
             * [The Soul Wager](content-packs/soul-wager.md)
         * Life Sim Content Packs
             * [Fantasia Territory](life-sim/territory.md)
-            * [Territory Defense](life-sim/territory.md)
+            * [Territory Defense](life-sim/territory-defense.md)
         * [Fiend Hunter](content/fh.md)
         * [Guild Raid](content/raid.md)
         * [Rapport](content/rapport.md)
         * [Season Events](content/events.md)
         * [Taros Tactical Manual](content/ttm.md)
-    * Miscellaneous
+    * Tools & Utilities
         * [Fiend Hunter Calculator](misc/fh-calc.md)
+        * [Gear Presets](misc/gear-presets.md)
         * [Game Slang](misc/slang.md)
         * [Team Evaluator](misc/team-evaluator.md)
         * [Package Value Calculator](misc/p2w-calc.md)

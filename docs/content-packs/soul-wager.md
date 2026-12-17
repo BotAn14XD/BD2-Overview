@@ -2,13 +2,13 @@
 
 description: A comprehensive strategic guide to The Soul Wager in Brown Dust II. Learn field grid placement, Battle Shop logic, and cheese strategies to easily clear all seasonal boards.
 comments: true
-image: assets/images/site-assets/the-soul-wager-banner.png
-hero: assets/images/site-assets/index-pc-nav-21.avif
+image: assets/images/site-assets/banners/the-soul-wager-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-21.avif
 icon: material/chess-bishop
 
 
 ---
-![The Soul Wager](../assets/images/site-assets/index-pc-nav-21.avif){: .card-header-img fetchpriority=high loading=eager }
+![The Soul Wager](../assets/images/site-assets/index-pc-nav/index-pc-nav-21.avif){: .card-header-img fetchpriority=high loading=eager }
 # The Soul Wager {: .sr-only }
 
 **The Soul Wager** is an Auto Battler Inventory Management Content Pack. In it, your goal is to clear a set number of **Boards** (each consisting of several stages) within a limited number of attempts within the same Board.
@@ -150,6 +150,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
         </thead>
         <tbody>
             <tr>
+                <td>Alec - Sword Breaker</td>
+                <td>5</td>
+            </tr>
+            <tr>
                 <td>Alec - The Destruction</td>
                 <td>12</td>
             </tr>
@@ -171,6 +175,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
             </tr>
             <tr>
                 <td>Angelica - Neon Savior</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>Angelica - Pool Party</td>
                 <td>10</td>
             </tr>
             <tr>
@@ -196,6 +204,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
             <tr>
                 <td>Blade - Onsen Swordfighter</td>
                 <td>8</td>
+            </tr>
+            <tr>
+                <td>Blade - Young Lady</td>
+                <td>16</td>
             </tr>
             <tr>
                 <td>Carlson - The Mercenary Knight</td>
@@ -246,6 +258,14 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>12</td>
             </tr>
             <tr>
+                <td>Diana - Magical Innovator</td>
+                <td>8</td>
+            </tr>
+            <tr>
+                <td>Eclipse - Beach Vacation</td>
+                <td>6</td>
+            </tr>
+            <tr>
                 <td>Eclipse - Dimension Witch</td>
                 <td>5</td>
             </tr>
@@ -259,6 +279,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
             </tr>
             <tr>
                 <td>Eleaneer - B-Rank Idol</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>Eleaneer - Piercing Magic Bow</td>
                 <td>9</td>
             </tr>
             <tr>
@@ -318,8 +342,16 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>8</td>
             </tr>
             <tr>
+                <td>Gray - B-Rank Manager</td>
+                <td>5</td>
+            </tr>
+            <tr>
                 <td>Gray - Mist Man</td>
                 <td>7</td>
+            </tr>
+            <tr>
+                <td>Gray - Pool Party</td>
+                <td>5</td>
             </tr>
             <tr>
                 <td>Gray - Vanguard</td>
@@ -350,6 +382,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>8</td>
             </tr>
             <tr>
+                <td>Justia - Kendo Club</td>
+                <td>6</td>
+            </tr>
+            <tr>
                 <td>Justia - Knight of Blood</td>
                 <td>9</td>
             </tr>
@@ -360,6 +396,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
             <tr>
                 <td>Justia - White Reaper</td>
                 <td>3</td>
+            </tr>
+            <tr>
+                <td>Kry - Liberated Marauder/td>
+                <td>4</td>
             </tr>
             <tr>
                 <td>Lathel - Dark Knight</td>
@@ -376,6 +416,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
             <tr>
                 <td>Lathel - Lone Survivor</td>
                 <td>3</td>
+            </tr>
+            <tr>
+                <td>Lathel - Pool Party</td>
+                <td>5</td>
             </tr>
             <tr>
                 <td>Lathel - Promise of Vengeance</td>
@@ -402,6 +446,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>16</td>
             </tr>
             <tr>
+                <td>Liatris - Maid Name R</td>
+                <td>10</td>
+            </tr>
+            <tr>
                 <td>Liatris - Neon Stalker</td>
                 <td>8</td>
             </tr>
@@ -414,12 +462,20 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>16</td>
             </tr>
             <tr>
+                <td>Liberta - Miracle Rose</td>
+                <td>11</td>
+            </tr>
+            <tr>
                 <td>Liberta - Onsen Manager</td>
                 <td>6</td>
             </tr>
             <tr>
                 <td>Lisianne - Wandering Priest</td>
                 <td>5</td>
+            </tr>
+            <tr>
+                <td>Loen - Celebrity Bunny</td>
+                <td>10</td>
             </tr>
             <tr>
                 <td>Loen - Last Hope</td>
@@ -465,6 +521,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>Michaela - Queen of Signatures</td>
                 <td>7</td>
             </tr>
+             <tr>
+                <td>Morpeah - Apostle</td>
+                <td>11</td>
+            </tr>
             <tr>
                 <td>Morpeah - Beach Vacation</td>
                 <td>10</td>
@@ -502,8 +562,20 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>5</td>
             </tr>
             <tr>
+                <td>Olivier - Retired Legend</td>
+                <td>16</td>
+            </tr>
+            <tr>
                 <td>Olstein - Fiend Scholar</td>
                 <td>4</td>
+            </tr>
+            <tr>
+                <td>Olstein - Sage of Blue Clouds</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>Palette - Miracle Violet</td>
+                <td>11</td>
             </tr>
             <tr>
                 <td>Palette - Shattered Dream</td>
@@ -534,8 +606,16 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>16</td>
             </tr>
             <tr>
+                <td>Remnunt - Combat Doctor</td>
+                <td>4</td>
+            </tr>
+            <tr>
                 <td>Rigenette - Little Hunter</td>
                 <td>3</td>
+            </tr>
+            <tr>
+                <td>Rou - Nature's Claw</td>
+                <td>6</td>
             </tr>
             <tr>
                 <td>Rou - Red Riding Hood</td>
@@ -548,6 +628,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
             <tr>
                 <td>Rou - White Cat</td>
                 <td>7</td>
+            </tr>
+            <tr>
+                <td>Rubia - Maid Bikini</td>
+                <td>6</td>
             </tr>
             <tr>
                 <td>Rubia - Maid Name C</td>
@@ -614,6 +698,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>12</td>
             </tr>
             <tr>
+                <td>Sylvia - Bikini Agent</td>
+                <td>16</td>
+            </tr>
+            <tr>
                 <td>Sylvia - Desert Flower</td>
                 <td>6</td>
             </tr>
@@ -646,8 +734,16 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
                 <td>7</td>
             </tr>
             <tr>
+                <td>Ventana - Comeback Idol</td>
+                <td>10</td>
+            </tr>
+            <tr>
                 <td>Ventana - Snow White</td>
                 <td>10</td>
+            </tr>
+            <tr>
+                <td>Wiggle - Bomb Fanatic</td>
+                <td>4</td>
             </tr>
             <tr>
                 <td>Wiggle - Bomb in the Hoodie</td>
@@ -672,6 +768,10 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
             <tr>
                 <td>Yuri - Whitebolt</td>
                 <td>9</td>
+            </tr>
+            <tr>
+                <td>Zenith - Poolside Guardian</td>
+                <td>8</td>
             </tr>
             <tr>
                 <td>Zenith - Robin Hood</td>
@@ -772,7 +872,7 @@ Each board piece has an equal chance to appear within the **same Grade**; howeve
     ??? image "Reroll Button"
         ![Reroll Button](../assets/images/soul-wager/reroll.avif)
 
-    Rerolling costs 1 {{ Soul_Token }} **Soul Token** and increases by 1 after every 4 <!--5--> rolls within the same **Formation Phase**. Therefore, it is not recommended to reroll more than 4-5<!--5-6--> times per Phase.
+    Rerolling costs 1 {{ Soul_Token }} **Soul Token** and increases by 1 after every 6 rolls within the same **Formation Phase**. Therefore, it is not recommended to reroll more than 6-7 times per Phase.
 
 !!! example "Selling"
     You can sell existing Board Pieces to obtain some {{ Soul_Token }} **Soul Tokens** back. To do that, either select a board piece and click **Sell**, or directly **drag** the piece to the Sell button.
@@ -932,6 +1032,10 @@ The damage scales every 3 seconds upward according to the following logic:
 
 ## Strategy
 
+!!! warning "OUTDATED INFORMATION"
+    ![Sad Glupy](../assets/images/site-assets/illust_npcface0013210114_74.avif){.icon-portrait align=left}
+    **The information below is related to the previous Season. It requires some time to obtain information regarding new Season. Thank you for your patience!**
+
 Current Season revolves mainly around Poison and Frost stacking. 
 
 DPS that show themselves the best are **Nebris — Labyrinth Gatekeeper** and **Blade — Apostle**.
@@ -939,6 +1043,8 @@ DPS that show themselves the best are **Nebris — Labyrinth Gatekeeper** and **
 When in comes to Supports / Curse units, there are a lot of options, such as **Refithea — Poolside Fairy**, **Celia — The Curse**, **Cynthia — Warmth within the Severe Cold** and others.
 
 You can check more detailed suggestions in [Soul Wager Library](https://babylath.github.io/browndust2-library/guide/current-season/).
+
+{{ redirect_btn('https://babylath.github.io/browndust2-library/guide/current-season/', 'Check Detailed Soul Wager Strategy', '#4caf50') }}
 
 <!--Boards 1 — 3 don't require a specific strategy, since the enemy isn't that strong. As long as you build decent synergy within the team, it should work well.
 

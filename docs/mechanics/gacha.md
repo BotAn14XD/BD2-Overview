@@ -1,13 +1,13 @@
 ---
 description: 
 comments: true
-image: assets/images/site-assets/gacha-banner.png
-hero: assets/images/site-assets/index-pc-nav-31.avif
+image: assets/images/site-assets/banners/gacha-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-31.avif
 icon: material/dice-multiple
 
 ---
 
-![Gacha](../assets/images/site-assets/index-pc-nav-31.avif){: .card-header-img fetchpriority=high loading=eager }
+![Gacha](../assets/images/site-assets/index-pc-nav/index-pc-nav-31.avif){: .card-header-img fetchpriority=high loading=eager }
 # Gacha {: .sr-only }
 
 Gacha is the main source of getting **Costumes** of Characters and Character's [Exclusive Gear](../progression/gear.md#exclusive-gear).

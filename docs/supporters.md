@@ -2,13 +2,13 @@
 
 description: A page that give a tribute to the people that keep Compendium running via Patreon or other means.
 comments: false
-image: assets/images/site-assets/supporters-banner.png
-hero: assets/images/site-assets/index-pc-nav-33.avif
+image: assets/images/site-assets/banners/supporters-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-33.avif
 robots: noindex
 
 ---
 
-![Compendium Supporters](assets/images/site-assets/index-pc-nav-33.avif){: .card-header-img fetchpriority=high loading=eager }
+![Compendium Supporters](assets/images/site-assets/index-pc-nav/index-pc-nav-33.avif){: .card-header-img fetchpriority=high loading=eager }
 # Compendium Supporters {: .sr-only }
 
 A heartfelt thank you to everyone helping keep the Compendium running!

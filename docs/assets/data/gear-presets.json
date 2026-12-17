@@ -1,0 +1,657 @@
+{
+  "version": 1,
+  "enemyTypes": [
+    "physical",
+    "magic",
+    "fixed"
+  ],
+  "tokens": {
+    "ownAtk": {
+      "physical": "atk",
+      "magic": "matk"
+    },
+    "ownAtkPct": {
+      "physical": "atkPct",
+      "magic": "matkPct"
+    }
+  },
+  "stats": {
+    "atk": {
+      "label": "ATK",
+      "icon": "icon_stats_physical_l"
+    },
+    "atkPct": {
+      "label": "ATK%",
+      "icon": "icon_stats_physical_l"
+    },
+    "matk": {
+      "label": "MATK",
+      "icon": "icon_stats_magical_l"
+    },
+    "matkPct": {
+      "label": "MATK%",
+      "icon": "icon_stats_magical_l"
+    },
+    "hp": {
+      "label": "HP",
+      "icon": "icon_stats_hp_l"
+    },
+    "hpPct": {
+      "label": "HP%",
+      "icon": "icon_stats_hp_l"
+    },
+    "def": {
+      "label": "DEF",
+      "icon": "icon_stats_physicaldef_l"
+    },
+    "mres": {
+      "label": "MRES",
+      "icon": "icon_stats_magicaldef_l"
+    },
+    "critDmg": {
+      "label": "Crit DMG",
+      "icon": "icon_stats_criticalhit_l"
+    },
+    "critRate": {
+      "label": "Crit Rate",
+      "icon": "icon_stats_critical_l"
+    }
+  },
+  "badges": {
+    "approx": {
+      "label": "Approximation",
+      "text": "This is a good general build, but not necessarily the best for your exact team and content."
+    },
+    "niche": {
+      "label": "Niche",
+      "text": "Usually Characters like these do not perform good. Building it is usually not worth the resources."
+    },
+    "minimal": {
+      "label": "Barely matters",
+      "text": "For most Supports, Gear does not matter. Build below only if you really need it."
+    },
+    "none": {
+      "label": "Not covered",
+      "text": "PvP unit or not reviewed yet."
+    }
+  },
+  "items": {
+    "evil_dragons_blade": {
+      "name": "Evil Dragon's Blade",
+      "slot": "weapon",
+      "type": "physical",
+      "icon": "icon_equipment4101_61",
+      "attrs": [
+        "atk",
+        "critDmg"
+      ]
+    },
+    "hammer_of_thunder": {
+      "name": "Hammer of Thunder",
+      "slot": "weapon",
+      "type": "physical",
+      "icon": "icon_equipment4102_62",
+      "attrs": [
+        "atk",
+        "atkPct"
+      ]
+    },
+    "peerless_javelin": {
+      "name": "Peerless Javelin",
+      "slot": "weapon",
+      "type": "physical",
+      "icon": "icon_equipment4103_63",
+      "attrs": [
+        "atk",
+        "atk"
+      ]
+    },
+    "travel_gods_friend": {
+      "name": "Travel God's Friend",
+      "slot": "weapon",
+      "type": "magic",
+      "icon": "icon_equipment4104_64",
+      "attrs": [
+        "matk",
+        "critDmg"
+      ]
+    },
+    "eye_of_the_destroyer": {
+      "name": "Eye of the Destroyer",
+      "slot": "weapon",
+      "type": "magic",
+      "icon": "icon_equipment4105_65",
+      "attrs": [
+        "matk",
+        "matkPct"
+      ]
+    },
+    "demons_forbidden_book": {
+      "name": "Demon's Forbidden Book",
+      "slot": "weapon",
+      "type": "magic",
+      "icon": "icon_equipment4106_66",
+      "attrs": [
+        "matk",
+        "matk"
+      ]
+    },
+    "god_kings_silver_arm": {
+      "name": "God-King's Silver Arm",
+      "slot": "gloves",
+      "type": "physical",
+      "icon": "icon_equipment4201_79",
+      "attrs": [
+        "atkPct",
+        "atkPct"
+      ]
+    },
+    "rebellion": {
+      "name": "Rebellion",
+      "slot": "gloves",
+      "type": "physical",
+      "icon": "icon_equipment4202_80",
+      "attrs": [
+        "atkPct",
+        "critRate"
+      ]
+    },
+    "prime_authority": {
+      "name": "Prime Authority",
+      "slot": "gloves",
+      "type": "physical",
+      "icon": "icon_equipment4203_81",
+      "attrs": [
+        "atkPct",
+        "atk"
+      ]
+    },
+    "ring_of_fury": {
+      "name": "Ring of Fury",
+      "slot": "gloves",
+      "type": "magic",
+      "icon": "icon_equipment4204_82",
+      "attrs": [
+        "matkPct",
+        "critRate"
+      ]
+    },
+    "dragon_scales_protection": {
+      "name": "Dragon Scales Protection",
+      "slot": "gloves",
+      "type": "magic",
+      "icon": "icon_equipment4205_83",
+      "attrs": [
+        "matkPct",
+        "matk"
+      ]
+    },
+    "shackle_of_treachery": {
+      "name": "Shackle of Treachery",
+      "slot": "gloves",
+      "type": "magic",
+      "icon": "icon_equipment4206_84",
+      "attrs": [
+        "matkPct",
+        "matkPct"
+      ]
+    },
+    "invulnerable_armor": {
+      "name": "Invulnerable Armor",
+      "slot": "armor",
+      "type": "any",
+      "icon": "icon_equipment4301_73",
+      "attrs": [
+        "def",
+        "def"
+      ]
+    },
+    "immortal_golden_armor": {
+      "name": "Immortal Golden Armor",
+      "slot": "armor",
+      "type": "any",
+      "icon": "icon_equipment4303_75",
+      "attrs": [
+        "def",
+        "hpPct"
+      ]
+    },
+    "fiend_guard": {
+      "name": "Fiend Guard",
+      "slot": "armor",
+      "type": "any",
+      "icon": "icon_equipment4304_76",
+      "attrs": [
+        "mres",
+        "mres"
+      ]
+    },
+    "hellfire_robe": {
+      "name": "Hellfire Robe",
+      "slot": "armor",
+      "type": "any",
+      "icon": "icon_equipment4306_78",
+      "attrs": [
+        "mres",
+        "hpPct"
+      ]
+    },
+    "helm_of_carnage": {
+      "name": "Helm of Carnage",
+      "slot": "helmet",
+      "type": "any",
+      "icon": "icon_equipment4401_67",
+      "attrs": [
+        "def",
+        "def"
+      ]
+    },
+    "helm_of_death": {
+      "name": "Helm of Death",
+      "slot": "helmet",
+      "type": "any",
+      "icon": "icon_equipment4403_69",
+      "attrs": [
+        "def",
+        "hpPct"
+      ]
+    },
+    "radiant_wisdom": {
+      "name": "Radiant Wisdom",
+      "slot": "helmet",
+      "type": "any",
+      "icon": "icon_equipment4404_70",
+      "attrs": [
+        "mres",
+        "mres"
+      ]
+    },
+    "crown_of_galaxy": {
+      "name": "Crown of Galaxy",
+      "slot": "helmet",
+      "type": "any",
+      "icon": "icon_equipment4406_72",
+      "attrs": [
+        "mres",
+        "hpPct"
+      ]
+    },
+    "venomous_touch": {
+      "name": "Venomous Touch",
+      "slot": "accessory",
+      "type": "any",
+      "icon": "icon_equipment4504_88",
+      "attrs": [
+        "critDmg",
+        "critDmg"
+      ]
+    },
+    "ring_of_the_lake": {
+      "name": "Ring of the Lake",
+      "slot": "accessory",
+      "type": "any",
+      "icon": "icon_equipment4505_89",
+      "attrs": [
+        "critDmg",
+        "hp"
+      ]
+    },
+    "charming_gaze": {
+      "name": "Charming Gaze",
+      "slot": "accessory",
+      "type": "any",
+      "icon": "icon_equipment4506_90",
+      "attrs": [
+        "critDmg",
+        "hpPct"
+      ]
+    }
+  },
+  "defenseSets": {
+    "def": {
+      "armor": [
+        "invulnerable_armor"
+      ],
+      "helmet": [
+        "helm_of_carnage"
+      ]
+    },
+    "mres": {
+      "armor": [
+        "fiend_guard"
+      ],
+      "helmet": [
+        "radiant_wisdom"
+      ]
+    },
+    "hp_def": {
+      "armor": [
+        "immortal_golden_armor"
+      ],
+      "helmet": [
+        "helm_of_death"
+      ]
+    },
+    "hp_mres": {
+      "armor": [
+        "hellfire_robe"
+      ],
+      "helmet": [
+        "crown_of_galaxy"
+      ]
+    }
+  },
+  "fixedEnemyRule": {
+    "physical": "hp_def",
+    "magic": "hp_mres",
+    "default": [
+      "hp_def",
+      "hp_mres"
+    ]
+  },
+  "archetypes": {
+    "standard": {
+      "label": "Standard DPS",
+      "badge": "approx",
+      "offense": {
+        "physical": {
+          "weapon": [
+            "hammer_of_thunder",
+            "peerless_javelin",
+            "evil_dragons_blade"
+          ],
+          "gloves": [
+            "prime_authority",
+            "god_kings_silver_arm"
+          ],
+          "accessory": [
+            "venomous_touch"
+          ]
+        },
+        "magic": {
+          "weapon": [
+            "eye_of_the_destroyer",
+            "demons_forbidden_book",
+            "travel_gods_friend"
+          ],
+          "gloves": [
+            "dragon_scales_protection",
+            "shackle_of_treachery"
+          ],
+          "accessory": [
+            "venomous_touch"
+          ]
+        }
+      },
+      "substats": [
+        "ownAtkPct",
+        "ownAtk",
+        "critDmg",
+        "critRate"
+      ],
+      "defense": {
+        "physical": "def",
+        "magic": "mres",
+        "fixed": "$fixedEnemyRule"
+      },
+      "exAttrs": {
+        "weapon": [
+          "ownAtk",
+          "ownAtkPct"
+        ],
+        "gloves": [
+          "ownAtk",
+          "ownAtkPct"
+        ],
+        "accessory": [
+          "critDmg",
+          "critDmg"
+        ],
+        "armor": "byDefense",
+        "helmet": "byDefense"
+      }
+    },
+    "fixed": {
+      "label": "Fixed Damage DPS",
+      "badge": "niche",
+      "offense": {
+        "physical": {
+          "weapon": [
+            "peerless_javelin"
+          ],
+          "gloves": [
+            "prime_authority"
+          ],
+          "accessory": [
+            "ring_of_the_lake",
+            "charming_gaze"
+          ]
+        },
+        "magic": {
+          "weapon": [
+            "demons_forbidden_book"
+          ],
+          "gloves": [
+            "dragon_scales_protection"
+          ],
+          "accessory": [
+            "ring_of_the_lake",
+            "charming_gaze"
+          ]
+        }
+      },
+      "substats": [
+        "ownAtkPct",
+        "ownAtk"
+      ],
+      "defense": {
+        "physical": "def",
+        "magic": "mres",
+        "fixed": "$fixedEnemyRule"
+      },
+      "exAttrs": {
+        "weapon": [
+          "ownAtkPct",
+          "ownAtk"
+        ],
+        "gloves": [
+          "ownAtkPct",
+          "ownAtk"
+        ],
+        "accessory": "any",
+        "armor": "byDefense",
+        "helmet": "byDefense"
+      },
+      "notes": [
+        "Fixed damage cannot crit, so there is no reason to invest in Crit DMG.",
+        "Accessory is chosen for its HP, not Crit DMG."
+      ]
+    },
+    "ownHp": {
+      "label": "HP-reliant DPS",
+      "badge": "approx",
+      "offense": {
+        "any": {
+          "weapon": [
+            "evil_dragons_blade",
+            "travel_gods_friend"
+          ],
+          "gloves": [
+            "ring_of_fury",
+            "rebellion"
+          ],
+          "accessory": [
+            "charming_gaze"
+          ]
+        }
+      },
+      "substats": [
+        "hpPct",
+        "hp",
+        "critDmg",
+        "critRate"
+      ],
+      "defense": {
+        "physical": "hp_def",
+        "magic": "hp_mres",
+        "fixed": "$fixedEnemyRule"
+      },
+      "exAttrs": {
+        "weapon": "any",
+        "gloves": "any",
+        "accessory": [
+          "critDmg",
+          "hpPct"
+        ],
+        "armor": "byDefense",
+        "helmet": "byDefense"
+      },
+      "notes": [
+        "Weapon and gloves are chosen for Crit DMG / Crit Rate, so either damage type's piece works."
+      ]
+    },
+    "enemyHp": {
+      "label": "Enemy HP-reliant DPS",
+      "badge": "approx",
+      "offense": {
+        "any": {
+          "weapon": [
+            "evil_dragons_blade",
+            "travel_gods_friend"
+          ],
+          "gloves": [
+            "ring_of_fury",
+            "rebellion"
+          ],
+          "accessory": [
+            "venomous_touch"
+          ]
+        }
+      },
+      "substats": [
+        "critDmg",
+        "critRate"
+      ],
+      "defense": {
+        "physical": "def",
+        "magic": "mres",
+        "fixed": "$fixedEnemyRule"
+      },
+      "exAttrs": {
+        "weapon": [
+          "any",
+          "critDmg"
+        ],
+        "gloves": "any",
+        "accessory": [
+          "critDmg",
+          "critDmg"
+        ],
+        "armor": "byDefense",
+        "helmet": "byDefense"
+      },
+      "notes": [
+        "These characters do not scale from ATK or MATK; only Crit DMG adds damage.",
+        "Armor and helmet have no impact on the build."
+      ]
+    },
+    "supportStat": {
+      "label": "Stat-Dependent Support",
+      "badge": "approx",
+      "byStat": {
+        "matk": {
+          "offense": {
+            "any": {
+              "weapon": [
+                "demons_forbidden_book"
+              ],
+              "gloves": [
+                "dragon_scales_protection"
+              ]
+            }
+          },
+          "substats": [
+            "matkPct",
+            "matk"
+          ],
+          "defense": {
+            "physical": "def",
+            "magic": "mres",
+            "fixed": "$fixedEnemyRule"
+          },
+          "exAttrs": {
+            "weapon": [
+              "matkPct",
+              "matk"
+            ],
+            "gloves": [
+              "matkPct",
+              "matk"
+            ],
+            "accessory": "any",
+            "armor": "byDefense",
+            "helmet": "byDefense"
+          }
+        },
+        "hp": {
+          "offense": {
+            "any": {
+              "accessory": [
+                "charming_gaze"
+              ]
+            }
+          },
+          "substats": [
+            "hpPct",
+            "hp"
+          ],
+          "defense": {
+            "physical": "hp_def",
+            "magic": "hp_mres",
+            "fixed": "$fixedEnemyRule"
+          },
+          "exAttrs": {
+            "weapon": "any",
+            "gloves": "any",
+            "accessory": "any",
+            "armor": "byDefense",
+            "helmet": "byDefense"
+          }
+        }
+      }
+    },
+    "minimal": {
+      "label": "Support",
+      "badge": "minimal",
+      "offense": {
+        "any": {
+          "accessory": [
+            "ring_of_the_lake",
+            "charming_gaze"
+          ]
+        }
+      },
+      "defense": {
+        "physical": "def",
+        "magic": "mres",
+        "fixed": "$fixedEnemyRule"
+      },
+      "exAttrs": {
+        "weapon": "any",
+        "gloves": "any",
+        "accessory": [
+          "any",
+          "hpPct"],
+        "armor": "byDefense",
+        "helmet": "byDefense"
+      },
+      "notes": [
+        "Most supports do not scale with gear; their job is to survive. Offensive and defensive gear can be worse than the rest of the team."
+      ]
+    },
+    "unreviewed": {
+      "label": "Not reviewed",
+      "badge": "none"
+    }
+  }
+}

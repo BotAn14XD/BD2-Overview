@@ -2,12 +2,14 @@
 
 description: The Glossary of Slang used in the Brown Dust II Community.
 comments: true
-hero: assets/images/site-assets/index-pc-nav-9.avif
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-9.avif
 icon: material/book-search
+hide:
+  - toc
 
 ---
 
-![Game Slang](../assets/images/site-assets/index-pc-nav-9.avif){: .card-header-img fetchpriority=high loading=eager }
+![Game Slang](../assets/images/site-assets/index-pc-nav/index-pc-nav-9.avif){: .card-header-img fetchpriority=high loading=eager }
 # Game Slang {: .sr-only }
 
 <input type="text" id="slangSearch" onkeyup="filterSlang()" placeholder="Search for slang or full name..." class="slang-search-box">

@@ -3,11 +3,11 @@
 description: Learn what the Taros Tactical Manual is in Brown Dust 2 and how to complete it.
 comments: true
 image: assets/images/site-assets/ttm-banner.png
-hero: assets/images/site-assets/index-pc-nav-24.avif
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-24.avif
 icon: material/puzzle
 
 ---
-![Taros Tactical Manual](../assets/images/site-assets/index-pc-nav-24.avif){: .card-header-img fetchpriority=high loading=eager }
+![Taros Tactical Manual](../assets/images/site-assets/index-pc-nav/index-pc-nav-24.avif){: .card-header-img fetchpriority=high loading=eager }
 # Taros Tactical Manual {: .sr-only }
 
 **Taros Tactical Manual** is a game mode revolving around completing battles using a fixed set of Characters.
@@ -87,12 +87,12 @@ This game mode is oriented towards new players because it does not require any p
 
 It is strongly advised to **try your best**{.yellow} in these fights **without seeking help**{.yellow}.
 
-However, if you struggle in some specific battle or want a quick solution, refer to YouTube videos by [Seji](https://www.youtube.com/playlist?list=PLSWDlsPYyQpjuIB9eTL0hrJSj56fXzDdj) or [Shimonami しもなみ](https://www.youtube.com/@Shimonami).
+However, if you struggle in some specific battle or want a quick solution, refer to YouTube videos by <!--[Seji](https://www.youtube.com/playlist?list=PLSWDlsPYyQpjuIB9eTL0hrJSj56fXzDdj) or -->[Shimonami しもなみ](https://www.youtube.com/@Shimonami).
 
-Alternatively, refer to [Souseha's Database](https://browndust2-db.souseha.com/en/articles?lang=all&page=1&category=guide&search=Taros+Tactical+Manual) for a visual guide instead.
+<!--Alternatively, refer to [Souseha's Database](https://browndust2-db.souseha.com/en/articles?lang=all&page=1&category=guide&search=Taros+Tactical+Manual) for a visual guide instead.-->
 
 ## Related Links
 
-* [Taros Tactical Manual | <u>Seji</u> | YouTube](https://www.youtube.com/playlist?list=PLSWDlsPYyQpjuIB9eTL0hrJSj56fXzDdj)
+<!--* [Taros Tactical Manual | <u>Seji</u> | YouTube](https://www.youtube.com/playlist?list=PLSWDlsPYyQpjuIB9eTL0hrJSj56fXzDdj)-->
 * [<u>Shimonami しもなみ</u> | YouTube](https://www.youtube.com/@Shimonami)
-* [Player Articles | Brown Dust II Database by <u>Souseha</u>](https://browndust2-db.souseha.com/en/articles?lang=all&page=1&category=guide&search=Taros+Tactical+Manual)
+<!--* [Player Articles | Brown Dust II Database by <u>Souseha</u>](https://browndust2-db.souseha.com/en/articles?lang=all&page=1&category=guide&search=Taros+Tactical+Manual)-->

@@ -1,12 +1,12 @@
 ---
 comments: true
-image: assets/images/site-assets/fh-banner.png
-hero: assets/images/site-assets/index-pc-nav-19.avif
+image: assets/images/site-assets/banners/fh-banner.png
+hero: assets/images/site-assets/index-pc-nav/index-pc-nav-19.avif
 icon: fontawesome/solid/spaghetti-monster-flying
 
 ---
 
-![Fiend Hunter](../assets/images/site-assets/index-pc-nav-19.avif){: .card-header-img fetchpriority=high loading=eager }
+![Fiend Hunter](../assets/images/site-assets/index-pc-nav/index-pc-nav-19.avif){: .card-header-img fetchpriority=high loading=eager }
 # Fiend Hunter {: .sr-only }
 
 Fiend Hunter is an activity revolving around defeating a Boss that becomes stronger with each level. Defeating the Boss successfully grants various rewards.
@@ -365,10 +365,10 @@ Since figuring out the best strategy for Fiend Hunter can be tricky for the aver
 
 * **Option 1: Follow YouTube Guides**{.yellow}
 
-    * **Pod** for more newbie-friendly clears;
-    * **Shimonami しもなみ** for more advanced clears.
+    <!--* **Pod** for more newbie-friendly clears;-->
+    * **Shimonami しもなみ** for advanced clears.
     
-    {{ redirect_btn('https://www.youtube.com/@pod2005', "Pod's YouTube Channel", '#e5b567') }}
+    <!--{{ redirect_btn('https://www.youtube.com/@pod2005', "Pod's YouTube Channel", '#e5b567') }}-->
     {{ redirect_btn('https://www.youtube.com/@Shimonami', "Shimonami's YouTube Channel", '#e5b567') }}
 
 * **Option 2: Follow Souseha's Database Templates**{.yellow}
@@ -387,7 +387,7 @@ Since figuring out the best strategy for Fiend Hunter can be tricky for the aver
 
 * [Brown Dust II Fiend Hunter Data by <u>BotAn</u>](https://docs.google.com/spreadsheets/d/1c8SuOk7aAy2ZWZ13SjM-spg9YJ9zcN4g1lTWmpaQhYI/edit?gid=769427679#gid=769427679)
 * [Fiend Season Calculator | Brown Dust II Database by <u>Souseha</u>](https://browndust2-db.souseha.com/en/fiend-season-calculator)
-* [<u>Pod</u> | YouTube](https://www.youtube.com/@pod2005)
+<!--* [<u>Pod</u> | YouTube](https://www.youtube.com/@pod2005)-->
 * [<u>Shimonami しもなみ</u> | YouTube](https://www.youtube.com/@Shimonami)
 * [Formation Templates | Brown Dust II Database by <u>Souseha</u>](https://browndust2-db.souseha.com/en/formation/list)
 * [Arca Live Forum](https://arca.live/b/browndust2/)

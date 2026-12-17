@@ -1,12 +1,10 @@
 import { rules, getUniqueKey } from "./rules.mjs";
 import { evaluateTeam } from "./engine.mjs";
 import { MODES } from "./modes.mjs";
+import { createCostumePicker, loadCostumeCatalog } from "../costume-picker.mjs";
 
 const upgradeIconBase = new URL("../../assets/images/icons/upgrades/", import.meta.url);
 const potentialIconBase = new URL("../../assets/images/icons/range/", import.meta.url);
-const unitsUrl = new URL("../../assets/data/character-summary.json", import.meta.url);
-const charAssetsUrl = new URL("../../assets/data/char-assets.json", import.meta.url);
-const torsoImageBase = new URL("../../assets/images/character-illustration/torso/", import.meta.url);
 
 const RECOMMENDED_STARTER_TEAM = [
   "b_rank_idol_helena",
@@ -65,28 +63,19 @@ function calculateUnitSP(unit, dupe = 5, activePotentials = new Set()) {
 const createEmptySlot = () => ({ id: null, dupe: 5, potentials: new Set() });
 
 async function init(root) {
-
-  // Same definition of "duplicate" as the duplicate-unit rule (rules.mjs).
   function uniqueKey(unit) {
     return getUniqueKey(unit, currentMode);
   }
-  const [gameUnits, charAssets] = await Promise.all([
-    fetch(unitsUrl).then(r => r.json()),
-    fetch(charAssetsUrl).then(r => r.json())
-  ]);
 
-  const charAssetsById = new Map(charAssets.map(a => [a.id, a]));
-  const units = gameUnits.map(unit => {
-    const asset = charAssetsById.get(unit.id);
-    if (!asset) {
-      console.warn(`bd2-checker: no image asset found for tagged unit "${unit.id}" — check the id matches char-assets.json.`);
-    }
-    return {
-      ...unit,
-      imageUrl: asset ? new URL(`${asset.torso}.avif`, torsoImageBase).href : null
-    };
-  });
-  
+  let units;
+  try {
+    units = await loadCostumeCatalog();
+  } catch (err) {
+    console.error("bd2-checker: could not load costume data", err);
+    root.innerHTML = `<p class="empty-msg">Costume data failed to load. Please refresh the page.</p>`;
+    return;
+  }
+
   const unitsById = new Map(units.map(u => [u.id, u]));
 
   function encodeState() {
@@ -107,11 +96,11 @@ async function init(root) {
     const slots = (q.get("team") || "").split(",").slice(0, mode.teamSize).map(part => {
       const [id, dupeRaw, potsRaw] = part.split("~");
       const unit = unitsById.get(id);
-      if (!unit) return createEmptySlot();                       // unknown id -> empty
+      if (!unit) return createEmptySlot();
       const n = parseInt(dupeRaw, 10);
       const dupe = Number.isNaN(n) ? 5 : Math.min(5, Math.max(0, n));
       const pots = (potsRaw ? potsRaw.split("+") : [])
-        .filter(p => unit.potentials?.some(x => x.id === p));    // ignore stale potentials
+        .filter(p => unit.potentials?.some(x => x.id === p));
       return { id, dupe, potentials: new Set(pots) };
     });
     while (slots.length < mode.teamSize) slots.push(createEmptySlot());
@@ -126,9 +115,45 @@ async function init(root) {
 
   const cellsDiv = root.querySelector("#bd2-cells");
   cellsDiv.style.setProperty("--slot-count", currentMode.teamSize);
-  const pickerBackdrop = root.querySelector("#bd2-picker");
-  const pickerSearch = root.querySelector("#bd2-picker-search");
-  const pickerGrid = root.querySelector("#bd2-picker-grid");
+
+  // Remove legacy static picker markup if still present in the page HTML
+  root.querySelector("#bd2-picker")?.remove();
+
+  let takenKeys = new Set();
+  const picker = createCostumePicker({
+    items: units,
+    isDisabled: unit => {
+      const key = uniqueKey(unit);
+      if (key === null || !takenKeys.has(key)) return false;
+      return {
+        disabled: true,
+        badge: "In Team",
+        title: `${unit.name} (Already in another slot)`,
+      };
+    },
+    onSelect: unit => {
+      if (activeSlot === null) return;
+      teamState[activeSlot] = { id: unit.id, dupe: 5, potentials: new Set() };
+      renderCells();
+      runEvaluation();
+    },
+  });
+  picker.element.addEventListener("close", () => {
+    const slotEl = activeSlot !== null ? cellsDiv.children[activeSlot] : null;
+    activeSlot = null;
+    slotEl?.focus();
+  });
+  root.append(picker.element);
+
+  function openPicker(slotIndex) {
+    activeSlot = slotIndex;
+    takenKeys = new Set(
+      teamState
+        .filter((slot, idx) => idx !== activeSlot && slot.id)
+        .map(slot => uniqueKey(unitsById.get(slot.id)))
+    );
+    picker.open();
+  }
 
   const modeSelect = root.querySelector("#bd2-mode");
   if (modeSelect) {
@@ -147,12 +172,11 @@ async function init(root) {
     runEvaluation();
   }
 
-  // Controls that only make sense in some modes (mode.starterTeam: new-player starter team preset)
   function updateModeControls() {
     const presetBtn = root.querySelector("#bd2-preset-beginner");
     if (!presetBtn) return;
     presetBtn.hidden = !currentMode.starterTeam;
-    presetBtn.style.display = currentMode.starterTeam ? "" : "none";   // wins over any CSS display rule
+    presetBtn.style.display = currentMode.starterTeam ? "" : "none";
   }
   updateModeControls();
 
@@ -163,20 +187,19 @@ async function init(root) {
 
     const teamHasPotentials = currentMode.usesPotentials && teamState.some(slot => {
       if (!slot.id) return false;
-      const unit = units.find(u => u.id === slot.id);
+      const unit = unitsById.get(slot.id);
       return (unit?.potentials?.length ?? 0) > 0;
     });
 
     teamState.forEach((slot, i) => {
-      const unit = slot.id ? units.find(u => u.id === slot.id) : null;
-      // Same potentials the evaluation uses (none in modes without potentials)
+      const unit = slot.id ? unitsById.get(slot.id) : null;
       const spPotentials = currentMode.usesPotentials ? slot.potentials : new Set();
       const currentSP = unit ? calculateUnitSP(unit, slot.dupe, spPotentials) : null;
       const potentials = unit?.potentials || [];
 
       const cell = document.createElement("div");
       cell.className = "cell";
-      cell.dataset.slot = i + 1;   // for a CSS slot-number badge: .cell::before { content: attr(data-slot) }
+      cell.dataset.slot = i + 1;
       cell.tabIndex = 0;
       cell.setAttribute("role", "button");
       cell.setAttribute("aria-label", unit ? `Slot ${i + 1}: ${unit.name}` : `Slot ${i + 1}: empty`);
@@ -211,7 +234,6 @@ async function init(root) {
           ${unit && currentMode.usesSP ? `<div class="cell-sp-bar">${currentSP} SP</div>` : ""}
         </div>
 
-        <!-- Drag Reorder Handle (Keyboard Accessible) -->
         <div class="cell-drag-bar">
           <button type="button" 
                   class="cell-drag-handle" 
@@ -228,7 +250,6 @@ async function init(root) {
           </button>
         </div>
 
-        <!-- Costume Name (Top-aligned) -->
         <div class="cell-name ${unit ? "" : "empty"}">
           ${unit ? unit.name : `Slot ${i + 1}`}
         </div>
@@ -307,7 +328,6 @@ async function init(root) {
           if (e.key === "ArrowLeft" && i > 0) {
             e.preventDefault();
             swapCells(i, i - 1);
-            // Refocus handle in the new slot position
             setTimeout(() => cellsDiv.children[i - 1]?.querySelector(".cell-drag-handle")?.focus(), 0);
           } else if (e.key === "ArrowRight" && i < currentMode.teamSize - 1) {
             e.preventDefault();
@@ -339,22 +359,14 @@ async function init(root) {
   }
 
   // --- Drag & drop reordering --------------------------------------------
-  //
-  // Pointer Events unify mouse/touch/pen into one code path, so there's no
-  // need for a separate mobile vs. desktop engine or a library like
-  // SortableJS for what is only ever a fixed-size row of cells. Gesture
-  // disambiguation is handled by giving drag its own handle icon: the
-  // handle carries no click behavior, so it never competes with "click a
-  // cell to open the picker", and it gets `touch-action: none` so it never
-  // fights the page for a touch-scroll gesture.
 
   let dragCtx = null;
-  const DRAG_THRESHOLD_PX = 4; // ignore tiny jitter so a plain tap on the handle doesn't visually "flash" a drag
+  const DRAG_THRESHOLD_PX = 4;
 
   function attachDragHandle(handle, index) {
     if (!handle) return;
     handle.addEventListener("pointerdown", (e) => {
-      if (e.button !== 0 && e.pointerType === "mouse") return; // primary mouse button only
+      if (e.button !== 0 && e.pointerType === "mouse") return;
       e.preventDefault();
       e.stopPropagation();
       startDrag(e, index, handle);
@@ -449,81 +461,6 @@ async function init(root) {
     }
   }
 
-  // --- Picker modal ------------------------------------------------------
-
-  function openPicker(slotIndex) {
-    activeSlot = slotIndex;
-    pickerSearch.value = "";
-    renderPickerGrid("");
-    pickerBackdrop.hidden = false;
-    pickerSearch.focus();
-  }
-
-  function closePicker() {
-    pickerBackdrop.hidden = true;
-    activeSlot = null;
-  }
-
-  function renderPickerGrid(query) {
-    const q = query.trim().toLowerCase();
-    const matches = q
-      ? units.filter(u => u.name.toLowerCase().includes(q))
-      : units;
-
-    const takenKeys = new Set(
-      teamState
-        .filter((slot, idx) => idx !== activeSlot && slot.id)
-        .map(slot => uniqueKey(units.find(u => u.id === slot.id)))
-    );
-
-    pickerGrid.innerHTML = "";
-
-    if (matches.length === 0) {
-      pickerGrid.innerHTML = `<p class="picker-empty">No characters match "${query}".</p>`;
-      return;
-    }
-
-    for (const unit of matches) {
-      const key = uniqueKey(unit);
-      const isTaken = key !== null && takenKeys.has(key);
-
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = `picker-item ${isTaken ? "is-disabled" : ""}`;
-      btn.disabled = isTaken;
-      btn.title = isTaken ? `${unit.name} (Already in another slot)` : unit.name;
-
-      btn.innerHTML = `
-        ${unit.imageUrl
-          ? `<img src="${unit.imageUrl}" alt="${unit.name}" loading="lazy">`
-          : `<div class="picker-item-noimg" title="No image found for this unit">?</div>`}
-        <div class="picker-item-name">${unit.name}</div>
-        ${isTaken ? `<span class="picker-item-badge">In Team</span>` : ""}
-      `;
-
-      if (!isTaken) {
-        btn.addEventListener("click", () => selectUnit(unit.id));
-      }
-
-      pickerGrid.appendChild(btn);
-    }
-  }
-
-  function selectUnit(unitId) {
-    if (activeSlot === null) return;
-    teamState[activeSlot] = { id: unitId, dupe: 5, potentials: new Set() };
-    closePicker();
-    renderCells();
-    runEvaluation();
-  }
-
-  pickerSearch.addEventListener("input", () => renderPickerGrid(pickerSearch.value));
-  pickerBackdrop.addEventListener("click", (e) => {
-    if (e.target === pickerBackdrop) closePicker(); // click outside the panel
-  });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !pickerBackdrop.hidden) closePicker();
-  });
   document.addEventListener("click", () => {
     cellsDiv.querySelectorAll(".cell-dupe-menu").forEach(m => (m.hidden = true));
   });
@@ -534,7 +471,7 @@ async function init(root) {
     const team = teamState
       .map(slot => {
         if (!slot?.id) return null;
-        const unit = units.find(u => u.id === slot.id);
+        const unit = unitsById.get(slot.id);
         if (!unit) return null;
         const pots = currentMode.usesPotentials ? slot.potentials : new Set();
         return {
@@ -578,7 +515,7 @@ async function init(root) {
     const seenKeys = new Set();
 
     for (const u of shuffled) {
-      const key = uniqueKey(u);                      // null = mode has no uniqueness limit
+      const key = uniqueKey(u);
       if (key !== null && seenKeys.has(key)) continue;
       if (key !== null) seenKeys.add(key);
       selectedUnits.push(u);
@@ -597,7 +534,6 @@ async function init(root) {
 
   root.querySelector("#bd2-preset-beginner")?.addEventListener("click", () => {
     if (!currentMode.starterTeam) return;
-    // Start from empty so modes with more slots than the preset don't keep stale units
     for (let i = 0; i < teamState.length; i++) teamState[i] = createEmptySlot();
     RECOMMENDED_STARTER_TEAM.slice(0, currentMode.teamSize).forEach((id, i) => {
       teamState[i] = { id, dupe: 5, potentials: new Set() };
@@ -606,16 +542,16 @@ async function init(root) {
     runEvaluation();
   });
 
-  root.querySelector("#bd2-share")?.addEventListener("click", async (e) => {   // NEW
-  const btn = e.currentTarget;
-  try {
-    await navigator.clipboard.writeText(location.href);
-    btn.textContent = "Copied!";
-  } catch {
-    prompt("Copy this link:", location.href);
-  }
-  setTimeout(() => (btn.textContent = "Copy link"), 1500);
-});
+  root.querySelector("#bd2-share")?.addEventListener("click", async (e) => {
+    const btn = e.currentTarget;
+    try {
+      await navigator.clipboard.writeText(location.href);
+      btn.textContent = "Copied!";
+    } catch {
+      prompt("Copy this link:", location.href);
+    }
+    setTimeout(() => (btn.textContent = "Copy link"), 1500);
+  });
 
   renderCells();
   runEvaluation();
@@ -631,7 +567,6 @@ function shuffle(arr) {
 
 function setupChecker() {
   const root = document.getElementById("bd2-checker");
-  
   if (root && !root.dataset.initialized) {
     root.dataset.initialized = "true";
     init(root);
