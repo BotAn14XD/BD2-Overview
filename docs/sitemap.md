@@ -30,6 +30,7 @@
         * [Season Events](content/events.md)
         * [Taros Tactical Manual](content/ttm.md)
     * Tools & Utilities
+        * [Costume Breakpoints](misc/costume-breakpoints.md)
         * [Fiend Hunter Calculator](misc/fh-calc.md)
         * [Gear Presets](misc/gear-presets.md)
         * [Game Slang](misc/slang.md)

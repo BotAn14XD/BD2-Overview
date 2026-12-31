@@ -27,6 +27,23 @@ A heartfelt thank you to everyone helping keep the Compendium running!
     <div class="note-author">LTzarz</div>
   </div>
 
+  <div class="sticky-note note-amber">
+      <img src="https://cdn.discordapp.com/avatars/469856129082458124/ffec4fc5577074f84ce3eccb64cfe1fb.png" class="note-avatar" alt="gg b0nd" />
+      <p class="note-quote">"Ethical goons"</p>
+      <div class="note-author">gg b0nd</div>
+  </div>
+
+  <div class="sticky-note note-teal shape-circle">
+      <img src="../assets/images/site-assets/icon_square_event_002.avif" class="note-avatar" alt="Anonymous Yuridori" />
+      <p class="note-quote">"A samurai has no goal, only a path."</p>
+      <div class="note-author">Anonymous<br>Yuridori</div>
+  </div>
+
+  <div class="sticky-note note-violet">
+      <img src="../assets/images/site-assets/icon_square_event_003.avif" class="note-avatar" alt="Anonymous Yuridori" />
+      <p class="note-quote">This comment has been seized by BotAn Corporation due to violating fun regulations.</p>
+      <div class="note-author">Anonymous Yuridori</div>
+  </div>
 
 <!--<div class="custom-note-wrapper">
   <svg class="custom-note-bg" viewBox="0 0 200 240" fill="none">

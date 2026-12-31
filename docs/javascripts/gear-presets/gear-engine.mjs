@@ -189,12 +189,8 @@ export function resolveBuild(presets, costume, { enemy = "physical", ex = false,
       attrs, // e.g. [ { key: "atkPct", label: "ATK%", ... }, { key: "atk", label: "ATK", ... } ]
     };
     result.ex = { slot: exData.slot, ...entry.ex };
-    const firstAttr = rawAttrs[0];
     slotPieces[exData.slot] =
-      firstAttr === "def" ? "physical"
-      : firstAttr === "mres" ? "magic"
-      : ["armor", "helmet"].includes(exData.slot) ? type ?? "physical"
-      : exData.slot === "accessory" ? "any"
+      ["armor", "helmet", "accessory"].includes(exData.slot) ? "any"
       : type ?? "any";
   }
 

@@ -140,7 +140,7 @@
     "torso": "illust_inven_char004002_185"
   },
   {
-    "id": "herald_of_enlightenment _darian",
+    "id": "herald_of_enlightenment_darian",
     "name": "Herald of Enlightenment Darian",
     "torso": "illust_inven_char004091_213"
   },
@@ -460,6 +460,11 @@
     "torso": "illust_inven_char060602_47"
   },
   {
+    "id": "armored_soul_lecliss",
+    "name": "Armored Soul Lecliss",
+    "torso": "illust_inven_char060603_244"
+  },
+  {
     "id": "killer_doll_lecliss",
     "name": "Killer Doll Lecliss",
     "torso": "illust_inven_char060601_80"
@@ -703,6 +708,11 @@
     "id": "game_club_rafina",
     "name": "Game Club Rafina",
     "torso": "illust_inven_char060706_118"
+  },
+  {
+    "id": "geared_patroller_rafina",
+    "name": "Geared Patroller Rafina",
+    "torso": "illust_inven_char060707_243"
   },
   {
     "id": "steel_engine_rafina",

@@ -1,0 +1,193 @@
+/* Unlisted update checklist — matches Material theme & tool card styling */
+[data-update-checklist] {
+  --uc-line: var(--md-default-fg-color--lightest);
+  --uc-muted: var(--md-default-fg-color--light);
+  --uc-card: var(--md-code-bg-color);
+  --uc-accent: var(--md-accent-fg-color);
+  --uc-danger: #dc2626;
+
+  max-width: 44rem;
+  margin: 1.5rem auto 2.5rem;
+}
+
+[data-md-color-scheme="slate"] [data-update-checklist] {
+  --uc-danger: #f87171;
+}
+
+/* Passphrase gate */
+.uc-gate {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  max-width: 24rem;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  border: 1px solid var(--uc-line);
+  border-radius: 10px;
+  background: var(--uc-card);
+}
+
+.md-typeset .uc-gate-title {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.md-typeset .uc-gate-note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--uc-muted);
+}
+
+.uc-gate-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.uc-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0.42rem 0.7rem;
+  border: 1px solid var(--uc-line);
+  border-radius: 0.4rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.uc-input:focus {
+  outline: none;
+  border-color: var(--uc-accent);
+}
+
+.md-typeset .uc-error {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--uc-danger);
+}
+
+/* Buttons */
+.uc-btn {
+  padding: 0.36rem 0.78rem;
+  border: 1px solid var(--uc-line);
+  border-radius: 0.4rem;
+  background: none;
+  color: var(--md-default-fg-color);
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s, color 0.15s, opacity 0.15s;
+}
+
+.uc-btn:hover:not(:disabled),
+.uc-btn:focus-visible:not(:disabled) {
+  border-color: var(--uc-accent);
+}
+
+.uc-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.uc-btn--primary {
+  background: color-mix(in srgb, var(--uc-accent) 18%, var(--uc-card));
+  border-color: var(--uc-accent);
+}
+
+.uc-btn--danger:hover:not(:disabled),
+.uc-btn--danger:focus-visible:not(:disabled) {
+  border-color: var(--uc-danger);
+  color: var(--uc-danger);
+}
+
+/* Checklist header */
+.uc-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.md-typeset .uc-title {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.uc-progress {
+  display: inline-block;
+  margin-top: 0.15rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--uc-muted);
+}
+
+.uc-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Sections & items */
+.uc-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.uc-section {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--uc-line);
+  border-radius: 10px;
+  background: var(--uc-card);
+}
+
+.md-typeset .uc-section-title {
+  margin: 0 0 0.6rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--md-default-fg-color);
+}
+
+.uc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.uc-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.35rem 0.45rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: opacity 0.15s, background-color 0.15s;
+}
+
+.uc-item:hover {
+  background: color-mix(in srgb, var(--md-default-fg-color) 5%, transparent);
+}
+
+.uc-item input[type="checkbox"] {
+  margin: 0.2rem 0 0;
+  flex: none;
+  cursor: pointer;
+  accent-color: var(--uc-accent);
+}
+
+.uc-item-label {
+  font-size: 0.86rem;
+  line-height: 1.4;
+}
+
+.uc-item.is-done {
+  opacity: 0.55;
+}
+
+.uc-item.is-done .uc-item-label {
+  text-decoration: line-through;
+}

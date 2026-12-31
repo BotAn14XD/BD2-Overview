@@ -598,8 +598,14 @@ For all of these types, the build you want is different.
         * Early game: 2200+ {{ATK}} **ATK**{.yellow} / {{MATK}} **MATK**{.magenta} and 550%+ {{CritDMG}} **Crit DMG**
         * Late game: 3000+ {{ATK}} **ATK**{.yellow} / {{MATK}} **MATK**{.magenta} and 450%+ {{CritDMG}} **Crit DMG**
 
+    ---
+
     Weapons, as was stated earlier, are roughly equal in the gains, with {{ gear("Evil Dragon's Blade") }} and {{ gear("Travel God's Friend") }} being better with **low** excess {{CritRate}} **Crit Rate** and the rest being better with a **big** excess {{CritRate}} **Crit Rate**.
+
+    Later on, {{ gear("Prime Authority") }} is *usually* paried with {{ gear("Hammer of Thunder") }}, while {{ gear("God-King's Silver Arm") }} is *usually* paired with {{ gear("Peerless Javelin") }} to maintain the balance of flat and percentage gain. Similarly, {{ gear("Dragon Scales Protection") }} + {{ gear("Eye of the Destroyer") }}, and {{ gear("Shackle of Treachery") }} + {{ gear("Demon's Forbidden Book") }} are magical combinations with the same reasoning.
     
+    ---
+
     When it comes down to {{Armor}} **Armor**, and {{Helmet}} **Helmet**, there are a few combinations:
 
     * {{ gear("Invulnerable Armor") }} + {{ gear("Helm of Carnage") }} if the enemy deals {{Physical}} **Physical**{.yellow} damage
@@ -609,14 +615,14 @@ For all of these types, the build you want is different.
 === "Fixed Damage DPS"
     Since Fixed Damage **cannot crit**, there is no reason to invest in {{CritDMG}} **Crit Damage**.
 
-    However, it is worth mentioning that this type of DPS is heavily underperforming and **not worth building whatsoever**.
+    However, it is worth mentioning that this type of DPS is underperforming in general PvE and **is worth building exclusively for PvP that does not have big impact in account progression**.
 
     Therefore, the most used builds are the following:
 
     * {{ gear("Peerless Javelin") }} + {{ gear("Prime Authority") }} ;
     * {{ gear("Demon's Forbidden Book") }} + {{ gear("Dragon Scales Protection") }}.
 
-    {{Accessory}} **Accessory** can be {{ gear("Ring of the Lake") }} or {{ gear("Charming Gaze") }}, since it provides at least something more valuable such as {{HP}} HP, compared to {{ gear("Venomous Touch") }} with {{CritDMG}} **Crit DMG** stats only.
+    {{Accessory}} **Accessory** can be {{ gear("Ring of the Lake") }} or {{ gear("Charming Gaze") }}, since it provides at least something more valuable such as {{HP}} **HP**, compared to {{ gear("Venomous Touch") }} with {{CritDMG}} **Crit DMG** stats only.
 
     {{Armor}} **Armor** and {{Helmet}} **Helmet** choices follow the same logic as for [Standard DPS](#standard-dps).
 
@@ -629,24 +635,24 @@ For all of these types, the build you want is different.
     * {{ gear("Immortal Golden Armor") }} + {{ gear("Helm of Death") }} + {{ gear("Charming Gaze") }} if the enemy deals {{Physical}} **Physical**{.yellow} damage;
     * {{ gear("Hellfire Robe") }} + {{ gear("Crown of Galaxy") }} + {{ gear("Charming Gaze") }} if the enemy deals {{Magical}} **Magical**{.magenta} damage.
 
-    {{Weapon}} **Weapon** can be either {{ gear("Evil Dragon's Blade") }} or {{ gear("Travel God's Friend") }}, regardless of the damage type the character deals, since its value is in the {{CritDMG}} **Crit DMG**{.white} only.
+    {{Weapon}} **Weapon** should *ideally* be {{ gear("Evil Dragon's Blade") }} for {{Physical}} **Physical**{.yellow} Characters and {{ gear("Travel God's Friend") }} for {{Magical}} **Magical** ones. In practice, you can use either one — the difference only matters for basic attacks, which are rare.
 
-    Similarly, {{Gloves}} **Gloves** can be either {{ gear("Ring of Fury") }} or {{ gear("Rebellion") }}, because their value is in the {{CritRate}} **Crit Rate**{.white}. 
+    Similarly, {{Gloves}} **Gloves** should *ideally* be {{ gear("Rebellion") }} for {{Physical}} **Physical**{.yellow} Characters and {{ gear("Ring of Fury") }} for {{Magical}} **Magical**{.magenta} ones, for the same reason.
 
     !!! question "How does {{ gear("Venomous Touch") }} perform instead?"
         {{ gear("Venomous Touch") }} loses to {{ gear("Charming Gaze") }} with extra {{CritRate}} **Crit Rate**{.white} conversion. Nonetheless, it still can provide comparable damage to {{ gear("Charming Gaze") }} but requires Substats (Options) switching.
 
 === "Enemy HP-reliant DPS"
-    Since this type of DPS relies on the enemy, there's nothing else to raise except {{CritDMG}} **Crit DMG** to gain extra damage. 
+    Since this type of DPS relies on the enemy, there's nothing else to raise except {{CritDMG}} **Crit DMG** to gain extra damage.
 
     Thus, the build consists of:
 
     * {{ gear("Evil Dragon's Blade") }} + {{ gear("Venomous Touch") }};
     * {{ gear("Travel God's Friend") }} + {{ gear("Venomous Touch") }}.
 
-    There is no difference in which {{Weapon}} **Weapon** out of the two listed above you use, since the characters do not scale from {{ATK}} **ATK**{.yellow} or {{MATK}} **MATK**{.magenta}.
+    Matching the same type of {{Weapon}} **Weapon** as Character damage type is preferred but not mandatory, since the only thing that scales with {{ATK}} **ATK**{.yellow} or {{MATK}} **MATK**{.magenta} for these Characters is basic attacks.
 
-    {{Gloves}} **Gloves** should be either {{ gear("Ring of Fury") }} or {{ gear("Rebellion") }} with no difference which one to use.
+    {{Gloves}} **Gloves** should be either {{ gear("Ring of Fury") }} or {{ gear("Rebellion") }} with the same rules applying.
     
     {{Armor}} **Armor** and {{Helmet}} **Helmet** have no impact on the build. Follow advice from the [Standard DPS](#standard-dps) tab regarding them. 
 

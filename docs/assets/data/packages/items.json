@@ -163,6 +163,10 @@
   "name": "Costume Select Ticket",
   "value": 6666.666667
  },
+ "limited_costume_select_ticket": {
+  "name": "Costume Select Ticket",
+  "value": 6666.666667
+ },
  "school_track_and_field_club_set": {
   "name": "School Track and Field Club Set",
   "value": null,

@@ -552,7 +552,7 @@ Shop is a place where you can spend earned {{Aurum_Coin}} **Aurum Coins**. To ac
     1. {{Property_Selective_Draw_Exchange_Ticket}} **Property Selective Draw Exchange Ticket**{.yellow} x2 — 2000 {{Aurum_Coin}} **Aurum Coins**
     2. {{Spark_of_Rampage}} **Spark of Rampage**{.yellow} x65 — 520 {{Aurum_Coin}} **Aurum Coins**
     3. {{Draw_Ticket}} **Draw Ticket**{.yellow} x10 — 2000 {{Aurum_Coin}} **Aurum Coins**
-    4. {{Refining_Crystal}} **Refining Crystals**{.yellow} x1000 — 2000 {{Aurum_Coin}} **Aurum Coins**
+    4. {{Refining_Crystal}} **Refining Crystals**{.yellow} x20 — 2000 {{Aurum_Coin}} **Aurum Coins**
     5. {{Ancient_Crystal}} **Ancient Crystals**{.yellow} x50 — on leftovers — 1000 {{Aurum_Coin}} **Aurum Coins**
 
     ---
@@ -573,7 +573,7 @@ Shop is a place where you can spend earned {{Aurum_Coin}} **Aurum Coins**. To ac
     Assuming you are reaching **Sapphire I** (10% — 12.5% bracket) and completing all Missions, you will receive 2500 {{Aurum_Coin}} **Aurum Coins** per season, which translates to 10000 {{Aurum_Coin}} **Aurum Coins** per 4 weeks (roughly a month).
 
     1. {{Spark_of_Rampage}} **Spark of Rampage**{.yellow} x65 — 520 {{Aurum_Coin}} **Aurum Coins**
-    2. {{Refining_Crystal}} **Refining Crystals**{.yellow} x1000 — 2000 {{Aurum_Coin}} **Aurum Coins**
+    2. {{Refining_Crystal}} **Refining Crystals**{.yellow} x20 — 2000 {{Aurum_Coin}} **Aurum Coins**
     3. {{Draw_Ticket}} **Draw Ticket**{.yellow} x10 — 2000 {{Aurum_Coin}} **Aurum Coins**
     4. {{Gold}} **Gold**{.yellow} x2M — 2000 {{Aurum_Coin}} **Aurum Coins**
 

@@ -487,12 +487,14 @@ async function init(root) {
     const resultsDiv = root.querySelector("#bd2-results");
     resultsDiv.innerHTML = "";
 
+    if (team.length > 0 || location.search) {
+      history.replaceState(null, "", encodeState());
+    }
+
     if (team.length < currentMode.teamSize) {
       resultsDiv.innerHTML = `<p class="empty-msg">Select all ${currentMode.teamSize} costumes to evaluate the team.</p>`;
       return;
     }
-
-    history.replaceState(null, "", encodeState());
 
     const results = evaluateTeam(team, { mode: currentMode }, rules);
 
@@ -544,11 +546,12 @@ async function init(root) {
 
   root.querySelector("#bd2-share")?.addEventListener("click", async (e) => {
     const btn = e.currentTarget;
+    const shareUrl = new URL(encodeState(), location.href).href;
     try {
-      await navigator.clipboard.writeText(location.href);
+      await navigator.clipboard.writeText(shareUrl);
       btn.textContent = "Copied!";
     } catch {
-      prompt("Copy this link:", location.href);
+      prompt("Copy this link:", shareUrl);
     }
     setTimeout(() => (btn.textContent = "Copy link"), 1500);
   });

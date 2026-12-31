@@ -471,10 +471,23 @@
       "label": "HP-reliant DPS",
       "badge": "approx",
       "offense": {
-        "any": {
+        "physical": {
           "weapon": [
             "evil_dragons_blade",
             "travel_gods_friend"
+          ],
+          "gloves": [
+            "rebellion",
+            "ring_of_fury"
+          ],
+          "accessory": [
+            "charming_gaze"
+          ]
+        },
+        "magic": {
+          "weapon": [
+            "travel_gods_friend",
+            "evil_dragons_blade"
           ],
           "gloves": [
             "ring_of_fury",
@@ -507,17 +520,30 @@
         "helmet": "byDefense"
       },
       "notes": [
-        "Weapon and gloves are chosen for Crit DMG / Crit Rate, so either damage type's piece works."
+        "Weapon and gloves are chosen for Crit DMG / Crit Rate; matching the character's damage type is slightly preferred for basic attacks, though the opposite type still works."
       ]
     },
     "enemyHp": {
       "label": "Enemy HP-reliant DPS",
       "badge": "approx",
       "offense": {
-        "any": {
+        "physical": {
           "weapon": [
             "evil_dragons_blade",
             "travel_gods_friend"
+          ],
+          "gloves": [
+            "rebellion",
+            "ring_of_fury"
+          ],
+          "accessory": [
+            "venomous_touch"
+          ]
+        },
+        "magic": {
+          "weapon": [
+            "travel_gods_friend",
+            "evil_dragons_blade"
           ],
           "gloves": [
             "ring_of_fury",

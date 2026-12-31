@@ -70,11 +70,16 @@ Takes ~30 seconds. Your answers directly decide which tools, presets, and guides
 <hr>
 
 <p><b>6. Which upcoming addition would help you the most?</b> <span class="subtext-label">(Pick up to 2)</span></p>
-<!--<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Character Gear Presets">Character Gear Presets</label>-->
-<label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Costume Dupe Breakpoints">Costume Dupe Breakpoints</label>
 <label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Starter / Budget Team Comps for Fiend Hunt & Content">Starter / Budget Team Comps for Fiend Hunt &amp; Content</label>
 <label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Interactive Fated Guest Guide">Interactive Fated Guest Guide</label>
 <label class="survey-choice-box"><input type="checkbox" name="wishlist" value="Remaining Game Mode Guides (Mirror Wars, Path, etc.)">Remaining Game Mode Guides (Path of Adventure, Glupy Diner etc.)</label>
+<label class="survey-choice-box">
+  <div class="survey-choice-other-wrapper">
+    <input type="checkbox" name="wishlist" value="Other" id="other-checkbox-wishlist">
+    <span>Other:</span>
+    <input type="text" id="other-text-wishlist" placeholder="Guild raid planner, JP/KR patch notes..." disabled>
+  </div>
+</label>
 
 <hr>
 
@@ -101,12 +106,25 @@ Takes ~30 seconds. Your answers directly decide which tools, presets, and guides
   const statusMessage = document.getElementById('status-message');
   const scriptURL = 'https://script.google.com/macros/s/AKfycbx8DsS4WqvX63SSJB6S1c0hVZxUIhtDRunLWOwsqXRmmozifC1zluuyb5PUXQ70Y6EB/exec';
 
-  // Cap Question 6 ("wishlist") at 2 selections
+// Cap Question 6 ("wishlist") at 2 selections & toggle "Other" inputs
   form.addEventListener('change', (e) => {
     if (e.target.name === 'wishlist') {
       const checked = form.querySelectorAll('input[name="wishlist"]:checked');
       if (checked.length > 2) {
         e.target.checked = false;
+      }
+
+      const otherCheckbox = document.getElementById('other-checkbox-wishlist');
+      const otherWishlistInput = document.getElementById('other-text-wishlist');
+      if (otherCheckbox && otherWishlistInput) {
+        const isChecked = otherCheckbox.checked;
+        otherWishlistInput.disabled = !isChecked;
+        otherWishlistInput.required = isChecked;
+        if (isChecked && e.target === otherCheckbox) {
+          otherWishlistInput.focus();
+        } else if (!isChecked) {
+          otherWishlistInput.value = '';
+        }
       }
     }
 
@@ -134,8 +152,30 @@ Takes ~30 seconds. Your answers directly decide which tools, presets, and guides
 
     const formData = new FormData(form);
 
-    // Join multi-select checkboxes into comma-separated strings for Google Sheets
-    ['purpose', 'friction', 'wishlist'].forEach(field => {
+    // Handle radio "Other" fields
+    const allOtherInputs = form.querySelectorAll('input[id^="other-text-"]:not(#other-text-wishlist)');
+    allOtherInputs.forEach(input => {
+      const groupName = input.id.replace('other-text-', '');
+      if (formData.get(groupName) === 'Other') {
+        formData.set(groupName, input.value.trim());
+      }
+      input.disabled = true;
+    });
+
+    // Handle checkbox "Other" in wishlist, then join multi-select fields
+    const wishlistOtherInput = document.getElementById('other-text-wishlist');
+    const wishlistValues = formData.getAll('wishlist').map(val => {
+      if (val === 'Other' && wishlistOtherInput) {
+        const custom = wishlistOtherInput.value.trim();
+        return custom ? `Other: ${custom}` : 'Other';
+      }
+      return val;
+    });
+    formData.delete('wishlist');
+    formData.set('wishlist', wishlistValues.join(', '));
+    if (wishlistOtherInput) wishlistOtherInput.disabled = true;
+
+    ['purpose', 'friction'].forEach(field => {
       const values = formData.getAll(field);
       formData.delete(field);
       formData.set(field, values.join(', '));

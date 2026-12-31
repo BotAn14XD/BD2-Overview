@@ -10,6 +10,37 @@ icon: material/clock
 
 # Changelog {: .sr-only }
 
+## Routine Update — 31.12.2026
+
+![Routine Update](assets/images/site-assets/changelog/changelog-ast-2.avif){: .card-header-img }
+
+### New {: .yellow }
+
+- **Costume Breakpoints**: learn what dupes are important for each Costume.
+
+### Updated {: .magenta }
+
+- **Package Value Calculator**: now with an option to select bought packs, updated infrastructure for packages with custom slots & includes new packages.
+- **Gear System**: improvements on gearing guide section.
+- **Gear Presets**: small adjustments on edge cases.
+- **Compendium Supporters**: now includes new Patreon Gluttis.
+- **New Player Page**: changes to Refining Crystals in shops recommendations.
+- **Evil Castle**: amount of Refining Crystals in the Tower of Salvation adjusted.
+- **Gacha System**: updated recommendations for few banners.
+- **Battle System**: changed description & added banner image (for social sharing)
+- **Burst System**: now has updated Bursts for Geared Patroller Rafina and Shrine Maiden of Purification Granadair.
+- **Soul Wager**: added short info about the current season (Without PvP section done yet).
+- **Rapport Talk**: now has Geared Patroller Rafina.
+- **Team Evaluator**: now has Geared Patroller Rafina.
+
+### Fixed {: .orange }
+
+- Team Evaluator Copy Link button not working properly.
+- Team Evaluator SP bar overlapping costume dupe selection.
+- Adjusted the size of some icons.
+- Small fix in Golden Colosseum Shop recommendations.
+- Fixed wrong Potential Liberation for Mamonir.
+
 ## Routine Update — 17.12.2026
 
 ![Routine Update](assets/images/site-assets/changelog/changelog-ast-1.avif){: .card-header-img }

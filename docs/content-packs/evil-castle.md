@@ -422,7 +422,7 @@ During your climb, you need to choose the path which can consist of the followin
         * **13,500,000,000 points:** 30 {{Awakening_Elixir}}
         * **12,000,000,000 points:** 1 {{UR_Exclusive_Gear_Guaranteed_Draw_Exchange_Ticket}}
         * **10,500,000,000 points:** 30 {{Awakening_Elixir}}
-        * **9,000,000,000 points:** 300 {{ Refining_Crystal }}
+        * **9,000,000,000 points:** 900 {{ Refining_Crystal }}
         * **7,500,000,000 points:** 30 {{Awakening_Elixir}}
         * **6,000,000,000 points:** 20 {{ Ancient_Crystal }}
         * **4,500,000,000 points:** 30 {{Awakening_Elixir}}

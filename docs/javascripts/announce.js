@@ -1,13 +1,13 @@
 (function () {
   var CFG = {
-    id: "2026-12-routine-update",    // change this to show a new announcement again
+    id: "2026-12-31-routine-update",    // change this to show a new announcement again
     from: "",                    // optional first day it may show, "YYYY-MM-DD" (local date of the visitor)
-    until: "2026-12-20",                   // optional LAST day it shows, "YYYY-MM-DD". After that it never appears, whatever the visitor did
+    until: "2027-01-06",                   // optional LAST day it shows, "YYYY-MM-DD". After that it never appears, whatever the visitor did
     mode: "modal",               // "modal": centered, dims the page; "toast": card in the corner that doesn't block the page
     mobileMode: "toast",         // mode used on phones (width <= 600px); "" = same as mode
     delay: 1500,                 // ms after the first page load
-    title: "Routine Update & Gear Presets Page!",
-    text: "Gear Presets (Builds) Page, Rapport Update, various fixes and more!",
+    title: "Routine Update & Costume Breakpoints Page!",
+    text: "Costume Breakpoints Page, Rapport Update, Package Value Calculator Update, various fixes and more!",
     image: "assets/images/site-assets/routine-update.png",                   // optional banner, path relative to the site root, e.g. "assets/images/announce.png"
     link: "changelog/",          // relative to the site root
     linkLabel: "See what's new",

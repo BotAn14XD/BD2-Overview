@@ -433,7 +433,7 @@ If you are searching for a **daily**, **weekly** or **seasonal** routine, follow
 ??? abstract "{{Medal_of_the_Fighting_Spirit}} Mirror Wars Shop"
     1. {{Spark_of_Rampage}} **Spark of Rampage**{.yellow} **x65** (1625 {{Medal_of_the_Fighting_Spirit}})
     2. **Featured Costume**{.yellow} (18000 {{Medal_of_the_Fighting_Spirit}}) — Unless the Costume is already at +5
-    3. {{Refining_Crystal}} **Refining Crystal**{.yellow} **x150** (10500 {{Medal_of_the_Fighting_Spirit}}) 
+    3. {{Refining_Crystal}} **Refining Crystal**{.yellow} **x1000** (10000 {{Medal_of_the_Fighting_Spirit}})
 
 ??? abstract "{{Devil_Coin}} Evil Castle Shop"
     1. {{Engraving_Scroll}} **Engraving Scroll**{.yellow} **x2000** (10000 {{Devil_Coin}})
@@ -449,10 +449,11 @@ If you are searching for a **daily**, **weekly** or **seasonal** routine, follow
     1. {{Tear_of_Goddess}} **Tear of Goddess**{.yellow} (2000 {{Mercenary_Alliance_Deed}})
     2. {{Spark_of_Rampage}} **Spark of Rampage**{.yellow} **x50** (750 {{Mercenary_Alliance_Deed}})
     3. {{Draw_Ticket}} **Draw Ticket**{.yellow} **x10** (3000 {{Mercenary_Alliance_Deed}})
-    4. {{Awakening_Elixir}} **Awakening Elixir**{.yellow} x100 (3000 {{Mercenary_Alliance_Deed}})
-    5. {{Essence_of_Strength}} **Essence of Strength**{.yellow} **x100** (1000 {{Mercenary_Alliance_Deed}})
-    6. {{Essence_of_Perseverance}} **Essence of Perseverance**{.yellow} **x100** (1000 {{Mercenary_Alliance_Deed}})
-    7. {{Essence_of_Life}} **Essence of Life**{.yellow} **x100** (1000 {{Mercenary_Alliance_Deed}})
+    4. {{Refining_Crystal}} **Refining Crystal**{.yellow} **x100** (3000 {{Mercenary_Alliance_Deed}})
+    5. {{Awakening_Elixir}} **Awakening Elixir**{.yellow} x100 (3000 {{Mercenary_Alliance_Deed}})
+    6. {{Essence_of_Strength}} **Essence of Strength**{.yellow} **x100** (1000 {{Mercenary_Alliance_Deed}})
+    7. {{Essence_of_Perseverance}} **Essence of Perseverance**{.yellow} **x100** (1000 {{Mercenary_Alliance_Deed}})
+    8. {{Essence_of_Life}} **Essence of Life**{.yellow} **x100** (1000 {{Mercenary_Alliance_Deed}})
 
     Do note that it is possible to buy everything from the shop if you are active enough in Guild Raid.
 
