@@ -1,0 +1,1287 @@
+{
+    "sword_breaker_alec": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 100% ⟶ 140% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "the_destruction_alec": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 400% ⟶ 525% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]        
+    },
+    "fire_graffiti_anastasia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["Crit Damage Buff Increase [ 350% ⟶ 450% ]", "Main Target Damage Increase [ 55% ⟶ 60% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "good", "effects": ["Crit Damage Buff Increase [ 450% ⟶ 600% ]"]}
+        ] 
+    },
+    "gentle_maid_anastasia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["Crit Damage Buff Increase [ 350% ⟶ 450% ]", "Main Target Damage Increase [ 250% ⟶ 300% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "good", "effects": ["Crit Damage Buff Increase [ 450% ⟶ 600% ]"]}
+        ] 
+    },
+    "loyal_butler_andrew": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]         
+    },
+    "specialist_andrew": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Evasion Chance Increase [ 150% ⟶ 225% ]"]}
+        ]  
+    },
+    "neon_savior_angelica": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Rot Damage Increase [ 14% ⟶ 18% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]          
+    },
+    "pool_party_angelica": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 15% ⟶ 18% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]     
+    },
+    "the_fallen_angelica": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 45% ⟶ 55% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]     
+    },
+    "savage_warrior_aquila": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "good", "effects": ["Stack Potency Increase [ 15% ⟶ 21% ]"] },
+            { "dupe": 5, "tier": "good", "effects": ["Stack Potency Increase [ 21% ⟶ 27% ]"] }
+        ]     
+    },
+    "sealed_desires_aquila": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]}
+        ]     
+    },
+    "priest_of_vitality_arines": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]  
+    },
+    "the_mighty_warrior_of_the_tribe_beatrice": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 175% ⟶ 225% ]"]}
+        ]  
+    },
+    "righteous_raider_girl_bernie": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Damage Increase [ 70% ⟶ 110% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["SP Restoration Increase [ 2 ⟶ 3 SP ]"]}
+        ]  
+    },
+    "apostle_blade": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Counter Damage Increase [ 100% ⟶ 120% ]", "Damage Increase [ 300% ⟶ 380% ]"]},
+            { "dupe": 2, "tier": "good", "effects": ["Counter Hit Increase [ 8 ⟶ 10 ]"] }
+        ]  
+    },
+    "onsen_swordfighter_blade": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "good", "effects": ["Conditional Damage Increase [ 90% ⟶ 115% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Conditional Damage Increase [ 115% ⟶ 140% ]"]}
+        ]  
+    },
+    "young_lady_blade": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 50% ⟶ 70% ]", "Vulnerability Increase [ 100% ⟶ 110% ]"]}
+        ]
+    },
+    "the_mercenary_knight_carlson": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Barrier Increase [ 45% ⟶ 65% ]"]},
+            { "dupe": 5, "tier": "key", "effects": ["Barrier Duration Increase [ 2 ⟶ 4 Turns ]"]}
+        ] 
+    },
+    "descendant_of_the_great_witch_celia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 25% ⟶ 31% ]", "Magic ATK Reduction Increase [ 35% ⟶ 45% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "masquerade_bunny_celia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 65% ⟶ 85% ]"]},
+            { "dupe": 4, "tier": "key", "effects": ["Chain Reinforcement Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "the_curse_celia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 18% ⟶ 21% ]", "ATK Reduction Increase [ 35% ⟶ 45% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "warmth_within_the_severe_cold_cynthia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ] 
+    },
+    "bright_moon_dalvi": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 350% ⟶ 400% ]", "Bleed Damage Increase [ 80% ⟶ 100% ]"]}
+        ]
+    },
+    "summer_vacation_dalvi": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "good", "effects": ["Bleed Damage Increase [ 55% ⟶ 60% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Bleed Damage Increase [ 60% ⟶ 70% ]"]}
+        ]
+    },
+    "tricky_lover_dalvi": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Conditional Damage Increase [ 100% ⟶ 140% ]"]}
+        ]
+    },
+    "bittersweet_bunny_darian": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "key", "effects": ["Cooldown Decrease [ 17 ⟶ 15 Turns ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Frostbite Damage Increase [ 110% ⟶ 150% ]"]}
+        ]
+    },
+    "prophetic_dream_darian": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "good", "effects": ["Conditional Damage Increase [ 775% ⟶ 950% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Conditional Damage Increase [ 950% ⟶ 1125% ]"]}
+        ]
+    },
+    "adventurer_of_the_unknown_diana": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Property DMG Buff Increase [ 100% ⟶ 140% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "good", "effects": ["Crit Rate Buff Increase [ 20% ⟶ 30% ]"]}
+        ]
+    },
+    "anti_dystopia_diana": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Energy Guard Increase [ 500% ⟶ 650% ]"]},
+            { "dupe": 4, "tier": "key", "effects": ["Cooldown Decrease [ 5 ⟶ 3 Turns ]"]}
+        ]
+    },
+    "magical_innovator_diana": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Property DMG Buff Increase [ 25% ⟶ 30% ]"]}
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."
+    },
+    "beach_vacation_eclipse": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 420% ⟶ 470% ]"]}
+        ]
+    },
+    "dimension_witch_eclipse": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 220% ⟶ 250% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "dream_bride_eclipse": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 400% ⟶ 450% ]"]}
+        ]
+    },
+    "nightmare_bunny_eclipse": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 75% ⟶ 100% ]"]}  
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."
+    },
+    "b_rank_idol_eleaneer": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 135% ⟶ 160% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]        
+    },
+    "piercing_magic_bow_eleaneer": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 80% ⟶ 105% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]  
+    },
+    "shadow_bunny_eleaneer": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["ATK / Magic ATK Buff Increase [ 20% ⟶ 40% ]", "Vulnerability Increase [ 30% ⟶ 40% ]"] },
+            { "dupe": 4, "tier": "good", "effects": ["ATK / Magic ATK Buff Increase [ 40% ⟶ 60% ]", "Vulnerability Increase [ 40% ⟶ 50% ]"] }
+        ]
+    },
+    "code_name_o_elise": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 500% ⟶ 600% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "lovely_lady_elise": {
+        "breakpoints": [
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "key", "effects": ["Damage Increase [ 205% ⟶ 225% ]", "DEF / MRES Reduction Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "naive_lady_elise": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Damage Buff Increase [ 70% ⟶ 85% ]", "Augmentation Increase [ 4% ⟶ 6% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Damage Buff Increase [ 85% ⟶ 100% ]", "Augmentation Increase [ 6% ⟶ 8% ]"]}
+        ]
+    },
+    "hand_of_salvation_elpis": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Magic ATK Buff Increase [ 25% ⟶ 40% ]"]},
+            { "dupe": 2, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Crit Rate Buff Increase [ 30% ⟶ 35% ]"]}
+        ]
+    },
+    "haggard_delinquent_emma": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["ATK Buff Increase [ 350% ⟶ 500% ]"]}
+        ]
+    },
+    "school_queen_emma": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Collide Damage Increase [ 75% ⟶ 125% ]"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Bleed Damage Increase [ 50% ⟶ 100% ]"]}
+        ]
+    },
+    "esteemed_adventurer_eris": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 300% ⟶ 375% ]","Conditional Damage Increase [ 600% ⟶ 675% ]"]}
+        ]
+    },
+    "your_very_own_cat_eris": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Vulnerability Increase [ 100% ⟶ 125% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Vulnerability Increase [ 125% ⟶ 150% ]"]}
+        ]
+    },
+    "lugo_defense_force_fred": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "good", "effects": ["SP Restoration Increase [ 3 ⟶ 4 SP ]"]}
+        ]  
+    },
+    "alice_glacia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Energy Guard Increase [ 200% ⟶ 400% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "key", "effects": ["Energy Guard Increase [ 800% ⟶ 1000% ]", "Taunt Duration Increase [ 2 ⟶ 4 Turns ]"]}
+        ]
+    },
+    "disciplinary_committee_glacia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 200% ⟶ 230% ]"]}
+        ]
+    },
+    "heavenly_guardian_successor_glacia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Chain Retention Count Increase [ 6 ⟶ 9 ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Chain Retention Count Increase [ 9 ⟶ 12 ]"]}
+        ]
+    },
+    "orcbolg_goblin_slayer": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 125% ⟶ 150% ]"]}
+        ]
+    },
+    "queen_of_gluttis_granadair": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Magic ATK Buff Increase [ 50% ⟶ 60% ]"]}
+        ]  
+    },
+    "shrine_maiden_of_purification_granadair": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Augmentation Increase [ 75% ⟶ 85% ]"]}
+        ]
+    },
+    "boo_ghost_granhildr": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Energy Guard Damage Increase [ 7% ⟶ 8% ]"]}
+        ]
+    },
+    "combat_medic_granhildr": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "good", "effects": ["Crit Damage Buff Increase [ 100% ⟶ 150% ]"]}
+        ]
+    },
+    "comeback_idol_granhildr": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Energy Guard Increase [ 100% ⟶ 150% ]"]},
+            { "dupe": 2, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 5 Turns ]"]}
+        ]        
+    },
+    "the_void_granhildr": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Counter Damage Increase [ 200% ⟶ 250% ]"]},
+            { "dupe": 2, "tier": "good", "effects": ["Counter Hit Increase [ 3 ⟶ 5 ]"]}
+        ]
+    },
+    "b_rank_manager_gray": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 35% ⟶ 50% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "pool_party_gray": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 100% ⟶ 114% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "the_sharpshooter_of_the_mist_gray": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["Poison Damage Increase [ 125% ⟶ 215% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]        
+    },
+    "vanguard_gray": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["Poison Damage Increase [ 125% ⟶ 215% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "lugo_hunter_gynt": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 175% ⟶ 250% ]"]}
+        ]
+    },
+    "b_rank_idol_helena": {
+        "breakpoints": [
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Magic ATK Buff Increase [ 55% ⟶ 75% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Crit Rate Buff Increase [ 25% ⟶ 50% ]"]}
+        ]
+    },
+    "sunny_inn_hand_helena": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Augmentation Increase [ 75% ⟶ 100% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["Augmentation Duration Increase [ 6 ⟶ 8 Turns ]"]}
+        ]
+    },
+    "top_idol_helena": {
+        "breakpoints": [
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "good", "effects": ["SP Restoration Increase [ 4 ⟶ 6 SP ]"]}
+        ]        
+    },
+    "daughter_of_starwind_high_elf_archer": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 75% ⟶ 87% ]"]}
+        ]        
+    },
+    "kind_ruthlessness_hikage": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 40% ⟶ 50% ]"]},
+            { "dupe": 4, "tier": "key", "effects": ["Cooldown Decrease [ 3 ⟶ 1 Turn ]"]}
+        ]            
+    },
+    "noble_flame_ikaruga": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["ATK Buff Increase [ 60% ⟶ 80% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["ATK Buff Increase [ 80% ⟶ 100% ]"]}
+        ]           
+    },
+    "kardis_bullet_ingrid": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 110% ⟶ 160% ]"]}
+        ]        
+    },
+    "beautiful_girl_devotee_jayden": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "key", "effects": ["Heal Duration Increase [ 4 ⟶ 6 Turns ]", "Barrier Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ] 
+    },
+    "manga_research_club_jayden": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Damage Increase [ 70% ⟶ 110% ]"]}
+        ] 
+    },
+    "healer_julie": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Heal Increase [ 40% ⟶ 55% ]"]}
+        ] 
+    },
+    "blood_glutton_justia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Property DMG Buff Increase [ 200% ⟶ 250% ]", "Damage Increase [ 150% ⟶ 185% ]"]}
+        ]
+    },
+    "kendo_club_justia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 90% ⟶ 120% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "knight_of_blood_justia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 75% ⟶ 105% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "pool_party_justia": {
+        "breakpoints": [
+            { "dupe": 2, "tier": "good", "effects": ["Evasion Count Increase [ 2 ⟶ 3 ]", "ATK Buff Increase [ 185% ⟶ 210% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "good", "effects": ["Evasion Count Increase [ 3 ⟶ 4 ]", "ATK Buff Increase [ 240% ⟶ 275% ]"]}
+        ]
+    },
+    "white_reaper_justia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 75% ⟶ 105% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "liberated_marauder_kry": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 140% ⟶ 200% ]"]}
+        ]
+    },
+    "violent_student_kry": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Bleed Damage Increase [ 90% ⟶ 130% ]"]}
+        ]
+    },
+    "eternal_chains_kyouka_uzen": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "key", "effects": ["Cooldown Decrease [ 9 ⟶ 7 Turns ]"]},
+            { "dupe": 3, "tier": "minor", "effects": ["Damage Increase [ 300% ⟶ 350% ]"]}
+        ]
+    },
+    "dark_knight_lathel": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Energy Guard Increase [ 170% ⟶ 220% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "key", "effects": ["Energy Guard Duration Increase [ 4 ⟶ 6 Turns ]", "Barrier Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "herb_tracker_lathel": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 150% ⟶ 200% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]        
+    },
+    "homunculus_lathel": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["ATK Buff Increase [ 25% ⟶ 50% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "key", "effects": ["ATK Buff Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "lonely_survivor_lathel": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 65% ⟶ 90% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "pool_party_lathel": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 75% ⟶ 93% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "promise_of_vengeance_lathel": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 450% ⟶ 650% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "anvil_of_creation_layla": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "android_queen_lecliss": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["Energy Guard Increase [ 65% ⟶ 100% ]"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Counter Damage Increase [ 15% ⟶ 25% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "killer_doll_lecliss": {
+        "breakpoints": [
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Barrier Increase [ 65% ⟶ 75% ]"]},
+            { "dupe": 5, "tier": "key", "effects": ["Barrier Duration Increase [ 2 ⟶ 4 Turns ]", "Taunt Duration Increase [ 2 ⟶ 4 Turns ]"]}
+        ]
+    },
+    "night_of_jealousy_levia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Main Target Damage Increase [ 200% ⟶ 240% ]"]}
+        ]        
+    },
+    "overheat_levia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "minor", "effects": ["Conditional Damage Increase [ 650% ⟶ 825% ]"]}
+        ]   
+    },
+    "track_and_field_captain_levia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Vulnerability Increase [ 40% ⟶ 60% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Vulnerability Increase [ 60% ⟶ 80% ]", "Main Target Vulnerability Increase [ 80% ⟶ 100% ]"]}
+        ]
+    },
+    "maid_name_r_liatris": {
+        "breakpoints": [
+            { "dupe": 2, "tier": "good", "effects": ["Non-conditional Damage Increase [ 400% ⟶ 475% ]", "Conditional Damage Increase [ 750% ⟶ 875% ]"] },
+            { "dupe": 4, "tier": "good", "effects": ["Non-conditional Damage Increase [ 475% ⟶ 550% ]", "Conditional Damage Increase [ 925% ⟶ 1050% ]"] }
+        ]
+    },
+    "neon_stalker_liatris": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["Burn Damage Increase [ 20% ⟶ 28% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "good", "effects": ["Burn Damage Increase [ 28% ⟶ 35% ]"]}
+        ]        
+    },
+    "rodevs_star_liatris": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Burn Damage Increase [ 18% ⟶ 25% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "dark_saintess_liberta": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["ATK Buff Increase [ 35% ⟶ 50% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Crit Rate Buff Increase [ 25% ⟶ 50% ]"]}
+        ]        
+    },
+    "miracle_rose_liberta": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 7% ⟶ 8% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Crit Rate Buff Increase [ 40% ⟶ 70% ]"]}
+        ]        
+    },
+    "onsen_manager_liberta": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Augmentation Increase [ 80% ⟶ 90% ]"]}
+        ]
+    },
+    "wandering_priest_lisianne": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Heal Increase [ 100% ⟶ 150% ]"]}
+        ]
+    },
+    "celebrity_bunny_loen": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage per Target Increase [ 75% ⟶ 95% ]"]}
+        ]
+    },
+    "last_hope_loen": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 500% ⟶ 570% ]"]}
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."
+    },
+    "track_and_field_team_loen": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Magic ATK Buff Increase [ 60% ⟶ 80% ]", "Damage Increase [ 200% ⟶ 215% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Magic ATK Buff Increase [ 80% ⟶ 100% ]", "Damage Increase [ 250% ⟶ 265% ]"]}
+        ]
+    },
+    "seductive_wings_lucrezia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 2, "tier": "good", "effects": ["SP Restoration Increase [ 1 ⟶ 2 SP ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "good", "effects": ["SP Restoration Increase [ 2 ⟶ 3 SP ]"]},
+            { "dupe": 5, "tier": "key", "effects": ["Silence Duration Increase [ 2 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "deal_snatcher_luvencia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Main Target Damage Increase [ 80% ⟶ 100% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Main Target Damage Increase [ 110% ⟶ 130% ]"]}
+        ]
+    },
+    "ocean_vanguard_luvencia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["ATK Buff Increase [ 1% ⟶ 2% ]"]},
+            { "dupe": 3, "tier": "minor", "effects": ["Damage Increase [ 40% ⟶ 55% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Conditional Chain Damage Increase [ 6% ⟶ 8% ]"]}
+        ]
+    },
+    "wild_dog_luvencia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 30% ⟶ 40% ]", "Conditional Damage Increase [ 40% ⟶ 65% ]"]}
+        ]
+    },
+    "apprentice_spearman_lydia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 275% ⟶ 350% ]"]}
+        ]
+    },
+    "miracle_marine_mamonir": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Vulnerability Increase [ 30% ⟶ 35% ]"]}
+        ]        
+    },
+    "miracle_santa_mamonir": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 10% ⟶ 12% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Revival HP Increase [ 30% ⟶ 40% ]", "Revival Barrier Increase [ 30% ⟶ 40% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Revival HP Increase [ 40% ⟶ 50% ]", "Revival Barrier Increase [ 40% ⟶ 50% ]"]}
+        ]
+    },
+    "night_of_death_mamonir": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Crit Damage Buff Increase [ 200% ⟶ 220% ]", "Damage Increase [ 9% ⟶ 10% ]"]}
+        ]
+    },
+    "archmage_maria": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 140% ⟶ 200% ]"]}
+        ]
+    },
+    "acting_archbishop_michaela": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 300% ⟶ 350% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Crit Damage Buff Increase [ 300% ⟶ 400% ]"]}
+        ]
+    },
+    "beachside_justice_michaela": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 300% ⟶ 350% ]"]}
+        ]
+    },
+    "queen_of_signatures_michaela": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 210% ⟶ 250% ]"]}
+        ]
+    },
+    "apostle_morpeah": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Summons Vulnerability Increase [ 100% ⟶ 115% ]", "Damage Increase [ 100% ⟶ 125% ]"]}
+        ]
+    },
+    "beach_vacation_morpeah": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Summons Damage Increase [ 300% ⟶ 380% ]"]}
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."
+    },
+    "daydream_bunny_morpeah": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Summons Damage Increase [ 300% ⟶ 380% ]"]}
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."        
+    },
+    "anonymous_sage_nartas": {
+        "breakpoints": [
+            { "dupe": 2, "tier": "good", "effects": ["Conditional Damage Increase [ 450% ⟶ 600% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Main Target Damage Increase [ 650% ⟶ 800% ]"]}
+        ]
+    },
+    "labyrinth_gatekeeper_nebris": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Augmentation Increase [ 100% ⟶ 125% ]", "Conditional Crit Damage Increase [ 200% ⟶ 250% ]"]},
+            { "dupe": 3, "tier": "minor", "effects": ["Damage Increase [ 125% ⟶ 150% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Augmentation Increase [ 125% ⟶ 150% ]", "Conditional Crit Damage Increase [ 250% ⟶ 300% ]"]}
+        ]        
+    },
+    "laid_back_lifeguard_nebris": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 100% ⟶ 120% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["ATK Buff Duration Increase [ 6 ⟶ 10 Turns ]"]}
+        ]
+    },
+    "new_hire_nebris": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "good", "effects": ["Damage per Buff Increase [ 15% ⟶ 20% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Damage per Buff Increase [ 20% ⟶ 25% ]"]}
+        ]        
+    },
+    "deadeye_nekyndalia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 45% ⟶ 55% ]"]}
+        ]
+    },
+    "unraveling_mummy_nekyndalia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 60% ⟶ 65% ]"]}
+        ]
+    },
+    "apostle_olivier": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Magic ATK Buff Increase [ 50% ⟶ 56% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Evasion Count Increase [ 2 ⟶ 3 ]"]}
+        ]
+    },
+    "faithful_wings_olivier": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 150% ⟶ 170% ]", "Damage per Target Increase [ 30% ⟶ 34% ]"]}
+        ]
+    },
+    "fallen_wings_olivier": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 150% ⟶ 170% ]", "Damage per SP Consumed Increase [ 60% ⟶ 68% ]"]}
+        ]
+    },
+    "retired_legend_olivier": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Magic ATK Buff Increase [ 60% ⟶ 80% ]"]},
+            { "dupe": 3, "tier": "minor", "effects": ["Damage Increase [ 50% ⟶ 65% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Magic ATK Buff Increase [ 80% ⟶ 100% ]"]}
+        ]        
+    },
+    "sage_of_blue_clouds_olstein": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["ATK / Magic ATK Reduction Increase [ 35% ⟶ 45% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "the_fiend_scholar_olstein": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["SP Restoration Increase [ 1 ⟶ 2 SP ]"]},
+            { "dupe": 2, "tier": "good", "effects": ["SP Restoration Increase [ 2 ⟶ 3 SP ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "good", "effects": ["SP Restoration Increase [ 3 ⟶ 4 SP ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["SP Restoration Increase [ 4 ⟶ 5 SP ]"]}
+        ]
+    },
+    "miracle_violet_palette": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 35% ⟶ 40% ]", "Conditional Damage Increase [ 110% ⟶ 125% ]"]}
+        ]
+    },
+    "shattered_dream_palette": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 500% ⟶ 550% ]"]}
+        ]
+    },
+    "earth_mother_believer_priestess": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Vulnerability Increase [ 50% ⟶ 60% ]"]},
+            { "dupe": 3, "tier": "minor", "effects": ["Damage Increase [ 250% ⟶ 300% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Vulnerability Increase [ 60% ⟶ 70% ]"]}
+        ]
+    },
+    "code_name_a_rafina": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 90% ⟶ 110% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "game_club_rafina": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Vulnerability Increase [ 50% ⟶ 75% ]"]},
+            { "dupe": 3, "tier": "minor", "effects": ["Damage Increase [ 70% ⟶ 90% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Vulnerability Increase [ 75% ⟶ 100% ]"]}
+        ]
+    },
+    "geared_patroller_rafina": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Damage per Debuff Increase [ 20% ⟶ 25% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Damage per Buff Increase [ 25% ⟶ 30% ]"]}
+        ]
+    },
+    "steel_engine_rafina": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 500% ⟶ 595% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "poolside_fairy_refithea": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Property DMG Buff Increase [ 25% ⟶ 30% ]", "Conditional Property DMG Buff Increase [ 50% ⟶ 60% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["Property DMG Buff Duration Increase [ 6 ⟶ 8 Turns ]"] }
+        ]
+    },
+    "pure_white_blessing_refithea": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Property DMG Buff Increase [ 40% ⟶ 55% ]"]}
+        ]        
+    },
+    "the_gluttonous_refithea": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Crit Damage Buff Increase [ 50% ⟶ 75% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["SP Restoration Increase [ 3 ⟶ 5 SP ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Barrier Increase [ 25% ⟶ 50% ]"]}
+        ]
+    },
+    "combat_doctor_remnunt": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 175% ⟶ 250% ]"]}
+        ]
+    },
+    "lord_of_the_cosmos_ren_yamashiro": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 600% ⟶ 680% ]"]}
+        ]  
+    },
+    "little_hunter_rigenette": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Damage Increase [ 60% ⟶ 110% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Concentrated Fire Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "natures_claw_rou": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 14% ⟶ 17% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]        
+    },
+    "red_riding_hood_rou": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Crit Rate Buff Increase [ 30% ⟶ 40% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Crit Damage Buff Increase [ 150% ⟶ 225% ]", "Energy Guard Increase [ 70% ⟶ 95% ]"]}
+        ]
+    },
+    "stray_cat_rou": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 350% ⟶ 400% ]"]}  
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."
+    },
+    "white_cat_rou": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Bleed Damage Increase [ 75% ⟶ 125% ]"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Collide Damage Increase [ 100% ⟶ 150% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "emerging_desire_roxy": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 30% ⟶ 37% ]"]}
+        ]
+    },
+    "respected_master_roxy": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 140% ⟶ 210% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Main Target Damage Increase [ 300% ⟶ 450% ]"]}
+        ]
+    },
+    "maid_bikini_rubia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 250% ⟶ 350% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["DoT Vulnerability Increase [ 150% ⟶ 200% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["DoT Vulnerability Increase [ 200% ⟶ 250% ]"]}
+        ]
+    },
+    "maid_name_c_rubia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 120% ⟶ 140% ]"]}
+        ]
+    },
+    "the_empress_of_the_ocean_rubia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 50% ⟶ 60% ]", "Conditional Damage Increase [ 100% ⟶ 120% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "thorn_of_the_desert_rubia": {
+        "breakpoints": [
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "good", "effects": ["Burn Damage Increase [ 150% ⟶ 195% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Burn Damage Increase [ 195% ⟶ 240% ]"]}
+        ]
+    },
+    "pure_santa_sacred_justia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["ATK Buff Increase [ 15% ⟶ 20% ]", "Damage Increase [ 350% ⟶ 400% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["SP Cost Reduction Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]        
+    },
+    "reclaimed_destiny_sacred_justia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 150% ⟶ 300% ]"]},
+            { "dupe": 4, "tier": "key", "effects": ["Cooldown Decrease [ 3 ⟶ 1 Turn ]"]}
+        ]
+    },
+    "kind_liberator_samay": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 140% ⟶ 200% ]"]}
+        ]
+    },
+    "kind_student_samay": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 5 ⟶ 1 Turn ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["ATK / Magic ATK Buff Increase [ 35% ⟶ 50% ]"]}
+        ]
+    },
+    "code_name_s_scheherazade": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 95% ⟶ 125% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "pool_party_scheherazade": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 30% ⟶ 38% ]", "Conditional Damage Increase [ 140% ⟶ 160% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]        
+    },
+    "the_lapis_witch_scheherazade": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 180% ⟶ 205% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "the_magic_school_professor_scheherazade": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 35% ⟶ 45% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "b_rank_idol_seir": {
+        "breakpoints": [
+            { "dupe": 2, "tier": "good", "effects": ["SP Restoration Increase [ 2 ⟶ 3 SP ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Barrier Increase [ 60% ⟶ 70% ]"]}
+        ]
+    },
+    "demons_daughter_seir": {
+        "breakpoints": [
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Barrier Increase [ 60% ⟶ 70% ]"]},
+            { "dupe": 5, "tier": "key", "effects": ["Heal Increase [ 15% ⟶ 30% ]", "Barrier Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "new_hire_seir": {
+        "breakpoints": [
+            { "dupe": 2, "tier": "minor", "effects": ["Augmentation Increase [ 12% ⟶ 15% ]"]}  
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."        
+    },
+    "little_pumpkin_girl_sonya": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 200% ⟶ 225% ]", "Nightmare Damage Increase [ 45% ⟶ 60% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["Nightmare Duration Increase [ 2 ⟶ 4 Turns ]"]}
+        ]
+    },
+    "shadowed_dream_sonya": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "good", "effects": ["Vulnerability Increase [ 55% ⟶ 80% ]", "Conditional Dark Vulnerability Increase [ 75% ⟶ 115% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Vulnerability Increase [ 80% ⟶ 105% ]", "Conditional Dark Vulnerability Increase [ 115% ⟶ 155% ]"]}
+        ]
+    },
+    "supreme_god_archbishop_sword_maiden": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 65% ⟶ 75% ]"]}
+        ]
+    },
+    "admiral_sylvia": {
+         "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 45% ⟶ 67% ]"]},
+            { "dupe": 2, "tier": "good", "effects": ["Energy Guard Increase [ 400% ⟶ 550% ]", "Energy Guard Hit Count Increase [ 3 ⟶ 4 ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "good", "effects": ["Energy Guard Increase [ 550% ⟶ 700% ]", "Energy Guard Hit Count Increase [ 4 ⟶ 5 ]"]}
+        ]       
+    },
+    "bikini_agent_sylvia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 400% ⟶ 475% ]"]}
+        ]
+    },
+    "desert_flower_sylvia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Counter Damage Increase [ 400% ⟶ 465% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "the_sword_queen_sylvia": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 25% ⟶ 30% ]"]},
+            { "dupe": 2, "tier": "key", "effects": ["ATK Buff Increase [ 100% ⟶ 150% ]", "ATK Buff Duration Increase [ 2 ⟶ 4 Turns ]"]},
+            { "dupe": 5, "tier": "key", "effects": ["ATK Buff Increase [ 150% ⟶ 200% ]", "ATK Buff Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]        
+    },
+    "ame_no_mitori_tenka_izumo": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 240% ⟶ 260% ]"]}
+        ]
+    },
+    "angel_of_destruction_teresse": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Bleed Damage Increase [ 75% ⟶ 125% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 4, "tier": "minor", "effects": ["Collide Damage Increase [ 75% ⟶ 125% ]"]}
+        ]
+    },
+    "beachside_angel_teresse": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Augmentation Increase [ 100% ⟶ 120% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["Augmentation Duration Increase [ 4 ⟶ 8 Turns ]"]}
+        ]
+    },
+    "medical_club_teresse": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["ATK / Magic ATK Buff Increase [ 50% ⟶ 70% ]"]}
+        ]
+    },
+    "innocent_bunny_tyr": {
+        "breakpoints": [
+            { "dupe": 2, "tier": "good", "effects": ["Damage per SP Consumed Increase [ 130% ⟶ 160% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Damage per SP Consumed Increase [ 160% ⟶ 190% ]"]}
+        ]
+    },
+    "starlight_guardian_tyr": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 700% ⟶ 825% ]"]}
+        ]
+    },
+    "dominant_santa_valze": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 300% ⟶ 350% ]", "Bleed Damage Increase [ 200% ⟶ 225% ]"]}
+        ]
+    },
+    "night_of_betrayal_valze": {
+        "breakpoints": [
+            { "dupe": 2, "tier": "good", "effects": ["Bloodfever Stacks Gain Increase [ 3 ⟶ 4 ]", "Damage Increase [ 15% ⟶ 20% ]"]},
+            { "dupe": 4, "tier": "good", "effects": ["Bloodfever Stacks Gain Increase [ 4 ⟶ 5 ]", "Damage Increase [ 20% ⟶ 25% ]"]}
+        ]
+    },
+    "cheers_to_victory_venaka": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "key", "effects": ["Crit Damage Buff Duration Increase [ 6 ⟶ 8 Turns ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Crit Damage Buff Increase [ 100% ⟶ 150% ]"]},
+            { "dupe": 4, "tier": "key", "effects": ["SP Cost Reduction Buff Increase [ 1 ⟶ 2 ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Crit Damage Buff Increase [ 150% ⟶ 200% ]"]}
+        ]        
+    },
+    "dj_venaka": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 500% ⟶ 600% ]"]}
+        ]
+    },
+    "wind_dancer_venaka": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 200% ⟶ 250% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Wind Vulnerability Increase [ 75% ⟶ 125% ]"]}
+        ]
+    },
+    "comeback_idol_ventana": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "good", "effects": ["ATK Buff Increase [ 50% ⟶ 75% ]"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 400% ⟶ 500% ]", "Conditional Damage Increase [ 400% ⟶ 500% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["ATK Buff Increase [ 75% ⟶ 100% ]"]}
+        ]
+    },
+    "onsen_practitioner_ventana": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 300% ⟶ 390% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Light Vulnerability Increase [ 100% ⟶ 200% ]"]}
+        ]
+    },
+    "snow_white_ventana": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 200% ⟶ 245% ]", "Conditional Damage Increase [ 800% ⟶ 980% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    },
+    "bomb_fanatic_wiggle": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 400% ⟶ 500% ]"]}
+        ]
+    },
+    "bomb_in_the_hoodie_wiggle": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["Cooldown Decrease [ 7 ⟶ 3 Turns ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 5, "tier": "minor", "effects": ["Damage Increase [ 115% ⟶ 155% ]"]}
+        ]
+    },
+    "frozen_queen_wilhelmina": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 60% ⟶ 85% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Property DMG Buff Increase [ 30% ⟶ 45% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Property DMG Buff Increase [ 45% ⟶ 60% ]"]}
+        ]
+    },
+    "iron_monarch_wilhelmina": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 60% ⟶ 67% ]"]},
+            { "dupe": 4, "tier": "key", "effects": ["Cooldown Decrease [ 3 ⟶ 1 Turn ]"]}
+        ]
+    },
+    "water_park_queen_wilhelmina": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 45% ⟶ 55% ]"]},
+            { "dupe": 4, "tier": "key", "effects": ["Chain Reinforcement Duration Increase [ 4 ⟶ 6 Turns ]"]}
+        ]
+    },
+    "gentle_destroyer_yomi": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Damage Increase [ 30% ⟶ 50% ]"]}  
+        ],
+        "note": "This Costume does not have Key or Good breakpoints."
+    },
+    "fist_of_conviction_yozakura": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 150% ⟶ 195% ]"]},
+            { "dupe": 3, "tier": "good", "effects": ["Augmentation Increase [ 400% ⟶ 650% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Augmentation Increase [ 650% ⟶ 900% ]"]}
+        ]
+    },
+    "dancing_snowflake_yumi": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 3, "tier": "good", "effects": ["Frostbite Damage Increase [ 10% ⟶ 15% ]"]},
+            { "dupe": 5, "tier": "good", "effects": ["Frostbite Damage Increase [ 15% ⟶ 20% ]"]}
+        ]
+    },
+    "comeback_idol_yuri": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 495% ⟶ 575% ]"]}
+        ]
+    },
+    "whitebolt_yuri": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Damage Increase [ 80% ⟶ 95% ]"]}
+        ]
+    },
+    "poolside_guardian_zenith": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "key", "effects": ["-1 SP"]},
+            { "dupe": 2, "tier": "minor", "effects": ["Chain Damage Taken Increase [ 5% ⟶ 6% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["Chain Damage Taken Duration Increase [ 2 ⟶ 4 Turns ]"]}
+        ]
+    },
+    "robin_hood_zenith": {
+        "breakpoints": [
+            { "dupe": 1, "tier": "minor", "effects": ["Vulnerability Increase [ 20% ⟶ 28% ]"]},
+            { "dupe": 3, "tier": "key", "effects": ["-1 SP"]}
+        ]
+    }
+}

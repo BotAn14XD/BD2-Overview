@@ -1,0 +1,623 @@
+{
+  "alec": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Predator",
+      "icon": "icon_equipment9603_112"
+    }
+  },
+  "anastasia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "M.A.I.D C",
+      "icon": "icon_equipment9605_114"
+    }
+  },
+  "andrew": {
+    "ex": {
+      "slot": "armor",
+      "name": "Demon's Suit",
+      "icon": "icon_equipment9620_123"
+    }
+  },
+  "angelica": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Evil Sword Jormun",
+      "icon": "icon_equipment9664_158"
+    }
+  },
+  "aquila": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Blood Devourer",
+      "icon": "icon_equipment9709_200"
+    }
+  },
+  "beatrice": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Earth Shaker",
+      "icon": "icon_equipment9650_100"
+    }
+  },
+  "bernie": {
+    "ex": {
+      "slot": "gloves",
+      "name": "Stealer Hand",
+      "icon": "icon_equipment9016_106"
+    }
+  },
+  "blade": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Blade",
+      "icon": "icon_equipment9691_182"
+    }
+  },
+  "cynthia": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Frozen Ruby",
+      "icon": "icon_equipment9633_139"
+    }
+  },
+  "dalvi": {
+    "ex": {
+      "slot": "helmet",
+      "name": "Thousand-year-old Hairpin",
+      "icon": "icon_equipment9672_163"
+    }
+  },
+  "darian": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Revelatio",
+      "icon": "icon_equipment9699_190"
+    }
+  },
+  "eclipse": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Star Caller Ornament",
+      "icon": "icon_equipment9007_93"
+    }
+  },
+  "eleaneer": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Freischutz",
+      "icon": "icon_equipment9611_120"
+    }
+  },
+  "elise": {
+    "ex": {
+      "slot": "armor",
+      "name": "Rose Selection",
+      "icon": "icon_equipment9608_117"
+    }
+  },
+  "emma": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Scholar's Emblem",
+      "icon": "icon_equipment9628_134"
+    }
+  },
+  "eris": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Eris's Sword",
+      "icon": "icon_equipment9678_169"
+    }
+  },
+  "fred": {
+    "ex": {
+      "slot": "armor",
+      "name": "Lugo Shirt",
+      "icon": "icon_equipment9014_102"
+    }
+  },
+  "glacia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Frost Queen",
+      "icon": "icon_equipment9669_160"
+    }
+  },
+  "goblin_slayer": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Short Sword",
+      "icon": "icon_equipment9693_184"
+    }
+  },
+  "granhildr": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Freinir",
+      "icon": "icon_equipment9673_164"
+    }
+  },
+  "gray": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Diathema",
+      "icon": "icon_equipment401_31"
+    }
+  },
+  "gynt": {
+    "ex": {
+      "slot": "gloves",
+      "name": "Handmade",
+      "icon": "icon_equipment9013_103"
+    }
+  },
+  "high_elf_archer": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Yew Wood Bow",
+      "icon": "icon_equipment9695_186"
+    }
+  },
+  "hikage": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Hinata's Knife",
+      "icon": "icon_equipment9689_180"
+    }
+  },
+  "ikaruga": {
+    "ex": {
+      "slot": "weapon",
+      "name": "The Exquisite Hien",
+      "icon": "icon_equipment9704_195"
+    }
+  },
+  "ingrid": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Double Trouble",
+      "icon": "icon_equipment9630_136"
+    }
+  },
+  "jayden": {
+    "ex": {
+      "slot": "accessory",
+      "name": "J Collection",
+      "icon": "icon_equipment9627_133"
+    }
+  },
+  "justia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Royaldite",
+      "icon": "icon_equipment201_21"
+    }
+  },
+  "kry": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Crying Devil",
+      "icon": "icon_equipment9621_124"
+    }
+  },
+  "kyouka_uzen": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Kyouka's Sword",
+      "icon": "icon_equipment9706_197"
+    }
+  },
+  "lathel": {
+    "ex": {
+      "slot": "armor",
+      "name": "Artha Lugo",
+      "icon": "icon_equipment103_18"
+    }
+  },
+  "layla": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Pigsmith",
+      "icon": "icon_equipment9030_157"
+    }
+  },
+  "levia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Tome of Liberation",
+      "icon": "icon_equipment9682_173"
+    }
+  },
+  "liatris": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Lunar Piercer",
+      "icon": "icon_equipment9012_95"
+    }
+  },
+  "liberta": {
+    "buildOrder": ["minimal", "ownHp"],
+    "ex": {
+      "slot": "accessory",
+      "name": "Dark Rosarium",
+      "icon": "icon_equipment9692_183"
+    }
+  },
+  "loen": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Lost Magic",
+      "icon": "icon_equipment9676_167"
+    }
+  },
+  "luvencia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Superbia",
+      "icon": "icon_equipment9690_181"
+    }
+  },
+  "lydia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Simple Spear",
+      "icon": "icon_equipment9648_98"
+    }
+  },
+  "mamonir": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Grim Surge",
+      "icon": "icon_equipment9703_194"
+    }
+  },
+  "maria": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Ruiner",
+      "icon": "icon_equipment9625_131"
+    }
+  },
+  "michaela": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Prelude",
+      "icon": "icon_equipment9684_175"
+    }
+  },
+  "morpeah": {
+    "ex": {
+      "slot": "accessory",
+      "name": "La Hypnos",
+      "icon": "icon_equipment9683_174"
+    }
+  },
+  "nartas": {
+    "ex": {
+      "slot": "gloves",
+      "name": "Seal of Hell",
+      "icon": "icon_equipment9671_162"
+    }
+  },
+  "nebris": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Moon Shadow",
+      "icon": "icon_equipment9679_170"
+    }
+  },
+  "nekyndalia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Leukos Leipsana",
+      "icon": "icon_equipment9705_196"
+    }
+  },
+  "olivier": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Tyrfing",
+      "icon": "icon_equipment9685_176"
+    }
+  },
+  "palette": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Delineo",
+      "icon": "icon_equipment9702_193"
+    }
+  },
+  "priestess": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Staff",
+      "icon": "icon_equipment9694_185"
+    }
+  },
+  "rafina": {
+    "ex": {
+      "slot": "gloves",
+      "name": "E.P.G",
+      "icon": "icon_equipment9607_116"
+    }
+  },
+  "remnunt": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Arbalest",
+      "icon": "icon_equipment9009_105"
+    }
+  },
+  "ren_yamashiro": {
+    "ex": {
+      "slot": "helmet",
+      "name": "Ren's Hair Accessory",
+      "icon": "icon_equipment9708_199"
+    }
+  },
+  "rigenette": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Hunter's Bow",
+      "icon": "icon_equipment9649_99"
+    }
+  },
+  "rou": {
+    "buildOrder": ["supportStat", "enemyHp", "standard"],
+    "ex": {
+      "slot": "weapon",
+      "name": "Dark Restraint",
+      "icon": "icon_equipment502_37"
+    }
+  },
+  "roxy": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Roxy's Staff",
+      "icon": "icon_equipment9677_168"
+    }
+  },
+  "rubia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Carneliana",
+      "icon": "icon_equipment9008_92"
+    }
+  },
+  "sacred_justia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Mistilteinn",
+      "icon": "icon_equipment9681_172"
+    }
+  },
+  "samay": {
+    "ex": {
+      "slot": "gloves",
+      "name": "Seventh Hell",
+      "icon": "icon_equipment9619_122"
+    }
+  },
+  "scheherazade": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Plentithoum",
+      "icon": "icon_equipment301_26"
+    }
+  },
+  "sonya": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Ater Hecate",
+      "icon": "icon_equipment9698_189"
+    }
+  },
+  "sword_maiden": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Sword-and-Scales Staff",
+      "icon": "icon_equipment9696_187"
+    }
+  },
+  "sylvia": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Primulan",
+      "icon": "icon_equipment9010_91"
+    }
+  },
+  "tenka_izumo": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Tenka's Earring",
+      "icon": "icon_equipment9707_198"
+    }
+  },
+  "teresse": {
+    "buildOrder": ["minimal", "standard"],
+    "ex": {
+      "slot": "weapon",
+      "name": "Gravior",
+      "icon": "icon_equipment9011_94"
+    }
+  },
+  "tyr": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Brionac",
+      "icon": "icon_equipment9700_191"
+    }
+  },
+  "valze": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Crimson Sovereign",
+      "icon": "icon_equipment9710_201"
+    }
+  },
+  "venaka": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Sing in Harmony",
+      "icon": "icon_equipment9680_171"
+    }
+  },
+  "ventana": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Evil Sword Purple Moon",
+      "icon": "icon_equipment9670_161"
+    }
+  },
+  "wiggle": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Dangerous Bomb",
+      "icon": "icon_equipment9601_101"
+    }
+  },
+  "wilhelmina": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Fleur Stinger",
+      "icon": "icon_equipment9697_188"
+    }
+  },
+  "yomi": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Roaring Sword - Ragnarok",
+      "icon": "icon_equipment9686_177"
+    }
+  },
+  "yozakura": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Expandable Pile Bunker Gauntlets",
+      "icon": "icon_equipment9687_178"
+    }
+  },
+  "yumi": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Kurokage's Fan",
+      "icon": "icon_equipment9688_179"
+    }
+  },
+  "yuri": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Black Snow Tiger Sword",
+      "icon": "icon_equipment9651_121"
+    }
+  },
+  "arines": {
+    "ex": {
+      "slot": "helmet",
+      "name": "Holy Gaze",
+      "icon": "icon_equipment9626_132"
+    }
+  },
+  "carlson": {
+    "ex": {
+      "slot": "armor",
+      "name": "Evoren Guard",
+      "icon": "icon_equipment9647_97"
+    }
+  },
+  "celia": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Terra Concealer",
+      "icon": "icon_equipment9604_113"
+    }
+  },
+  "diana": {
+    "buildOrder": ["minimal", "supportStat"],
+    "ex": {
+      "slot": "helmet",
+      "name": "White Pixie",
+      "icon": "icon_equipment9024_96"
+    }
+  },
+  "elpis": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Arkrasion",
+      "icon": "icon_equipment9675_166"
+    }
+  },
+  "granadair": {
+    "ex": {
+      "slot": "armor",
+      "name": "Glutti Queen",
+      "icon": "icon_equipment9701_192"
+    }
+  },
+  "helena": {
+    "buildOrder": ["minimal", "supportStat"],
+    "ex": {
+      "slot": "helmet",
+      "name": "Top Idol",
+      "icon": "icon_equipment9610_119"
+    }
+  },
+  "julie": {
+    "ex": {
+      "slot": "helmet",
+      "name": "Spirit Ribbon",
+      "icon": "icon_equipment9634_140"
+    }
+  },
+  "lecliss": {
+    "ex": {
+      "slot": "helmet",
+      "name": "Soul Curtana",
+      "icon": "icon_equipment9606_115"
+    }
+  },
+  "lisianne": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Amitie",
+      "icon": "icon_equipment9015_104"
+    }
+  },
+  "lucrezia": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Winged Skull",
+      "icon": "icon_equipment9602_107"
+    }
+  },
+  "olstein": {
+    "ex": {
+      "slot": "helmet",
+      "name": "Verum Lux",
+      "icon": "icon_equipment604_44"
+    }
+  },
+  "refithea": {
+    "ex": {
+      "slot": "armor",
+      "name": "Little Fairy",
+      "icon": "icon_equipment9674_165"
+    }
+  },
+  "seir": {
+    "ex": {
+      "slot": "accessory",
+      "name": "Arch Demons",
+      "icon": "icon_equipment9609_118"
+    }
+  },
+  "zenith": {
+    "ex": {
+      "slot": "weapon",
+      "name": "Rabbit Ranger",
+      "icon": "icon_equipment9614_159"
+    }
+  }
+}

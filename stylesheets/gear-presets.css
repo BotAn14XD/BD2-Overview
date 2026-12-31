@@ -1,0 +1,211 @@
+/* Gear Finder. Everything is scoped to #bd2-gear-finder and uses Material's variables. */
+#bd2-gear-finder {
+  --gear-border: var(--md-default-fg-color--lighter, #8885);
+  --gear-accent: var(--md-default-fg-color--light, #8a93a3);
+  --gear-active-bg: var(--md-default-fg-color--lightest, #8883);
+  --gear-card: var(--md-code-bg-color, #14171d);
+  --gear-muted: var(--md-default-fg-color--light, #8a93a3);
+  --gear-gold: #d4a843;
+  --gear-blue: #4a9eff;
+  --gear-amber: #e0a030;
+  --gear-grey: #8a93a3;
+}
+
+[data-md-color-scheme="default"] #bd2-gear-finder { --gear-accent: #888; }
+
+#bd2-gear-finder .gear-controls { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 1rem 0 0.4rem; }
+#bd2-gear-finder .gear-btn {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--gear-border);
+  border-radius: 0.4rem;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+#bd2-gear-finder .gear-btn:hover,
+#bd2-gear-finder .gear-btn:focus-visible { border-color: var(--gear-accent); }
+
+#bd2-gear-finder .gear-pick { font-weight: 600; min-width: 12rem; text-align: left; }
+
+#bd2-gear-finder .gear-seg-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  border: none;
+  border-radius: 0;
+  overflow: visible;
+}
+#bd2-gear-finder .gear-seg { position: relative; cursor: pointer; }
+#bd2-gear-finder .gear-seg input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+#bd2-gear-finder .gear-seg span {
+  display: block;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--gear-border);
+  border-radius: 0.4rem;
+  background: none;
+  color: inherit;
+}
+#bd2-gear-finder .gear-seg:hover span { border-color: var(--gear-accent); }
+#bd2-gear-finder .gear-seg.is-active span {
+  background: var(--gear-active-bg);
+  border-color: var(--gear-accent);
+  color: inherit;
+  font-weight: 700;
+}
+#bd2-gear-finder .gear-seg input:focus-visible + span {
+  outline: 2px solid var(--gear-accent);
+  outline-offset: 1px;
+}
+#bd2-gear-finder .gear-ex { display: inline-flex; gap: 0.4rem; align-items: center; cursor: pointer; }
+#bd2-gear-finder .gear-ex[hidden] { display: none; }
+
+#bd2-gear-finder .gear-hint { margin: 0.2rem 0 0; color: var(--gear-muted); font-size: 0.85rem; }
+#bd2-gear-finder .gear-small {
+  margin: 0;
+  padding-top: 0.35rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: var(--gear-muted);
+  font-style: italic;
+}
+
+#bd2-gear-finder .gear-empty, #bd2-gear-finder .gear-reason { margin: 1.2rem 0; color: var(--gear-muted); }
+
+/* Build toggle (characters with more than one build) */
+#bd2-gear-finder .gear-builds { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0.4rem 0; }
+#bd2-gear-finder .gear-builds[hidden] { display: none; }
+#bd2-gear-finder .gear-builds-label { font-weight: 600; }
+#bd2-gear-finder .gear-build-group { flex-wrap: wrap; }
+
+/* Header and badge */
+#bd2-gear-finder .gear-head { display: flex; gap: 0.8rem; align-items: center; margin-top: 1rem; }
+#bd2-gear-finder .gear-portrait { width: 3.5rem; height: 3.5rem; object-fit: cover; object-position: top; border-radius: 50%; border: 1px solid var(--gear-border); }
+#bd2-gear-finder .gear-title { margin: 0; font-size: 1.1rem; font-weight: 700; }
+#bd2-gear-finder .gear-archetype { margin: 0; color: var(--gear-muted); }
+#bd2-gear-finder .gear-applies { margin: 0; color: var(--gear-muted); font-size: 0.8rem; }
+#bd2-gear-finder .gear-badge {
+  --badge: var(--gear-grey);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+  margin: 0.8rem 0;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid color-mix(in srgb, var(--badge) 35%, transparent);
+  border-left: 3px solid var(--badge);
+  border-radius: 0.4rem;
+  background: color-mix(in srgb, var(--badge) 10%, var(--gear-card));
+  font-size: 0.82rem;
+}
+#bd2-gear-finder .gear-badge strong {
+  padding: 0.12rem 0.45rem;
+  border-radius: 0.25rem;
+  background: color-mix(in srgb, var(--badge) 22%, transparent);
+  color: var(--badge);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+#bd2-gear-finder .gear-badge span {
+  color: var(--md-default-fg-color--light, inherit);
+  line-height: 1.35;
+}
+#bd2-gear-finder .gear-badge--approx { --badge: var(--gear-blue); }
+#bd2-gear-finder .gear-badge--niche { --badge: var(--gear-amber); }
+#bd2-gear-finder .gear-badge--none { border-left-style: dashed; }
+
+/* Slot cards (2:3 portrait art) */
+/* The result area is the container, so the layout follows the real width of the content column
+   (the side menus make it much narrower than the viewport). */
+#bd2-gear-finder .gear-result { container-type: inline-size; }
+#bd2-gear-finder .gear-slots {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-auto-rows: auto auto auto 1fr;
+  gap: 0.3rem 0.5rem;
+}
+@container (max-width: 26rem) { #bd2-gear-finder .gear-slots { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@container (max-width: 16rem) { #bd2-gear-finder .gear-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+#bd2-gear-finder .gear-slot {
+  display: grid;
+  grid-row: span 4;
+  grid-template-rows: subgrid;
+  padding: 0.4rem;
+  text-align: center;
+  min-width: 0;
+  background: var(--gear-card);
+  border: 1px solid var(--gear-border);
+  border-radius: 0.5rem;
+}
+#bd2-gear-finder .gear-slot.is-ex { border-color: var(--gear-gold); box-shadow: 0 0 0 1px var(--gear-gold) inset; }
+#bd2-gear-finder .gear-slot.is-any { opacity: 0.6; }
+#bd2-gear-finder .gear-slot-name { display: flex; gap: 0.25rem; align-items: center; justify-content: center; margin: 0; font-size: 0.75rem; font-weight: 600; }
+#bd2-gear-finder .gear-slot-icon { width: 1.1rem; height: 1.1rem; }
+#bd2-gear-finder .gear-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+#bd2-gear-finder .gear-art {
+  height: 8.5rem;
+  min-height: 0;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  position: relative;
+  background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.14), transparent 62%);
+}
+#bd2-gear-finder .gear-art img {
+  width: 100%;
+  height: 100%;
+  max-height: 8.5rem;
+  object-fit: contain;
+}
+#bd2-gear-finder .gear-art--any span { color: var(--gear-muted); font-size: 1.4rem; }
+#bd2-gear-finder .gear-item-name { margin: 0.2rem 0 0; font-size: 0.75rem; font-weight: 600; line-height: 1.2; overflow-wrap: anywhere; }
+#bd2-gear-finder .gear-multi { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem; }
+#bd2-gear-finder .gear-ex-tag {
+  position: absolute; top: 0.2rem; left: 0.2rem; z-index: 1; padding: 0 0.35rem; border-radius: 0.25rem;
+  background: var(--gear-gold); color: #1a1a1a; font-size: 0.7rem; font-weight: 800;
+}
+#bd2-gear-finder .gear-attr {
+  position: absolute;
+  inset: auto 0.25rem 0.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12rem;
+  padding: 0.2rem 0.3rem;
+  border-radius: 0.3rem;
+  background: color-mix(in srgb, var(--md-default-bg-color, #101319) 88%, transparent);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(212, 168, 67, 0.45);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--md-default-fg-color, #f3f5f8);
+}
+
+#bd2-gear-finder .gear-attr-line { display: flex; justify-content: center; }
+#bd2-gear-finder .gear-options {
+  display: flex; gap: 0.25rem; align-items: center; justify-content: center;
+  align-self: center; margin: 0; font-size: 0.75rem; font-weight: 600;
+}
+
+/* Substats and notes */
+#bd2-gear-finder .gear-extra { margin-top: 1rem; }
+#bd2-gear-finder .gear-extra-title { margin: 0 0 0.3rem; font-weight: 700; }
+#bd2-gear-finder .gear-stats { display: flex; flex-wrap: wrap; gap: 0.8rem; list-style: none; margin: 0; padding: 0; }
+#bd2-gear-finder .gear-stats li { display: inline-flex; gap: 0.25rem; align-items: center; margin: 0; padding: 0; font-weight: 600; line-height: 1.2; }
+#bd2-gear-finder .gear-stats li::marker { content: none; }
+#bd2-gear-finder .gear-stat { display: inline-flex; gap: 0.25rem; align-items: center; }
+#bd2-gear-finder .gear-stat img { display: block; flex: none; width: 1rem; height: 1rem; margin: 0; }
+#bd2-gear-finder .gear-notes { color: var(--gear-muted); font-size: 0.85rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  #bd2-gear-finder .gear-btn, #bd2-gear-finder .gear-picker-item { transition: border-color 0.15s; }
+}

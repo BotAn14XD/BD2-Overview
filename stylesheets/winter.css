@@ -1,0 +1,71 @@
+/* Everything below the canvas/toggle rules only applies while html.bd-winter is set
+   (Dec-Feb, or ?winter=1), so it disappears on its own in spring. */
+
+.bd-snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* never blocks clicks */
+  z-index: 4;
+}
+
+.bd-snow-toggle {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 5;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--bd-btn-border, rgba(255, 255, 255, 0.2));
+  background: var(--md-default-bg-color, #1a1a22);
+  color: #cfe8ff;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  opacity: 0.75;
+  transition: opacity 0.15s;
+}
+
+.bd-snow-toggle:hover,
+.bd-snow-toggle:focus-visible {
+  opacity: 1;
+}
+
+.bd-snow-toggle[aria-pressed="false"] {
+  opacity: 0.4;
+}
+
+/* ---------- frosty accents ---------- */
+
+/* icy glow line under the header */
+html.bd-winter .md-header {
+  box-shadow: 0 2px 14px rgba(120, 180, 255, 0.12);
+}
+
+html.bd-winter .md-header::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(190, 225, 255, 0.75), transparent);
+  pointer-events: none;
+}
+
+/* soft cold glow on page titles */
+html.bd-winter .md-typeset h1 {
+  text-shadow: 0 0 18px rgba(160, 210, 255, 0.25);
+}
+
+html.bd-winter ::selection {
+  background: rgba(160, 210, 255, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bd-snow-toggle {
+    transition: none;
+  }
+}
