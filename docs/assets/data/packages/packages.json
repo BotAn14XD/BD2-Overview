@@ -122,6 +122,10 @@
    {
     "start": "2026-03-25",
     "end": "2026-05-06"
+   },
+   {
+    "start": "2026-12-31",
+    "end": "2026-01-27"
    }
   ]
  },
@@ -1452,6 +1456,10 @@
    {
     "start": "2026-10-08",
     "end": "2026-11-04"
+   },
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-27"
    }
   ]
  },
@@ -8285,6 +8293,7 @@
  {
   "id": "3_5th_anniversary_refinement_relay_package_2",
   "name": "3.5th Anniversary! Refinement Relay Package 2",
+  "requires": "3_5th_anniversary_refinement_relay_package_1",
   "price_usd": 16.99,
   "purchase_limit": 1,
   "contents": [
@@ -8311,6 +8320,7 @@
  {
   "id": "3_5th_anniversary_refinement_relay_package_3",
   "name": "3.5th Anniversary! Refinement Relay Package 3",
+  "requires": "3_5th_anniversary_refinement_relay_package_2",
   "price_usd": 42.99,
   "purchase_limit": 1,
   "contents": [
@@ -8361,6 +8371,378 @@
    {
     "start": "2026-12-17",
     "end": "2027-01-13"
+   }
+  ]
+ },
+ {
+  "id": "wishful_heart_nebris_gluring_skin",
+  "name": "Wistful Heart Nebris Gluring Skin",
+  "availability": {
+   "type": "permanent"
+  },
+  "price_usd": 45.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 30
+   },
+   {
+    "label": "Wistful Heart Nebris Gluring Skin",
+    "cosmetic": true
+   },
+   {
+    "label": "Wistful Heart Nebris Avatar Costume",
+    "cosmetic": true
+   },
+   {
+    "label": "Wistful Heart Nebris's Gluring content unlock",
+    "cosmetic": true
+   }
+  ]
+ },
+ {
+  "id": "hedonist_liberta_prestige_skin_lucky_draw_hedonist_liberta_prestige_skin_lucky_draw_package_full_clearage",
+  "name": "Hedonist Liberta Prestige Skin Lucky Draw + Hedonist Liberta Prestige Skin Lucky Draw Package (Full Clearage)",
+  "price_usd": 55.93,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 3500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 420
+   },
+   {
+    "item": "torch",
+    "qty": 420
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 63
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+    "id": "3_5th_anniversary_paid_dia_special_shop_full_clear",
+    "name": "3.5th Anniversary Paid Dia Special Shop (Full Clear)",
+    "price_paid_dia": 5500,
+    "purchase_limit": 1,
+    "contents": [
+    {
+        "item": "refining_powder",
+        "qty": 1600000
+    },
+    {
+        "item": "gold",
+        "qty": 6500000
+    },
+    {
+        "item": "refining_crystal",
+        "qty": 7560
+    },
+    {
+        "item": "tear_of_goddess",
+        "qty": 4
+    },
+    {
+        "item": "essence_of_strength",
+        "qty": 100
+    },
+    {
+        "item": "essence_of_perseverance",
+        "qty": 100
+    },
+    {
+        "item": "essence_of_life",
+        "qty": 100
+    },
+    {
+        "item": "awakening_elixir",
+        "qty": 200
+    },
+    {
+        "item": "draw_ticket",
+        "qty": 47
+    }
+    ],
+    "windows": [
+        {
+            "start": "2026-12-31",
+            "end": "2027-01-27"
+        }
+    ]
+ },
+ {
+  "id": "pulse_liberty_special_refining_pass",
+  "name": "Pulse Liberty Special Refining Pass",
+  "price_usd": 25.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "refining_powder",
+    "qty": 1000000
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 45
+   },
+   {
+    "item": "gold",
+    "qty": 10000000
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "last_light_package",
+  "name": "Last Light Package",
+  "price_usd": 4.29,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 26
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 2026
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-06"
+   }
+  ]
+ },
+ {
+  "id": "first_light_package",
+  "name": "First Light Package",
+  "price_usd": 16.99,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "draw_ticket",
+    "qty": 27
+   },
+   {
+    "item": "free_dia",
+    "qty": 2027
+   },
+   {
+    "item": "paid_dia",
+    "qty": 2027
+   },
+   {
+    "item": "refining_crystal",
+    "qty": 2027
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-06"
+   }
+  ]
+ },
+ {
+  "id": "2026_new_year_lucky_draw_package_full_clearance",
+  "name": "2026 New Year Lucky Draw Package (Full Clearance)",
+  "price_usd": 39.95,
+  "purchase_limit": 1,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 2500
+   },
+   {
+    "item": "cooked_rice",
+    "qty": 300
+   },
+   {
+    "item": "torch",
+    "qty": 300
+   },
+   {
+    "item": "draw_ticket",
+    "qty": 41
+   },
+   {
+    "item": "limited_costume_select_ticket",
+    "qty": 1
+   }
+  ],
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_special_custom_package_1",
+  "name": "3.5th Anniversary Special Custom Package 1",
+  "price_usd": 16.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 1200
+   }
+  ],
+  "slots": {
+   "count": 2,
+   "options": [
+    {
+     "item": "draw_ticket",
+     "qty": 30
+    },
+    {
+     "item": "selective_draw_ticket",
+     "qty": 45
+    },
+    {
+     "item": "refining_powder",
+     "qty": 450000
+    },
+    {
+     "item": "refining_crystal",
+     "qty": 3240
+    },
+    {
+     "item": "cooked_rice",
+     "qty": 3240
+    },
+    {
+     "item": "torch",
+     "qty": 3240
+    },
+    {
+     "item": "tear_of_goddess",
+     "qty": 3
+    }
+   ]
+  },
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_special_custom_package_2",
+  "name": "3.5th Anniversary Special Custom Package 2",
+  "price_usd": 42.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 3000
+   }
+  ],
+  "slots": {
+   "count": 5,
+   "options": [
+    {
+     "item": "draw_ticket",
+     "qty": 30
+    },
+    {
+     "item": "selective_draw_ticket",
+     "qty": 45
+    },
+    {
+     "item": "refining_powder",
+     "qty": 450000
+    },
+    {
+     "item": "refining_crystal",
+     "qty": 3240
+    },
+    {
+     "item": "cooked_rice",
+     "qty": 3240
+    },
+    {
+     "item": "torch",
+     "qty": 3240
+    },
+    {
+     "item": "tear_of_goddess",
+     "qty": 3
+    }
+   ]
+  },
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-27"
+   }
+  ]
+ },
+ {
+  "id": "3_5th_anniversary_special_custom_package_3",
+  "name": "3.5th Anniversary Special Custom Package 3",
+  "price_usd": 89.99,
+  "purchase_limit": 2,
+  "contents": [
+   {
+    "item": "free_dia",
+    "qty": 6500
+   }
+  ],
+  "slots": {
+   "count": 5,
+   "options": [
+    {
+     "item": "draw_ticket",
+     "qty": 66
+    },
+    {
+     "item": "selective_draw_ticket",
+     "qty": 100
+    },
+    {
+     "item": "refining_powder",
+     "qty": 1000000
+    },
+    {
+     "item": "refining_crystal",
+     "qty": 7200
+    },
+    {
+     "item": "cooked_rice",
+     "qty": 7200
+    },
+    {
+     "item": "torch",
+     "qty": 7200
+    },
+    {
+     "item": "tear_of_goddess",
+     "qty": 9
+    }
+   ]
+  },
+  "windows": [
+   {
+    "start": "2026-12-31",
+    "end": "2027-01-27"
    }
   ]
  }

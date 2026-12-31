@@ -1032,15 +1032,13 @@ The damage scales every 3 seconds upward according to the following logic:
 
 ## Strategy
 
-!!! warning "OUTDATED INFORMATION"
+<!--!!! warning "OUTDATED INFORMATION"
     ![Sad Glupy](../assets/images/site-assets/illust_npcface0013210114_74.avif){.icon-portrait align=left}
-    **The information below is related to the previous Season. It requires some time to obtain information regarding new Season. Thank you for your patience!**
+    **The information below is related to the previous Season. It requires some time to obtain information regarding new Season. Thank you for your patience!**-->
 
-Current Season revolves mainly around Poison and Frost stacking. 
+Current Season has a lot of flexibility in the picks. 
 
-DPS that show themselves the best are **Nebris — Labyrinth Gatekeeper** and **Blade — Apostle**.
-
-When in comes to Supports / Curse units, there are a lot of options, such as **Refithea — Poolside Fairy**, **Celia — The Curse**, **Cynthia — Warmth within the Severe Cold** and others.
+Early boards don't require much tactic, while Boards 3 and 4 are slightly harder, requiring {{Regeneration}} **Regeneration** and HP stacking.
 
 You can check more detailed suggestions in [Soul Wager Library](https://babylath.github.io/browndust2-library/guide/current-season/).
 

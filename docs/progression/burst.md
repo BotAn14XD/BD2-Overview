@@ -160,6 +160,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
 
 === "Highest Priority"
     * **Adventurer of the Unknown Diana** **Bursts 1-3**{.yellow}
+    * **Shrine Maiden of Purification Granadair** **Bursts 1-2**{.yellow}
     * **B-Rank Idol Helena** **Bursts 1-3**{.yellow}
     * **Homunculus Lathel** **Burst 1**{.yellow}
     * **Onsen Manager Liberta** **Bursts 1-3**{.yellow}
@@ -168,6 +169,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
 === "High Priority"
     * **Descendant of the Great Witch Celia** **Burst 1**{.yellow}
     * **Heavenly Guardian Successor Glacia** **Bursts 1-3**{.yellow}
+    * **Shrine Maiden of Purification Granadair** **Burst 3**{.yellow}
     * **Sunny Inn Hand Helena** **Bursts 1-2**{.yellow}
     * **Eternal Chains Kyouka Uzen** **Burst 1**{.magenta}
     * **Homunculus Lathel** **Burst 2-3**{.yellow}
@@ -175,6 +177,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Miracle Santa Mamonir** **Burst 1**{.yellow}
     * **Apostle Morpeah** **Burst 1**{.yellow}
     * **Unraveling Mummy Nekyndalia** **Burst 1**{.yellow}
+    * **Geared Patroller Rafina** **Burst 1**{.yellow}
     * **The Gluttonous Refithea** **Bursts 1-3**{.yellow}
     * **New Hire Seir** **Bursts 1-2**{.yellow}
     * **Medical Club Teresse** **Bursts 1-2**{.yellow}
@@ -245,6 +248,7 @@ Priority list will also feature **Collaboration Costumes** priority, but since t
     * **Deadeye Nekyndalia** **Burst 3**{.yellow}
     * **Faithful Wings Olivier** **Bursts 1-3**{.yellow}
     * **Magical Violet Palette** **Bursts 2-3**{.yellow}
+    * **Geared Patroller Rafina** **Bursts 2-3**{.yellow}
     * **Steel Engine Rafina** **Burst 3**{.yellow}
     * **Lord of the Cosmos Ren Yamashiro** **Bursts 2-3**{.magenta}
     * **White Cat Rou** **Bursts 1-3**{.yellow}

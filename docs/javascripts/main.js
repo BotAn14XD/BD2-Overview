@@ -134,9 +134,11 @@ document.addEventListener('click', function (event) {
     const button = event.target.closest('.share-btn');
     if (!button || button.tagName === 'SELECT') return;
 
+    const anchorId = button.getAttribute('data-anchor');
+    if (!anchorId) return;
+
     event.stopPropagation();
 
-    const anchorId = button.getAttribute('data-anchor');
     const shareUrl = `${window.location.origin}${window.location.pathname}#${anchorId}`;
 
     navigator.clipboard.writeText(shareUrl).then(() => {
@@ -206,10 +208,11 @@ document.addEventListener(
 
 (function () {
   var NAV_BADGES = [
-    { path: "/misc/p2w-calc/", label: "UPDATED",     until: "2026-12-20" },
-    { path: "/content/rapport/", label: "UPDATED", until: "2026-12-20" },
-    { path: "/misc/fh-calc/", label: "UPDATED", until: "2026-12-20" },
-    { path: "/misc/gear-presets/", label: "NEW", until: "2026-12-30" }
+    { path: "/misc/p2w-calc/", label: "UPDATED",     until: "2027-01-06" },
+    { path: "/content/rapport/", label: "UPDATED", until: "2027-01-02" },
+    { path: "/misc/fh-calc/", label: "UPDATED", until: "2027-01-02" },
+    { path: "/misc/gear-presets/", label: "NEW", until: "2026-12-30" },
+    { path: "/misc/costume-breakpoints/", label: "NEW", until: "2027-01-13" }
   ];
   function apply() {
     var today = new Date().toISOString().slice(0, 10);

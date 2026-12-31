@@ -2288,5 +2288,65 @@
         "slope": "1.5"
       }
     }
+  },
+  {
+    "season": "87",
+    "seasonEvent": "Rust & Resonance",
+    "name": "CYBORG TYPE-B01 (Fire)",
+    "property": "Fire",
+    "id": "9281",
+    "defaultCostumeID": "928100",
+    "dateStart": "2027-01-07",
+    "dateEnd": "2027-01-13",
+    "HP": {
+      "base": "10000",
+      "rate": "1",
+      "slope": "1.00"
+    },
+    "ATK": {
+      "base": "100",
+      "rate": "1",
+      "slope": "1"
+    },
+    "stages": {
+      "easy": {
+        "skipATKParamAddend": "TRUE",
+        "param": "2",
+        "flat": {
+          "HP": "3138900"
+        }
+      },
+      "normal": {
+        "param": "4",
+        "flat": {
+          "HP": "123998880"
+        }
+      },
+      "hard": {
+        "param": "7",
+        "flat": {
+          "HP": "2059998840"
+        }
+      },
+      "veryHard": {
+        "param": "13",
+        "flat": {
+          "HP": "24899998770"
+        }
+      },
+      "challenge": {
+        "flat": {
+          "HP": "9000000000000",
+          "ATK": "5000"
+        }
+      }
+    },
+    "paramAddend": {
+      "ATK": {
+        "base": "100",
+        "rate": "3",
+        "slope": "1.5"
+      }
+    }
   }
 ]

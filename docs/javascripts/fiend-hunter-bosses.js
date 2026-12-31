@@ -133,7 +133,7 @@ function stageStat(boss, stageKey, stat) {
   const main = addend(boss[stat], STAGE_ORDER.indexOf(stageKey) + 1, mode);
 
   let large;
-  if (st.flat) {
+  if (st.flat?.[stat] !== undefined) {
     large = Number(st.flat[stat]);
   } else if (!isHp && st.skipATKParamAddend === 'TRUE') {
     large = 0;

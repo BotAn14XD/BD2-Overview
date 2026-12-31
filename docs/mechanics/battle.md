@@ -1,6 +1,7 @@
 ---
-description: Brown Dust II Battle System Overview
+description: Overview of Brown Dust II Battle System. Battle Mechanics, UI guidance and more.
 comments: true
+image: assets/images/site-assets/banners/battle-banner.png
 hero: assets/images/site-assets/index-pc-nav/index-pc-nav-2.avif
 icon: material/sword
 

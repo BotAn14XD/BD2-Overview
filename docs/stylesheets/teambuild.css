@@ -312,7 +312,7 @@
   position: absolute;
   top: 5px;
   right: 5px;
-  z-index: 2;
+  z-index: 3;
 }
 
 #bd2-checker .cell-dupe-trigger {

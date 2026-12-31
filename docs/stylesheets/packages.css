@@ -121,3 +121,11 @@
 .md-typeset details.pk.pk-new-row > summary::before {
   background: var(--pk-rgb);
 }
+
+/* Bought state */
+.pk-bought-chk{display:inline-flex;align-items:center;gap:.3rem;font-size:.8em;opacity:.85;cursor:pointer;margin-top:.15rem}
+.pk-bought-chk input{margin:0;cursor:pointer}
+.md-typeset details.pk.pk-bought{opacity:.55}
+.md-typeset details.pk.pk-bought>summary .pk-name{text-decoration:line-through;text-decoration-thickness:1px}
+.pk-recalc{margin-left:.5rem;padding:.15rem .65rem;border:1px solid var(--md-default-fg-color--lighter,#8885);border-radius:.4rem;background:none;color:inherit;font:inherit;font-size:.75rem;font-weight:400;cursor:pointer;vertical-align:middle}
+.pk-recalc:hover{border-color:var(--pk-accent)}

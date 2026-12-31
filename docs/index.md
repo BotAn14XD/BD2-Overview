@@ -226,6 +226,21 @@ This site focuses on high-quality explanations for every game aspect for new pla
 
 </div>
 
+<div class="grid cards center-content" markdown>
+-   ![Gear Presets](assets/images/site-assets/index-pc-nav/index-pc-nav-41.avif){: .card-header-img }
+
+    ---
+
+    [View Page →](./misc/gear-presets.md){: .md-button }
+
+-   ![Costume Breakpoints](assets/images/site-assets/index-pc-nav/index-pc-nav-42.avif){: .card-header-img }
+
+    ---
+
+    [View Page →](./misc/costume-breakpoints.md){: .md-button }
+
+</div>
+
 ---
 <div class="banner-container">
     <img src="assets/images/site-assets/index-pc-nav/index-pc-6.avif" alt="Community" class="responsive-banner">

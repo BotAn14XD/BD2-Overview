@@ -5549,6 +5549,189 @@
           "wrong": "Honestly, it doesn't do anything for me."
         }
       ]
+    },
+    {
+      "id": "geared-patroller-rafina",
+      "costume": "Geared Patroller Rafina",
+      "character": "Rafina",
+      "drinks": [
+        { "name": "Sweet Soda", "icon": "assets/images/rapport/icons/icon_resource190006_400_2.avif" },
+        { "name": "Special Drink", "icon": "assets/images/rapport/icons/icon_resource190007_401_2.avif"}
+      ],
+      "encounters": [
+        {
+          "n": 1,
+          "intro": [
+            "Rafina slips something onto the table.",
+            "Master! Since it's pretty quiet here, wanna try a little quiz on machines?",
+            "Ta-da! This here is a mechanical watch! Runs without electricity or batteries!",
+            "Now for your question. Where does this watch get the energy it needs to run?"
+          ],
+          "correct": "From the energy stored in the mainspring.",
+          "wrong": "From a hidden battery inside."
+        },
+        {
+          "n": 2,
+          "intro": [
+            "Rafina is examining an old metal ornament on the table.",
+            "Man, would you look at this beauty?! It's an Old Era ornament! I finally managed to find it in Sector 4!",
+            "Some antique collector saw it and practically begged me to sell it to him. He even offered to pay extra!",
+            "Hehehe! Of course, I turned him down on the spot!"
+          ],
+          "correct": "Good call.",
+          "wrong": "Seems like a missed opportunity."
+        },
+        {
+          "n": 3,
+          "intro": [
+            "Rafina stares intently at something on the table, an unusually serious look on her face.",
+            "Ugh... Me, a genius engineer, beaten by this little thing?",
+            "Oh, Master! Check this out! It's a mysterious artifact from the Old Era that I dug up in Sector 4!",
+            "It's just a flat piece of metal with no buttons or circuitry... but there's a hook-shaped notch at one end that looks perfect for gripping something!",
+            "At first glance, it looks like a small wrench... but for the life of me, I can't figure out exactly what it's used for.",
+            "The records just say it's a tool for hooking onto something and prying it open... Master, do you have any idea what this thing is actually used for?"
+          ],
+          "correct": "It's for opening bottles.",
+          "wrong": "It's definitely a small wrench."
+        },
+        {
+          "n": 4,
+          "intro": [
+            "An unusually loud metallic noise comes from the refrigerator in the kitchen. Rafina immediately sets down the soda she's been drinking.",
+            "Whoa! Master, you heard that just now, right?",
+            "It's going all \"screech, clunk, clunk!\" Something's definitely acting up in there!",
+            "Acting up right in front of a genius engineer like me? You've got some nerve!"
+          ],
+          "correct": "I'd better turn it off first, just to be safe.",
+          "wrong": "Maybe a good whack will quiet it down."
+        },
+        {
+          "n": 5,
+          "intro": [
+            "Rafina arrives at the restaurant with yet another heavy sack. She pulls out a rusty piece of metal and sets it on the table.",
+            "Hehe! Master, I've found another amazing treasure!",
+            "Look at this intricate groove and these unusual wear marks! This must've been part of some special machine from the Old Era!",
+            "Hehe... For all we know, it could be part of some groundbreaking invention!"
+          ],
+          "correct": "I wonder what kind of machine it came from.",
+          "wrong": "Looks like a rusty piece of scrap metal to me."
+        },
+        {
+          "n": 6,
+          "intro": [
+            "The lights in the restaurant flicker for a moment. Rafina looks up at the ceiling, then pulls out a small flashlight from somewhere.",
+            "Wait... Master, did you see the lights flicker just now? We'd be in a bit of trouble if the power went out, wouldn't we?",
+            "Hehe, that's where this little guy comes in handy! Good thing I brought it along today!",
+            "This isn't just any flashlight! It's a hand-crank flashlight, so you can make your own power just by turning the handle.",
+            "No batteries needed!",
+            "Even if the power goes out, you can just give this a few cranks and you're good to go! Man, isn't this little thing amazing?"
+          ],
+          "correct": "Can I give it a few cranks?",
+          "wrong": "Do I really have to crank it by hand?"
+        },
+        {
+          "n": 7,
+          "intro": [
+            "Rafina keeps zooming in on different parts of a photo on her device.",
+            "Ugh... If I put it here, the door won't open, and if I put it over there, I won't have any room to walk...",
+            "Oh, Master! Just the person I wanted to see! I've got so much stuff in my collection now that my cabinet's completely full.",
+            "I'd get another one, but I've got nowhere to put it! Hmm... What would you do if you were me, Master?"
+          ],
+          "correct": "Try reorganizing your cabinet.",
+          "wrong": "Throw out what you don't need."
+        },
+        {
+          "n": 8,
+          "intro": [
+            "Rafina is holding a palm-sized device and pressing its buttons over and over.",
+            "Master! Look at the size of this button! I just love that satisfying little click you feel every time you press it!",
+            "Now, everything's done by tapping a screen or giving voice commands... I've never gotten my hands on a big, old-fashioned button like this before!",
+            "Hehe, but now that I've pressed it a few times, I get the appeal. This button is surprisingly addicting to press!"
+          ],
+          "correct": "I like that you can actually feel the click when you've pressed it.",
+          "wrong": "I still think touchscreens are more convenient."
+        },
+        {
+          "n": 9,
+          "intro": [
+            "Rafina turns her device toward me to show me an ad on the screen.",
+            "Master, take a look at this. There's been an ad going around the Lower Sector lately that says, \"Triple your strength with just one augmentation!\"",
+            "Man, triple the strength... sounds tempting, doesn't it? But there's nothing here about how much heat it generates or the stress it puts on your body!",
+            "Sure, you'll hit harder, but your body won't magically keep up. And with a slogan like that... people are gonna eat it up without thinking."
+          ],
+          "correct": "Sounds dangerous.",
+          "wrong": "It might be safer than you'd think."
+        },
+        {
+          "n": 10,
+          "intro": [
+            "Rafina starts rummaging through her toolbox, then smiles when she notices something stuck to the inside of the lid.",
+            "Oh, Master! See this sticker? I got it in return for a repair I did the other day!",
+            "This kid brought me a toy that was missing a wheel, and when I fixed it, he paid me with this star sticker!",
+            "Apparently, it's his most prized possession. Hehe, what do you think? Looks pretty good on my toolbox, doesn't it?"
+          ],
+          "correct": "Looks great.",
+          "wrong": "Not really."
+        },
+        {
+          "n": 11,
+          "intro": [
+            "Rafina shows me a photo of an old robot on her device.",
+            "Master, someone asked me to fix something pretty unusual earlier.",
+            "It was for an old household robot, and everything from its joints to its outer casing was in terrible shape. Buying a new robot would've been cheaper than having this one repaired!",
+            "But the owner insisted that I fix it anyway. She didn't seem the least bit interested in getting a new one."
+          ],
+          "correct": "Must've been something she'd had for a long time.",
+          "wrong": "Isn't that a waste of money?"
+        },
+        {
+          "n": 12,
+          "intro": [
+            "As soon as Rafina sits down, she pulls up her schedule on her device and shows it to me.",
+            "Master! I'm planning to head to Sector 4 on my next day off!",
+            "There are a few places I didn't have time to check out last time. Hehe! This time I'm gonna start bright and early and search every nook and cranny!",
+            "Wanna come along, Master? I'll even teach you a few of my treasure-hunting tricks!"
+          ],
+          "correct": "I'll pack us some lunch.",
+          "wrong": "I'd rather take it easy on my day off."
+        },
+        {
+          "n": 13,
+          "intro": [
+            "Her attention fixed on her device, Rafina pores over a robot's maintenance logs.",
+            "Hmm... Just as I suspected! Hehehe, now that's interesting!",
+            "Oh, Master! Take a look at this! These are the operation logs for a cargo robot someone recently asked me to repair!",
+            "The battery has plenty of charge left, and the robot runs just fine under normal conditions. But apparently, it shuts down whenever it's carrying a heavy load!",
+            "So I checked the logs... and sure enough, the motor current and temperature spike every time it's loaded up.",
+            "Hehe, think you can guess why?"
+          ],
+          "correct": "The motor's being overloaded, triggering the safety mechanism.",
+          "wrong": "It's running out of battery power."
+        },
+        {
+          "n": 14,
+          "intro": [
+            "Rafina rests her chin in both hands as she waits for me to return from taking an order.",
+            "Master, there's something I've been meaning to ask you!",
+            "You know how I completely lose track of time whenever I start taking a machine apart?",
+            "I keep telling myself, \"Just one more thing to check,\" and before I know it, it's morning!",
+            "So what do you do when you're working on a new recipe and it's getting late? Like, what if it's already past midnight and you still haven't gotten the recipe quite right?"
+          ],
+          "correct": "I'd stay up all night to finish it while I was on a roll.",
+          "wrong": "I'd go home and get some rest first."
+        },
+        {
+          "n": 15,
+          "intro": [
+            "Rafina stares at the screen of her device, lost in thought.",
+            "...Oh, Master. I was just going through some old work logs.",
+            "They're from back when I worked with my old partner. She was so organized, she even made a note of every little mistake I made.",
+            "Looking through these brings it all back like it was yesterday."
+          ],
+          "correct": "She must've meant a lot to you.",
+          "wrong": "Must've been a pain, with her always keeping tabs on your mistakes."
+        }
+      ]
     }
   ]
 }
